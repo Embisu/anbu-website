@@ -1,5 +1,676 @@
 [
   {
+    "slug": "esports-tiep-can-game-thu-gen-z-tai-viet-nam",
+    "slug_en": "is-esports-an-effective-touchpoint-to-reach-gen-z-gamers",
+    "title": {
+      "vi": "Esports có phải điểm chạm hiệu quả để nhà phát hành tiếp cận game thủ Gen Z?",
+      "en": "Is Esports an Effective Touchpoint for Game Publishers to Reach Gen Z Gamers?"
+    },
+    "excerpt": {
+      "vi": "Esports tiếp cận được nhiều người trẻ tại Việt Nam, nhưng dữ liệu công khai chưa cho thấy nó biến người xem thành người chơi. Bài xem hai trường hợp Liên Quân Mobile và Tốc Chiến, rồi đề xuất cách đo bằng hành vi người chơi.",
+      "en": "Esports reaches many young people in Vietnam, but public data does not yet show that it turns viewers into players. This article looks at Arena of Valor and Wild Rift, then proposes measuring by player behaviour."
+    },
+    "seoTitle": {
+      "vi": "Esports có giúp tiếp cận game thủ Gen Z hiệu quả?",
+      "en": "Does Esports Help Publishers Reach Gen Z Gamers?"
+    },
+    "category": {
+      "vi": "Marketing Game",
+      "en": "Game Marketing"
+    },
+    "date": "2026-12-03",
+    "readingTime": 9,
+    "cover": "/blog-media/1795200000000-genz-cover.jpg",
+    "cover_en": "/blog-media/1795200000000-genz-cover.jpg",
+    "focal": "50% 40%",
+    "author": "ANBU Team",
+    "color": "from-navy-900 to-teal-600",
+    "variant": "game",
+    "sources": [
+      {
+        "label": {
+          "vi": "Cổng thông tin chính thức về Game Online - Esports Việt: Cộng đồng triệu người, doanh thu vẫn chưa tương xứng (2026)",
+          "en": "Cổng thông tin chính thức về Game Online - Esports Việt: Cộng đồng triệu người, doanh thu vẫn chưa tương xứng (2026)"
+        },
+        "href": "https://game.gov.vn/tin-tuc/esports-viet-cong-dong-trieu-nguoi-doanh-thu-van-chua-tuong-xung-6ht9"
+      },
+      {
+        "label": {
+          "vi": "Deloitte - Let's Play! 2024: The Southeast Asian Esports Market",
+          "en": "Deloitte - Let's Play! 2024: The Southeast Asian Esports Market"
+        },
+        "href": "https://www.deloitte.com/southeast-asia/en/services/sports-business-group/perspectives/the-southeast-asian-esports-market-lets-play-2024.html"
+      },
+      {
+        "label": {
+          "vi": "Deloitte - Let's Play! 2024 (full report, PDF)",
+          "en": "Deloitte - Let's Play! 2024 (full report, PDF)"
+        },
+        "href": "https://www.deloitte.com/content/dam/assets-zone1/southeast-asia/en/docs/services/sports-business-group/2025/lets-play-2024-esports.pdf"
+      },
+      {
+        "label": {
+          "vi": "Telenor Asia - Digital Lives Decoded, Part 3 (1/2023)",
+          "en": "Telenor Asia - Digital Lives Decoded, Part 3 (1/2023)"
+        },
+        "href": "https://www.telenor.com/binaries/stories/include/telenor-asia-digital-lives-decoded-play/Telenor%20Asia%20Digital%20Lives%20Decoded%20Part%203.pdf"
+      },
+      {
+        "label": {
+          "vi": "The Korea Times - Vietnamese Gen Z treats Korean esports players like K-pop idols (01/07/2026)",
+          "en": "The Korea Times - Vietnamese Gen Z treats Korean esports players like K-pop idols (01/07/2026)"
+        },
+        "href": "https://www.koreatimes.co.kr/sports/20260701/vietnamese-gen-z-treats-korean-esports-players-like-k-pop-idols"
+      },
+      {
+        "label": {
+          "vi": "Does Esports Spectating Influence Game Consumption?",
+          "en": "Does Esports Spectating Influence Game Consumption?"
+        },
+        "href": "https://www.tandfonline.com/doi/full/10.1080/0144929X.2020.1797876"
+      },
+      {
+        "label": {
+          "vi": "Esports Charts - Arena of Glory Spring Split 2026 Viewership",
+          "en": "Esports Charts - Arena of Glory Spring Split 2026 Viewership"
+        },
+        "href": "https://escharts.com/news/arena-glory-spring-split-2026-viewership"
+      },
+      {
+        "label": {
+          "vi": "Esports Charts - Arena of Glory Winter 2026 Viewership",
+          "en": "Esports Charts - Arena of Glory Winter 2026 Viewership"
+        },
+        "href": "https://escharts.com/news/arena-glory-winter-2026-viewership"
+      },
+      {
+        "label": {
+          "vi": "Garena - Đại Chiến HighSchool Toàn Quốc 2026",
+          "en": "Garena - Đại Chiến HighSchool Toàn Quốc 2026"
+        },
+        "href": "https://lienquan.garena.vn/khoi-tranh-dai-chien-highschool-toan-quoc-2026/"
+      },
+      {
+        "label": {
+          "vi": "Riot Games - Wild Rounds: SMASH 2026",
+          "en": "Riot Games - Wild Rounds: SMASH 2026"
+        },
+        "href": "https://wildrift.leagueoflegends.com/en-us/news/dev/eyntk-wild-rounds-smash-2026/"
+      },
+      {
+        "label": {
+          "vi": "Gamota - Vietnam Mobile Gaming Year in Review 2025",
+          "en": "Gamota - Vietnam Mobile Gaming Year in Review 2025"
+        },
+        "href": "https://gamota.com/gamota-lab/reports/gamota-releases-vietnam-mobile-gaming-year-in-review-2025-report-revenue-reaches-825-million/"
+      },
+      {
+        "label": {
+          "vi": "Inven Global - First Wild Rift SMASH in Korea draws around 3,000 attendees",
+          "en": "Inven Global - First Wild Rift SMASH in Korea draws around 3,000 attendees"
+        },
+        "href": "https://www.invenglobal.com/articles/28970/first-wild-rift-smash-in-korea-draws-around-3000-attendees"
+      }
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": {
+          "vi": "Việt Nam có hơn 28 triệu người chơi game và hơn 10 triệu khán giả theo dõi Esports thường xuyên, theo số liệu đại diện VIRESA nêu tại sự kiện eSports Business Connect (9/5/2026). Trả lời ngắn cho câu hỏi ở tiêu đề: Esports tiếp cận được nhiều người trẻ, nhưng dữ liệu công khai chưa cho thấy nó biến người xem thành người chơi.",
+          "en": "Vietnam has more than 28 million game players and more than 10 million regular Esports viewers, according to figures a VIRESA representative cited at the eSports Business Connect event (9 May 2026). The short answer to the question in the title: Esports reaches many young people, but public data does not yet show that it turns viewers into players."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Qua hai trường hợp Liên Quân Mobile và Tốc Chiến, bài viết xem xét hiệu quả của Esports tại thị trường Việt Nam dựa trên ba yếu tố: khả năng tiếp cận đúng đối tượng, khả năng tác động đến hành vi chơi game và khả năng chuyển đổi người xem thành người chơi.",
+          "en": "Using two cases, Arena of Valor and Wild Rift, this article looks at how effective Esports is in Vietnam on three counts: reaching the right audience, influencing gaming behaviour and converting viewers into players."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "1. Vì sao Esports là điểm chạm phù hợp với game thủ Gen Z?",
+          "en": "1. Why is Esports a suitable touchpoint for Gen Z gamers?"
+        }
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Esports hiện diện trong thói quen giải trí của người trẻ",
+          "en": "Esports is part of young people's entertainment habits"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo báo cáo Let's Play! 2024 của Deloitte (khảo sát mùa hè 2024), Gen Z và Millennials chiếm 81% khán giả Esports tại Đông Nam Á. Tại Việt Nam, 94% người được hỏi biết đến Esports và 59% xem ít nhất một lần mỗi tuần. Dù vậy, 85% khán giả Esports Việt Nam là Gen Z hoặc Millennials, gần bằng tỷ lệ 84% trong mẫu khảo sát tại Việt Nam, nên số này chưa cho thấy khán giả Esports trẻ hơn hẳn người được khảo sát tại Việt Nam nói chung.",
+          "en": "According to Deloitte's Let's Play! 2024 report (surveyed in mid-2024), Gen Z and Millennials make up 81% of the Esports audience in Southeast Asia. In Vietnam, 94% of respondents were aware of Esports and 59% watched at least once a week. Still, 85% of Vietnam's Esports audience were Gen Z or Millennials, close to the 84% share in the Vietnam survey sample, so this figure does not show that Esports viewers are noticeably younger than Vietnamese respondents overall."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Khảo sát người dùng Internet di động của Telenor Asia (thực hiện tháng 7/2022, công bố tháng 1/2023) ghi nhận 76% người tham gia tại Việt Nam xem Esports hoặc streamer game, cao nhất trong tám thị trường được khảo sát. Riêng Gen Z Việt Nam là 94%.",
+          "en": "Telenor Asia's survey of mobile internet users (fielded in July 2022, published in January 2023) found that 76% of participants in Vietnam watched Esports or game streamers, the highest of the eight markets surveyed. Among Vietnamese Gen Z the figure was 94%."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Sự quan tâm này còn mở rộng ra ngoài các giải đấu. Theo The Korea Times, sự kiện giao lưu của Hanwha Life Esports tại Hà Nội ngày 18/6/2026 thu hút hơn 5.000 người tham gia. Bài báo mô tả không khí giống một buổi hòa nhạc K-pop, đây là nhận xét của phóng viên chứ không phải số liệu khảo sát.",
+          "en": "Interest also extends beyond tournaments. According to The Korea Times, a Hanwha Life Esports fan event in Hanoi on 18 June 2026 drew more than 5,000 people. The article describes an atmosphere like a K-pop concert, which is the reporter's observation rather than survey data."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Những dẫn chứng trên cho thấy nhiều người trẻ quan tâm đến Esports. Livestream, highlight trận đấu, nội dung của tuyển thủ và Creator, cùng các hoạt động cộng đồng là những hình thức nhà phát hành có thể thử nghiệm. Các khảo sát này khác phạm vi và thời điểm, và không đại diện cho toàn bộ Gen Z Việt Nam. Con số 28 triệu người chơi ở đầu bài cũng khác với 54 triệu người chơi game mobile mà Gamota ước tính cho năm 2025, do khác nguồn và cách đếm, nên không nên so trực tiếp.",
+          "en": "These examples show that many young people are interested in Esports. Livestreams, match highlights, content from pro players and creators, and community activities are formats publishers can test. The surveys differ in scope and timing and do not represent all of Vietnam's Gen Z. The 28 million players cited above also differs from the 54 million mobile game players Gamota estimated for 2025, because the sources and counting methods differ, so the two should not be compared directly."
+        }
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Nội dung Esports có khả năng tác động đến hành vi chơi game",
+          "en": "Esports content can influence gaming behaviour"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Điểm khác biệt của Esports so với nhiều hình thức truyền thông là nội dung thi đấu được xây dựng từ chính gameplay của trò chơi.",
+          "en": "What sets Esports apart from many other media formats is that its competitive content is built from the game's own gameplay."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Thông qua một trận đấu, người xem có thể khám phá cách sử dụng nhân vật, chiến thuật hoặc những cơ chế mà họ chưa từng trải nghiệm. Đây cũng là cơ hội để nhà phát hành giới thiệu bản cập nhật, nhân vật mới và tạo động lực để người chơi thử nghiệm những gì quan sát được từ tuyển thủ.",
+          "en": "Through a match, viewers can discover how to use characters, which strategies work and mechanics they have never tried. It is also a chance for publishers to introduce updates and new characters, and to give players a reason to try what they saw the pros do."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Nghiên cứu của Joseph Macey và cộng sự trên tạp chí Behaviour & Information Technology (2022), khảo sát 194 người chơi game, ghi nhận mối liên hệ giữa ý định theo dõi Esports và ý định chơi game, và mối liên hệ này đặc biệt mạnh.",
+          "en": "A study by Joseph Macey and colleagues in Behaviour & Information Technology (2022), surveying 194 game players, found an association between the intention to watch Esports and the intention to play games, and this association was particularly strong."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Điều này gợi ý Esports có thể liên quan đến hành vi người chơi, thay vì chỉ tạo độ nhận diện. Dù vậy, đây là mối liên hệ giữa các ý định do người trả lời tự khai, không riêng Gen Z hay Việt Nam, và chưa chứng minh việc xem làm tăng hành vi chơi thực tế.",
+          "en": "This suggests Esports may be linked to player behaviour rather than only create awareness. Still, it is an association between self-reported intentions, not specific to Gen Z or Vietnam, and it does not prove that watching increases actual play."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "2. Liên Quân Mobile và Tốc Chiến: Hai cách khai thác Esports để tiếp cận Gen Z",
+          "en": "2. Arena of Valor and Wild Rift: two ways of using Esports to reach Gen Z"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1795200000000-genz-cases.jpg",
+        "src_en": "/blog-media/1795200000000-genz-cases.jpg",
+        "alt": {
+          "vi": "Liên Quân Mobile (Arena of Valor) và Tốc Chiến (Wild Rift): hai cách dùng Esports để tiếp cận Gen Z",
+          "en": "Arena of Valor and Wild Rift: two ways of using Esports to reach Gen Z"
+        },
+        "caption": {
+          "vi": "Hai trường hợp trong bài: Liên Quân Mobile và Tốc Chiến.",
+          "en": "The two cases in this article: Arena of Valor and Wild Rift."
+        }
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Liên Quân Mobile: Đưa Esports đến gần hơn với đời sống học đường",
+          "en": "Arena of Valor: bringing Esports closer to school life"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo Esports Charts, Đấu Trường Danh Vọng Mùa Xuân 2026 đạt đỉnh hơn 693.000 người xem đồng thời. Đây là giải thuộc một hệ thống thi đấu đã được phát triển qua nhiều năm tại Việt Nam. Con số này không tách riêng khán giả Gen Z.",
+          "en": "According to Esports Charts, the Arena of Glory Spring 2026 season peaked at more than 693,000 concurrent viewers. The league is part of a competition system built up over many years in Vietnam. The figure does not isolate Gen Z viewers."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Điều đáng chú ý là Garena không chỉ tập trung vào hệ thống thi đấu chuyên nghiệp mà còn đưa Esports đến gần hơn với các cộng đồng người chơi.",
+          "en": "Notably, Garena does not focus only on the professional competition but also brings Esports closer to player communities."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Với Đại Chiến HighSchool Toàn Quốc 2026 (16/8 đến 27/9), Garena tổ chức giải đấu cho học sinh THPT từ 16 đến 18 tuổi, với tổng giá trị giải thưởng lên tới 130 triệu đồng. Các thành viên trong mỗi đội phải học cùng một trường, vòng loại chia theo năm cụm khu vực trên toàn quốc.",
+          "en": "For the 2026 national high school tournament, Đại Chiến HighSchool Toàn Quốc (16 August to 27 September), Garena ran a competition for high school students aged 16 to 18 with a total prize pool of up to VND 130 million. Members of each team had to attend the same school, and qualifiers were split into five regional clusters across the country."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Cách triển khai này khai thác một yếu tố quan trọng trong hành vi chơi game của người trẻ: mối quan hệ bạn bè. Thay vì chỉ theo dõi tuyển thủ chuyên nghiệp, học sinh có thể trực tiếp thành lập đội, luyện tập và thi đấu cùng những người quen thuộc trong đời sống hằng ngày.",
+          "en": "This approach draws on an important factor in young people's gaming behaviour: friendship. Instead of only watching professional players, students can form a team, practise and compete with people they know from everyday life."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "**Trường hợp này cho thấy điều gì?** Hệ thống giải đấu chuyên nghiệp có thể tạo độ phủ, trong khi giải đấu cộng đồng tạo thêm cơ hội để người chơi tham gia trực tiếp. Nhà phát hành không nhất thiết phải bắt đầu với một giải đấu quy mô lớn nếu mục tiêu là xây dựng sự gắn kết trong một nhóm người chơi cụ thể.",
+          "en": "**What does this case show?** A professional league can create reach, while a community tournament gives players more chances to take part directly. Publishers do not necessarily need to start with a large tournament if the goal is to build engagement within a specific group of players."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Vì điều kiện dự thi là học sinh THPT, đây là phần chắc chắn thuộc Gen Z trong bài. Dù vậy, quy mô giải thưởng chưa cho biết có bao nhiêu người chơi mới được thu hút hay tỷ lệ giữ chân thay đổi thế nào sau giải đấu.",
+          "en": "Because entry is limited to high school students, this is the part of the article that is clearly about Gen Z. Even so, the prize pool does not tell us how many new players were attracted or how retention changed after the tournament."
+        }
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Tốc Chiến: Tiếp cận game thủ thông qua sức ảnh hưởng của Gaming Creator",
+          "en": "Wild Rift: reaching gamers through the influence of gaming creators"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Tại Wild Rounds: SMASH 2026 ở Seoul (21–22/11), Riot Games kết hợp ba hình thức thi đấu: Community Championship, Creator Show Match và All-Star Match. Theo Inven Global, sự kiện thu hút khoảng 3.000 người tham dự trong hai ngày.",
+          "en": "At Wild Rounds: SMASH 2026 in Seoul (21–22 November), Riot Games combined three competition formats: a Community Championship, a Creator Show Match and an All-Star Match. According to Inven Global, the event drew about 3,000 attendees over two days."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Creator Show Match có bảy đội Creator, trong đó có đại diện Việt Nam, thi đấu ARAM kết hợp các chế độ khác để tăng tính giải trí bên cạnh yếu tố cạnh tranh.",
+          "en": "The Creator Show Match had seven creator teams, including representatives from Vietnam, playing ARAM combined with other modes to add entertainment value alongside the competition."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Khác với một giải đấu chuyên nghiệp thông thường, sự xuất hiện của Gaming Creator có thể tạo thêm lý do để khán giả theo dõi sự kiện, ngay cả khi họ không thường xuyên xem Esports hoặc chưa am hiểu sâu về Tốc Chiến.",
+          "en": "Unlike a typical professional tournament, the presence of gaming creators can give audiences another reason to follow the event, even if they rarely watch Esports or do not know Wild Rift well."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Người xem có thể đến vì yêu thích một Creator, nhưng thông qua nội dung thi đấu, họ có cơ hội khám phá gameplay, nhân vật và các chế độ chơi của trò chơi.",
+          "en": "Viewers may come because they like a creator, but through the matches they get a chance to discover the game's gameplay, characters and modes."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Bên cạnh lượng người xem trực tiếp, nhà phát hành còn có thể khai thác nội dung giải đấu dưới dạng highlight, reaction, video ngắn hoặc thử thách gameplay để tiếp cận người dùng trên các nền tảng mạng xã hội.",
+          "en": "Beyond live viewership, publishers can also turn tournament content into highlights, reactions, short videos or gameplay challenges to reach users on social platforms."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "**Trường hợp này cho thấy điều gì?** Esports có thể được kết hợp với Gaming Creator Marketing để tạo ra nội dung phù hợp với cả nhóm khán giả quan tâm đến thi đấu lẫn nhóm yêu thích nội dung giải trí. Các nguồn bài tìm được chưa công bố kết quả Creator Show Match hay số người xem, nên chưa đánh giá được khả năng thu hút người chơi mới tại Việt Nam từ sự kiện này.",
+          "en": "**What does this case show?** Esports can be combined with Gaming Creator Marketing to produce content for both audiences interested in competition and those who enjoy entertainment content. The sources found for this article have not published the results or viewership of the Creator Show Match, so its ability to attract new players in Vietnam cannot yet be assessed."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Hai trường hợp trên cho thấy những hướng khai thác Esports khác nhau. Liên Quân Mobile chú trọng đưa hoạt động thi đấu vào cộng đồng người chơi, trong khi Creator Show Match của Tốc Chiến là một cách có thể mở rộng tệp khán giả thông qua sức ảnh hưởng của Creator.",
+          "en": "The two cases show different ways of using Esports. Arena of Valor emphasises bringing competition into the player community, while Wild Rift's Creator Show Match is one possible way to widen the audience through the influence of creators."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Việc lựa chọn mô hình nào cần xuất phát từ mục tiêu marketing và giai đoạn phát triển của trò chơi.",
+          "en": "Which model to choose should follow from the marketing goal and the game's stage of development."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "3. Lượng người xem lớn chưa đồng nghĩa với khả năng thu hút người chơi",
+          "en": "3. A large audience does not yet mean the ability to attract players"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1795200000000-genz-reach.jpg",
+        "src_en": "/blog-media/1795200000000-genz-reach.jpg",
+        "alt": {
+          "vi": "Lượng người xem lớn chưa đồng nghĩa với khả năng thu hút người chơi",
+          "en": "A large viewership does not necessarily mean the ability to attract players"
+        },
+        "caption": {
+          "vi": "Người xem và người chơi là hai con số khác nhau.",
+          "en": "Viewers and players are two different numbers."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo Esports Charts, Đấu Trường Danh Vọng Mùa Đông 2026 đạt đỉnh hơn 443.000 người xem đồng thời, thấp hơn khoảng 36% so với mùa Xuân cùng năm và là mức đỉnh thấp nhất trong bốn năm của giải.",
+          "en": "According to Esports Charts, the Arena of Glory Winter 2026 season peaked at more than 443,000 concurrent viewers, about 36% lower than the Spring season of the same year and the lowest peak for the league in four years."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Sự sụt giảm này cho thấy ngay cả một tựa game có hệ sinh thái Esports lâu năm cũng không thể mặc định mỗi mùa giải sẽ hút khán giả như nhau. Một con số đỉnh cũng chỉ phản ánh một thời điểm, và hai mùa có thể khác nhau về lịch thi đấu và mức cạnh tranh sự chú ý. Vì vậy, lượng người xem giảm chưa đủ để kết luận số người chơi Liên Quân Mobile đang giảm.",
+          "en": "The drop shows that even a game with a long-established Esports ecosystem cannot assume every season will attract the same audience. A peak figure also reflects only a single moment, and the two seasons may differ in schedule and competition for attention. A fall in viewership is therefore not enough to conclude that the number of Arena of Valor players is declining."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Đối với nhà phát hành, khán giả Esports có thể thuộc nhiều nhóm khác nhau: người đang chơi, người đã ngừng chơi hoặc những người chỉ quan tâm đến đội tuyển và tuyển thủ. Mỗi nhóm có động lực và khả năng chuyển đổi khác nhau.",
+          "en": "For publishers, an Esports audience can include several groups: current players, lapsed players, or people who only care about the teams and pro players. Each group has different motivations and a different likelihood of converting."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Khán giả đông cũng chưa chắc tạo ra giá trị thương mại. Tại eSports Business Connect, ông Hồ Lê Tuấn (Pencel Group, Saigon Phantom) cho biết doanh thu trung bình trên mỗi khán giả Esports Việt Nam khoảng 0,06 USD, thấp hơn trung bình toàn cầu khoảng 12 lần. Đây là phát biểu của người trong ngành, chưa có số liệu gốc đi kèm, và nói về doanh thu của ngành Esports chứ không phải hiệu quả marketing của nhà phát hành.",
+          "en": "A large audience also does not necessarily create commercial value. At eSports Business Connect, Ho Le Tuan (Pencel Group, Saigon Phantom) said average revenue per Esports viewer in Vietnam is about USD 0.06, roughly 12 times lower than the global average. This is a statement by an industry insider with no underlying data attached, and it concerns revenue of the Esports industry rather than a publisher's marketing effectiveness."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Vì vậy, hiệu quả của Esports Marketing cần được xem xét ở ba cấp độ:",
+          "en": "The effectiveness of Esports Marketing should therefore be considered at three levels:"
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          {
+            "vi": "**Reach (Tiếp cận):** Hoạt động Esports tiếp cận được bao nhiêu người thuộc nhóm game thủ mục tiêu?",
+            "en": "**Reach:** How many people in the target gamer group does the Esports activity reach?"
+          },
+          {
+            "vi": "**Engagement (Tương tác):** Khán giả có tiếp tục thảo luận, chia sẻ nội dung hoặc tham gia các hoạt động liên quan đến game không?",
+            "en": "**Engagement:** Do viewers keep discussing, sharing content or joining game-related activities?"
+          },
+          {
+            "vi": "**Conversion (Chuyển đổi):** Hoạt động Esports có đóng góp vào lượt cài đặt, lượt chơi mới hoặc thúc đẩy người chơi cũ quay trở lại không?",
+            "en": "**Conversion:** Does the Esports activity contribute to installs or new players, or bring existing players back?"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Bên cạnh đó, mức độ phù hợp giữa Esports và thể loại game cũng cần được cân nhắc. Với MOBA hay FPS, nội dung thi đấu có thể làm nổi bật kỹ năng, chiến thuật và khả năng phối hợp đồng đội. Trong khi đó, với Casual, Puzzle hay Simulation, các thử thách cộng đồng hoặc cuộc thi mang tính giải trí có thể phù hợp hơn một hệ thống thi đấu chuyên nghiệp.",
+          "en": "The fit between Esports and the game genre also matters. For MOBA or FPS titles, competition can highlight skill, strategy and teamwork. For casual, puzzle or simulation games, community challenges or entertainment contests may suit better than a professional competition system."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Hiện chưa có đủ dữ liệu công khai để khẳng định Esports tiếp cận và chuyển đổi game thủ Gen Z hiệu quả hơn Gaming Creator Marketing, Community Marketing hay quảng cáo trả phí. Đây là yếu tố nhà phát hành cần kiểm chứng trước khi mở rộng đầu tư.",
+          "en": "There is not yet enough public data to say that Esports reaches and converts Gen Z gamers more effectively than Gaming Creator Marketing, Community Marketing or paid advertising. Publishers need to test this before expanding investment."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "4. Bốn việc nhà phát hành nên làm để khai thác Esports hiệu quả hơn",
+          "en": "4. Four things publishers should do to use Esports more effectively"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1795200000000-genz-actions.jpg",
+        "src_en": "/blog-media/1795200000000-genz-actions.jpg",
+        "alt": {
+          "vi": "Bốn việc nhà phát hành nên làm để khai thác Esports hiệu quả hơn",
+          "en": "Four things publishers should do to use Esports more effectively"
+        },
+        "caption": {
+          "vi": "Bốn việc nên làm, trình bày ngay dưới đây.",
+          "en": "The four actions are set out below."
+        }
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Chọn mô hình phù hợp với giai đoạn của trò chơi",
+          "en": "Choose a model that fits the game's stage"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Đối với những tựa game mới gia nhập thị trường Việt Nam, Creator Tournament có thể là hình thức phù hợp để giới thiệu gameplay, tạo nội dung truyền thông và kiểm chứng mức độ quan tâm của người chơi.",
+          "en": "For games newly entering Vietnam, a creator tournament may be a suitable format to introduce gameplay, create promotional content and test player interest."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Khi game đã hình thành cộng đồng ổn định, Community Tournament có thể tạo thêm động lực tham gia và duy trì tương tác giữa người chơi. Hệ thống giải đấu chuyên nghiệp nên được cân nhắc khi trò chơi có đủ nền tảng về cộng đồng, tính cạnh tranh và nguồn lực vận hành dài hạn.",
+          "en": "Once a game has a stable community, community tournaments can add motivation to take part and sustain interaction among players. A professional league should be considered when the game has enough of a community, competitive depth and long-term operating resources."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Thay vì bắt đầu bằng quy mô giải đấu, nhà phát hành cần xác định Esports sẽ phục vụ mục tiêu thu hút người chơi mới, tái kích hoạt người chơi cũ hay duy trì cộng đồng hiện tại. Các gợi ý trong phần này là khuyến nghị của bài, chưa được số liệu công khai chứng minh.",
+          "en": "Rather than starting from the size of the tournament, publishers need to decide whether Esports is meant to acquire new players, reactivate old ones or sustain the current community. The suggestions in this section are the article's recommendations and have not been proven by public data."
+        }
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Kết hợp Esports với Gaming Creator và Community Marketing",
+          "en": "Combine Esports with gaming creators and community marketing"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Một giải đấu chỉ diễn ra trong khoảng thời gian nhất định, nhưng nội dung từ giải đấu có thể được khai thác trong suốt chiến dịch marketing.",
+          "en": "A tournament lasts only a limited time, but its content can be used throughout a marketing campaign."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Trước giải đấu, Gaming Creator có thể giới thiệu gameplay và hướng dẫn người chơi tham gia. Trong thời gian thi đấu, livestream, highlight và reaction giúp mở rộng khả năng tiếp cận. Sau giải đấu, các thử thách gameplay, giải đấu phong trào và hoạt động cộng đồng tạo thêm lý do để người chơi tiếp tục tương tác với game.",
+          "en": "Before the tournament, gaming creators can introduce the gameplay and explain how to join. During it, livestreams, highlights and reactions extend reach. Afterwards, gameplay challenges, grassroots tournaments and community activities give players more reasons to keep engaging with the game."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Cách triển khai này giúp nhà phát hành giảm sự phụ thuộc vào lượng người xem trực tiếp, đồng thời khai thác nội dung Esports trên nhiều nền tảng và nhóm đối tượng khác nhau.",
+          "en": "This approach reduces a publisher's dependence on live viewership while reusing Esports content across several platforms and audience groups."
+        }
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Kết nối hoạt động Esports với trải nghiệm trong game",
+          "en": "Connect Esports activity to the in-game experience"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Nếu mục tiêu là chuyển đổi người xem thành người chơi, nhà phát hành cần tạo ra lý do cụ thể để khán giả trải nghiệm trò chơi sau khi tiếp xúc với nội dung Esports.",
+          "en": "If the goal is to convert viewers into players, publishers need to give audiences a specific reason to try the game after seeing Esports content."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Chẳng hạn, nhà phát hành có thể triển khai nhiệm vụ theo mùa giải, thử thách sử dụng nhân vật được tuyển thủ lựa chọn, phần thưởng gắn với hoạt động theo dõi giải đấu hoặc chương trình dành cho người chơi quay lại.",
+          "en": "For example, publishers can run season missions, challenges using the characters pro players pick, rewards tied to following the tournament or programmes for returning players."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Điều quan trọng là mỗi hoạt động truyền thông cần dẫn đến một hành động cụ thể trong game, thay vì kết thúc ở lượt xem hoặc lượt tương tác trên mạng xã hội.",
+          "en": "What matters is that each communication leads to a specific action in the game instead of ending at views or social interactions."
+        }
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Đo lường từng cấp độ bằng chỉ số cụ thể",
+          "en": "Measure each level with specific metrics"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Sử dụng link theo dõi, mã quà tặng riêng và dữ liệu in-game để biết hoạt động nào đóng góp vào mục tiêu thu hút và giữ chân người chơi. Các chỉ số nên theo dõi gồm:",
+          "en": "Use tracking links, dedicated gift codes and in-game data to learn which activity contributes to acquisition and retention goals. Metrics to follow include:"
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          {
+            "vi": "**CPI:** Chi phí mỗi lượt cài đặt từ hoạt động Esports hoặc Gaming Creator.",
+            "en": "**CPI:** cost per install from Esports or gaming creator activity."
+          },
+          {
+            "vi": "**Activation Rate:** Tỷ lệ người dùng thực hiện hành động trải nghiệm game theo mục tiêu chiến dịch.",
+            "en": "**Activation rate:** share of users who complete the in-game action the campaign targets."
+          },
+          {
+            "vi": "**Reactivation Rate:** Tỷ lệ người chơi cũ quay trở lại.",
+            "en": "**Reactivation rate:** share of former players who return."
+          },
+          {
+            "vi": "**Retention D1, D7, D30:** Khả năng duy trì người chơi sau khi tiếp cận qua hoạt động Esports.",
+            "en": "**D1, D7, D30 retention:** ability to keep players reached through Esports activity."
+          },
+          {
+            "vi": "**Cost per Reactivated Player:** Chi phí để đưa một người chơi cũ quay trở lại trò chơi.",
+            "en": "**Cost per reactivated player:** cost of bringing one former player back to the game."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Việc so sánh các chỉ số này với những kênh marketing khác sẽ giúp nhà phát hành có thêm cơ sở để phân bổ ngân sách và lựa chọn mô hình Esports phù hợp cho từng giai đoạn.",
+          "en": "Comparing these metrics with other marketing channels gives publishers a firmer basis for allocating budget and choosing the Esports model that fits each stage."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "Kết luận: Esports là điểm chạm tiềm năng, nhưng cần được đo bằng hành vi người chơi",
+          "en": "Conclusion: Esports is a promising touchpoint, but it should be measured by player behaviour"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1795200000000-genz-conclusion.jpg",
+        "src_en": "/blog-media/1795200000000-genz-conclusion.jpg",
+        "alt": {
+          "vi": "Esports là điểm chạm tiềm năng nhưng cần được đo bằng hành vi người chơi",
+          "en": "Esports is a promising touchpoint but should be measured by player behaviour"
+        },
+        "caption": {
+          "vi": "Đo bằng hành vi người chơi, không chỉ bằng lượt xem.",
+          "en": "Measure by player behaviour, not only by views."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Các dữ liệu về thị trường cho thấy Esports thu hút được nhiều người trẻ. Hai trường hợp Liên Quân Mobile và Tốc Chiến gợi ý thêm cách tiếp cận qua giải đấu cộng đồng và Gaming Creator, dù chưa có số liệu về hiệu quả.",
+          "en": "Market data shows that Esports draws many young people. The two cases of Arena of Valor and Wild Rift also suggest ways in through community tournaments and gaming creators, though no effectiveness figures are available."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Nhưng khả năng tiếp cận không đồng nghĩa với hiệu quả chuyển đổi. Một giải đấu thu hút hàng trăm nghìn người xem vẫn có thể chưa mang lại kết quả tương xứng về lượt chơi mới hay khả năng giữ chân người chơi.",
+          "en": "But the ability to reach is not the same as the ability to convert. A tournament that draws hundreds of thousands of viewers may still fail to deliver matching results in new players or retention."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo góc nhìn của ANBU, Esports nên được xem là một phần trong chiến lược Game Marketing tổng thể. Giá trị của điểm chạm này phụ thuộc vào ba yếu tố: mức độ phù hợp với gameplay, khả năng kết nối với hệ sinh thái Creator và cộng đồng, cùng khả năng chuyển đổi sự quan tâm thành hành vi trong game.",
+          "en": "In ANBU's view, Esports should be treated as one part of an overall game marketing strategy. The value of this touchpoint depends on three factors: fit with the gameplay, the ability to connect with the creator and community ecosystem, and the ability to turn attention into behaviour in the game."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Đối với nhà phát hành muốn gia nhập hoặc mở rộng tại thị trường Việt Nam, câu hỏi không chỉ là có nên đầu tư vào Esports hay không, mà là lựa chọn mô hình nào để đạt được mục tiêu phát triển người chơi với nguồn lực phù hợp.",
+          "en": "For publishers looking to enter or expand in Vietnam, the question is not only whether to invest in Esports, but which model meets their player growth goals with the right level of resources."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "**Xem thêm:** [Esports Marketing Thailand: Game mới có nên tổ chức giải đấu riêng?](/vi/blog/esports-marketing-thailand-game-moi-co-nen-to-chuc-giai-dau-rieng) và [Esports tại Việt Nam đang mở ra cơ hội gì cho thương hiệu?](/vi/blog/esports-tai-viet-nam-dang-mo-ra-co-hoi-gi-cho-thuong-hieu).",
+          "en": "**See also:** [Esports Marketing Thailand: should a new game run its own tournament?](/en/blog/esports-marketing-thailand-should-a-new-game-run-its-own-tournament) and [What opportunities does Esports in Vietnam offer brands?](/en/blog/what-opportunities-does-esports-in-vietnam-offer-brands)."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "ANBU đồng hành cùng nhà phát hành tại Việt Nam và Đông Nam Á",
+          "en": "ANBU works with publishers in Vietnam and Southeast Asia"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1795200000000-genz-anbu.jpg",
+        "src_en": "/blog-media/1795200000000-genz-anbu.jpg",
+        "alt": {
+          "vi": "ANBU đồng hành cùng nhà phát hành game tại Việt Nam và Đông Nam Á",
+          "en": "ANBU partners with game publishers in Vietnam and Southeast Asia"
+        },
+        "caption": {
+          "vi": "ANBU đồng hành cùng nhà phát hành tại Việt Nam và Đông Nam Á.",
+          "en": "ANBU works with publishers in Vietnam and Southeast Asia."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "ANBU hỗ trợ nhà phát hành nghiên cứu thị trường, phân tích hành vi game thủ và xây dựng chiến lược Game Marketing phù hợp tại Việt Nam và Đông Nam Á.",
+          "en": "ANBU helps publishers research the market, analyse gamer behaviour and build game marketing strategies suited to Vietnam and Southeast Asia."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Thông qua Gaming Creator Marketing, Esports Marketing, Community Marketing và vận hành chiến dịch, ANBU giúp nhà phát hành lựa chọn những điểm chạm phù hợp với từng nhóm người chơi và mục tiêu phát triển của trò chơi.",
+          "en": "Through Gaming Creator Marketing, Esports Marketing, Community Marketing and campaign operations, ANBU helps publishers choose the right touchpoints for each player group and each development goal of the game."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "[Liên hệ ANBU để cùng xây dựng chiến lược tiếp cận người chơi tại Việt Nam và Đông Nam Á.](https://anbu.asia/vi/services/esports-gaming-marketing-sea)",
+          "en": "[Contact ANBU to build a strategy for reaching players in Vietnam and Southeast Asia.](https://anbu.asia/en/services/esports-gaming-marketing-sea)"
+        }
+      }
+    ]
+  },
+  {
     "slug": "tiem-nang-thi-truong-game-indie-viet-nam",
     "slug_en": "potential-of-the-indie-game-market-in-vietnam",
     "title": {
@@ -2530,6 +3201,13 @@
             "en": "[Game Audience Research Thailand: Understanding Thai Gamers to Boost Marketing Effectiveness](/en/blog/game-audience-research-thailand-understanding-thai-gamers)"
           }
         ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "**Xem thêm:** [Esports có phải điểm chạm hiệu quả để nhà phát hành tiếp cận game thủ Gen Z?](/vi/blog/esports-tiep-can-game-thu-gen-z-tai-viet-nam).",
+          "en": "**See also:** [Is Esports an Effective Touchpoint for Game Publishers to Reach Gen Z Gamers?](/en/blog/is-esports-an-effective-touchpoint-to-reach-gen-z-gamers)."
+        }
       }
     ],
     "cover_en": "/blog-media/1794500000000-esports-en-cover.jpg"
@@ -6817,6 +7495,13 @@
         "text": {
           "vi": "**Xem thêm:** [Doanh thu tăng, lượt tải chững lại: game Việt Nam giữ chân người chơi bằng gì?](/vi/blog/thi-truong-game-viet-nam-2026-giu-chan-nguoi-choi-cong-dong-creator-esports).",
           "en": "**See also:** [Revenue Up, Downloads Flat: What Keeps Vietnamese Players Playing?](/en/blog/vietnam-gaming-market-2026-revenue-up-downloads-flat-community-creators-esports)."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "**Xem thêm:** [Esports có phải điểm chạm hiệu quả để nhà phát hành tiếp cận game thủ Gen Z?](/vi/blog/esports-tiep-can-game-thu-gen-z-tai-viet-nam).",
+          "en": "**See also:** [Is Esports an Effective Touchpoint for Game Publishers to Reach Gen Z Gamers?](/en/blog/is-esports-an-effective-touchpoint-to-reach-gen-z-gamers)."
         }
       }
     ]

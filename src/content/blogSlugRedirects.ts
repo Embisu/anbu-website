@@ -77,6 +77,7 @@ export const blogViToEnSlug: Record<string, string> = {
   "thi-truong-game-viet-nam-2026-giu-chan-nguoi-choi-cong-dong-creator-esports": "vietnam-gaming-market-2026-revenue-up-downloads-flat-community-creators-esports",
   "tiep-thi-noi-dung-game-tai-thai-lan-ban-dia-hoa-khong-chi-dich-thuat": "game-content-marketing-thailand-localization-beyond-translation",
   "tiem-nang-thi-truong-game-indie-viet-nam": "potential-of-the-indie-game-market-in-vietnam",
+  "esports-tiep-can-game-thu-gen-z-tai-viet-nam": "is-esports-an-effective-touchpoint-to-reach-gen-z-gamers",
 };
 
 
