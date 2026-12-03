@@ -7,7 +7,7 @@
       "en": "Vietnam's Indie Game Market: Growth Potential and Opportunities"
     },
     "excerpt": {
-      "vi": "Game indie Việt đã có ví dụ lan truyền và bán được, nhưng chưa có số liệu doanh thu toàn thị trường. Bài đối chiếu số quốc tế và trong nước, ghi rõ phạm vi từng con số, rủi ro Steam, pháp lý và việc studio nên làm tiếp.",
+      "vi": "Game Indie Việt đã có ví dụ lan truyền và bán được, nhưng chưa có số liệu doanh thu toàn thị trường. Bài đối chiếu số quốc tế và trong nước, ghi rõ phạm vi từng con số, rủi ro Steam, pháp lý và việc studio nên làm tiếp.",
       "en": "Vietnamese indie games have examples that spread and sold, but no market-wide revenue data. This article sets international and local figures side by side, states what each measures, covers Steam and legal risks, and what a studio should do next."
     },
     "seoTitle": {
@@ -20,8 +20,8 @@
     },
     "date": "2026-12-02",
     "readingTime": 10,
-    "cover": "/blog-media/1795000000000-indie-cover.jpg",
-    "cover_en": "/blog-media/1795000000000-indie-cover.jpg",
+    "cover": "/blog-media/1795100000000-indie-cover.jpg",
+    "cover_en": "/blog-media/1795100000000-indie-cover.jpg",
     "focal": "50% 40%",
     "author": "ANBU Team",
     "color": "from-navy-900 to-teal-600",
@@ -130,7 +130,7 @@
       {
         "type": "p",
         "text": {
-          "vi": "Game indie Việt đã cho thấy khả năng lan truyền và bán được ở quy mô nhỏ: một game miễn phí đạt khoảng 650.000 lượt tải chỉ trong vài ngày, và một game trả phí được nhà phát triển công bố bán hơn 10.000 bản sau hai tuần. Nhưng hai ví dụ này chưa đủ để nói đây là thị trường có doanh thu ổn định: các nguồn bài sử dụng chưa có số liệu doanh thu riêng cho game indie Việt Nam, còn phần lớn số liệu lớn thuộc thị trường quốc tế hoặc game mobile nói chung.",
+          "vi": "Game Indie Việt đã cho thấy khả năng lan truyền và bán được ở quy mô nhỏ: một game miễn phí đạt khoảng 650.000 lượt tải chỉ trong vài ngày, và một game trả phí được nhà phát triển công bố bán hơn 10.000 bản sau hai tuần. Nhưng hai ví dụ này chưa đủ để nói đây là thị trường có doanh thu ổn định: các nguồn bài sử dụng chưa có số liệu doanh thu riêng cho game Indie Việt Nam, còn phần lớn số liệu lớn thuộc thị trường quốc tế hoặc game mobile nói chung.",
           "en": "Vietnamese indie games have shown they can spread widely and sell at small scale: one free game reached about 650,000 downloads within a few days, and the developer of a paid game reported more than 10,000 copies sold in two weeks. These two examples are not enough to call it a market with steady revenue: the sources used here give no revenue figures for Vietnamese indie games, and most of the large numbers describe either the international market or mobile games as a whole."
         }
       },
@@ -138,7 +138,7 @@
         "type": "ul",
         "items": [
           {
-            "vi": "Trong nhóm game PC và console bán rất chạy, gần như toàn bộ phần tăng thêm trong 12 tháng đến tháng 8/2026 đến từ game indie.",
+            "vi": "Trong nhóm game PC và console bán rất chạy, gần như toàn bộ phần tăng thêm trong 12 tháng đến tháng 8/2026 đến từ game Indie.",
             "en": "Among best-selling PC and console games, almost all of the increase in the 12 months to August 2026 came from indie titles."
           },
           {
@@ -158,42 +158,55 @@
       {
         "type": "h2",
         "text": {
-          "vi": "Game indie là gì và thị trường quốc tế đang ra sao",
+          "vi": "Game Indie là gì và thị trường quốc tế đang ra sao",
           "en": "What are indie games, and how is the international market doing?"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1795100000000-indie-global.jpg",
+        "src_en": "/blog-media/1795100000000-indie-global.jpg",
+        "alt": {
+          "vi": "76 game PC và console trên toàn cầu bán được ít nhất 500.000 bản trả phí",
+          "en": "76 PC and console games worldwide sold at least 500,000 paid copies"
+        },
+        "caption": {
+          "vi": "76 game PC và console ra mắt từ 9/2025 đến 8/2026 bán được ít nhất 500.000 bản trả phí trong 30 ngày đầu (ước tính của Sensor Tower, toàn cầu).",
+          "en": "76 PC and console games launched between September 2025 and August 2026 sold at least 500,000 paid copies in their first 30 days (Sensor Tower estimate, worldwide)."
         }
       },
       {
         "type": "p",
         "text": {
-          "vi": "Game indie (independent game) là trò chơi do cá nhân hoặc studio độc lập phát triển, thường không phụ thuộc vào vốn và hệ thống sản xuất của các nhà phát hành lớn. Đội ngũ nhỏ, quyền tự chủ sáng tạo và khả năng thử nghiệm gameplay khác biệt là những đặc trưng chính.",
+          "vi": "Game Indie (independent game) là trò chơi do cá nhân hoặc studio độc lập phát triển, thường không phụ thuộc vào vốn và hệ thống sản xuất của các nhà phát hành lớn. Đội ngũ nhỏ, quyền tự chủ sáng tạo và khả năng thử nghiệm gameplay khác biệt là những đặc trưng chính.",
           "en": "Indie games (independent games) are developed by individuals or independent studios, usually without relying on the funding and production infrastructure of major publishers. Small teams, creative autonomy and the freedom to try distinctive gameplay are their main traits."
         }
       },
       {
         "type": "p",
         "text": {
-          "vi": "*Stardew Valley*, *Hollow Knight* và *Balatro* cho thấy game indie có thể giữ vị thế trên thị trường quốc tế nhờ gameplay độc đáo, phong cách nghệ thuật riêng và cộng đồng người chơi.",
+          "vi": "*Stardew Valley*, *Hollow Knight* và *Balatro* cho thấy game Indie có thể giữ vị thế trên thị trường quốc tế nhờ gameplay độc đáo, phong cách nghệ thuật riêng và cộng đồng người chơi.",
           "en": "*Stardew Valley*, *Hollow Knight* and *Balatro* show that indie games can hold a strong position internationally through unique gameplay, a distinct art style and a dedicated community."
         }
       },
       {
         "type": "h3",
         "text": {
-          "vi": "Game indie bán chạy tăng nhanh trên PC và console",
+          "vi": "Game Indie bán chạy tăng nhanh trên PC và console",
           "en": "Best-selling indie games are growing fast on PC and console"
         }
       },
       {
         "type": "p",
         "text": {
-          "vi": "Theo [báo cáo của Sensor Tower](https://sensortower.com/blog/indie-and-new-ip-break-out-without-denting-aaa) công bố tháng 10/2026, có 76 game PC và console ra mắt trong 12 tháng từ 9/2025 đến 8/2026 bán được ít nhất 500.000 bản trả phí trong 30 ngày đầu, tăng từ 55 game ở 12 tháng trước. Trong nhóm này, game indie tăng từ 13 lên 33, tức tỷ trọng theo số tựa game tăng từ 24% lên 43%.",
+          "vi": "Theo [báo cáo của Sensor Tower](https://sensortower.com/blog/indie-and-new-ip-break-out-without-denting-aaa) công bố tháng 10/2026, có 76 game PC và console ra mắt trong 12 tháng từ 9/2025 đến 8/2026 bán được ít nhất 500.000 bản trả phí trong 30 ngày đầu, tăng từ 55 game ở 12 tháng trước. Trong nhóm này, game Indie tăng từ 13 lên 33, tức tỷ trọng theo số tựa game tăng từ 24% lên 43%.",
           "en": "According to a [Sensor Tower report](https://sensortower.com/blog/indie-and-new-ip-break-out-without-denting-aaa) published in October 2026, 76 PC and console games launched in the 12 months from September 2025 to August 2026 sold at least 500,000 paid copies in their first 30 days, up from 55 in the previous 12 months. Within that group, indie titles rose from 13 to 33, so their share by number of titles went from 24% to 43%."
         }
       },
       {
         "type": "table",
         "caption": {
-          "vi": "Game PC và console bán từ 500.000 bản trong 30 ngày đầu. Hàng “Ngoài indie” do ANBU tính bằng tổng trừ indie.",
+          "vi": "Game PC và console bán từ 500.000 bản trong 30 ngày đầu. Hàng “Ngoài Indie” do ANBU tính bằng tổng trừ Indie.",
           "en": "PC and console games selling 500,000+ copies in their first 30 days. The “non-indie” row is ANBU's subtraction of indie from the total."
         },
         "headers": [
@@ -235,7 +248,7 @@
           ],
           [
             {
-              "vi": "Game indie",
+              "vi": "Game Indie",
               "en": "Indie"
             },
             {
@@ -253,7 +266,7 @@
           ],
           [
             {
-              "vi": "Ngoài indie",
+              "vi": "Ngoài Indie",
               "en": "Non-indie"
             },
             {
@@ -274,7 +287,7 @@
       {
         "type": "p",
         "text": {
-          "vi": "Tính từ hai con số trên, 20 trong 21 tựa tăng thêm là game indie. Theo Sensor Tower, nhóm game “friendslop” (co-op, tụ tập bạn bè, giá thấp) tạo ra hai tựa indie lớn nhất và 46% doanh số tháng đầu của indie, nhưng chỉ đóng góp 4 trong số 20 tựa indie tăng thêm.",
+          "vi": "Tính từ hai con số trên, 20 trong 21 tựa tăng thêm là game Indie. Theo Sensor Tower, nhóm game “friendslop” (co-op, tụ tập bạn bè, giá thấp) tạo ra hai tựa Indie lớn nhất và 46% doanh số tháng đầu của Indie, nhưng chỉ đóng góp 4 trong số 20 tựa Indie tăng thêm.",
           "en": "From those two figures, 20 of the 21 extra titles are indie. According to Sensor Tower, “friendslop” games (cheap co-op party titles) produced the two biggest indie launches and 46% of indie first-month sales, but accounted for only 4 of the 20 extra indie titles."
         }
       },
@@ -286,15 +299,28 @@
           "en": "Read this figure within its scope"
         },
         "text": {
-          "vi": "Đây là ước tính của Sensor Tower trên PlayStation, Steam và Xbox, chỉ tính game bán từ 500.000 bản trong tháng đầu. Nó mô tả nhóm đứng đầu thị trường, không phải mức bán thông thường của một game indie, và không phải số liệu của Việt Nam.",
+          "vi": "Đây là ước tính của Sensor Tower trên PlayStation, Steam và Xbox, chỉ tính game bán từ 500.000 bản trong tháng đầu. Nó mô tả nhóm đứng đầu thị trường, không phải mức bán thông thường của một game Indie, và không phải số liệu của Việt Nam.",
           "en": "This is a Sensor Tower estimate for PlayStation, Steam and Xbox that counts only games selling 500,000 copies or more in their first month. It describes the top of the market, not what a typical indie game sells, and it is not Vietnamese data."
         }
       },
       {
         "type": "h2",
         "text": {
-          "vi": "Game indie Việt Nam hiện nay",
+          "vi": "Game Indie Việt Nam hiện nay",
           "en": "Where Vietnam's indie games stand"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1795100000000-indie-local.jpg",
+        "src_en": "/blog-media/1795100000000-indie-local.jpg",
+        "alt": {
+          "vi": "Danh mục Indie Games VN: game đã phát hành, game sắp ra mắt, dự án game jam và board game",
+          "en": "The Indie Games VN directory: released games, upcoming titles, game jam projects and board games"
+        },
+        "caption": {
+          "vi": "Ảnh ghi khoảng 270 mục trên Indie Games VN (tháng 11/2026); đến ngày 2/12/2026 trang hiển thị 286. Đây là số đếm của một danh mục, không phải quy mô thị trường.",
+          "en": "The graphic shows about 270 entries on Indie Games VN (November 2026); on 2 December 2026 the site listed 286. This is a directory count, not a market size."
         }
       },
       {
@@ -314,14 +340,14 @@
       {
         "type": "p",
         "text": {
-          "vi": "Ở mảng game mobile, [GameGeek](https://gamegeek.asia/vi/news/gamegeek-officially-launches-vietnam-mobile-game-industry-report-2025) ghi nhận game do studio Việt phát triển đạt 4,9 tỷ lượt tải toàn cầu (báo cáo năm 2025), đứng thứ hai thế giới về lượt tải, và ước tính có khoảng 210 studio đang hoạt động, con số thực tế có thể cao hơn. [Gamota](https://gamota.com/gamota-lab/reports/gamota-releases-vietnam-mobile-gaming-year-in-review-2025-report-revenue-reaches-825-million/) ước tính thị trường game mobile Việt Nam năm 2025 có khoảng 54 triệu người chơi và 825 triệu USD doanh thu. Đây là số liệu của game mobile nói chung, **không phải của game indie**.",
+          "vi": "Ở mảng game mobile, [GameGeek](https://gamegeek.asia/vi/news/gamegeek-officially-launches-vietnam-mobile-game-industry-report-2025) ghi nhận game do studio Việt phát triển đạt 4,9 tỷ lượt tải toàn cầu (báo cáo năm 2025), đứng thứ hai thế giới về lượt tải, và ước tính có khoảng 210 studio đang hoạt động, con số thực tế có thể cao hơn. [Gamota](https://gamota.com/gamota-lab/reports/gamota-releases-vietnam-mobile-gaming-year-in-review-2025-report-revenue-reaches-825-million/) ước tính thị trường game mobile Việt Nam năm 2025 có khoảng 54 triệu người chơi và 825 triệu USD doanh thu. Đây là số liệu của game mobile nói chung, **không phải của game Indie**.",
           "en": "In mobile games, [GameGeek](https://gamegeek.asia/vi/news/gamegeek-officially-launches-vietnam-mobile-game-industry-report-2025) reports that titles from Vietnamese studios reached 4.9 billion downloads worldwide (2025 report), second in the world by downloads, and estimates about 210 active studios, possibly more. [Gamota](https://gamota.com/gamota-lab/reports/gamota-releases-vietnam-mobile-gaming-year-in-review-2025-report-revenue-reaches-825-million/) estimates Vietnam's mobile game market at about 54 million players and USD 825 million in revenue in 2025. These cover mobile games as a whole, **not indie games**."
         }
       },
       {
         "type": "h2",
         "text": {
-          "vi": "Bốn yếu tố thúc đẩy game indie Việt",
+          "vi": "Bốn yếu tố thúc đẩy game Indie Việt",
           "en": "Four factors driving Vietnamese indie games"
         }
       },
@@ -330,11 +356,11 @@
         "src": "/blog-media/1795000000000-indie-factors.jpg",
         "src_en": "/blog-media/1795000000000-indie-factors.jpg",
         "alt": {
-          "vi": "Bốn yếu tố thúc đẩy game indie Việt Nam: mô hình tinh gọn, nguồn vốn, nền tảng phân phối, cộng đồng và creator",
+          "vi": "Bốn yếu tố thúc đẩy game Indie Việt Nam: mô hình tinh gọn, nguồn vốn, nền tảng phân phối, cộng đồng và creator",
           "en": "Four factors driving Vietnam's indie game development: lean model, funding, distribution, communities and creators"
         },
         "caption": {
-          "vi": "Bốn yếu tố thúc đẩy game indie Việt.",
+          "vi": "Bốn yếu tố thúc đẩy game Indie Việt.",
           "en": "Four factors driving Vietnamese indie games."
         }
       },
@@ -362,7 +388,7 @@
       {
         "type": "p",
         "text": {
-          "vi": "Theo báo cáo [State of the Game Industry tháng 11/2026 của GDC](https://gdconf.com/state-of-the-game-industry-november-2026/), 50% người làm việc tại các studio cho biết tự tài trợ là nguồn vốn chính của dự án hoặc studio (35% ở nhóm studio AAA). Đây là khảo sát toàn ngành, không riêng indie hay Việt Nam.",
+          "vi": "Theo báo cáo [State of the Game Industry tháng 11/2026 của GDC](https://gdconf.com/state-of-the-game-industry-november-2026/), 50% người làm việc tại các studio cho biết tự tài trợ là nguồn vốn chính của dự án hoặc studio (35% ở nhóm studio AAA). Đây là khảo sát toàn ngành, không riêng Indie hay Việt Nam.",
           "en": "According to [GDC's State of the Game Industry report of November 2026](https://gdconf.com/state-of-the-game-industry-november-2026/), 50% of studio workers say self-funding is the main source of money for their project or studio (35% at AAA studios). This is an industry-wide survey, not specific to indie developers or Vietnam."
         }
       },
@@ -518,7 +544,7 @@
       {
         "type": "p",
         "text": {
-          "vi": "Dòng vốn vào game Việt đã có. Theo [Vietnam Investment Review](https://vir.com.vn/game-startup-panthera-raises-15-million-in-seed-funding-145795.html), Panthera, studio game mid-core thành lập năm 2023, trụ sở tại Hà Nội, hoàn tất vòng seed 1,5 triệu USD vào ngày 28/1/2026 do T-Accelerate Capital dẫn đầu, có CyberAgent Capital tham gia, để củng cố đội phát triển và live-ops và đưa nhiều dự án nhập vai tới giai đoạn global soft launch. Panthera là studio gọi vốn mạo hiểm, nên ví dụ này cho thấy nhà đầu tư quan tâm đến game Việt, chưa nói được điều kiện gọi vốn của đội indie nhỏ.",
+          "vi": "Dòng vốn vào game Việt đã có. Theo [Vietnam Investment Review](https://vir.com.vn/game-startup-panthera-raises-15-million-in-seed-funding-145795.html), Panthera, studio game mid-core thành lập năm 2023, trụ sở tại Hà Nội, hoàn tất vòng seed 1,5 triệu USD vào ngày 28/1/2026 do T-Accelerate Capital dẫn đầu, có CyberAgent Capital tham gia, để củng cố đội phát triển và live-ops và đưa nhiều dự án nhập vai tới giai đoạn global soft launch. Panthera là studio gọi vốn mạo hiểm, nên ví dụ này cho thấy nhà đầu tư quan tâm đến game Việt, chưa nói được điều kiện gọi vốn của đội Indie nhỏ.",
           "en": "Money is reaching Vietnamese games. According to [Vietnam Investment Review](https://vir.com.vn/game-startup-panthera-raises-15-million-in-seed-funding-145795.html), Panthera, a mid-core studio founded in 2023 and based in Hanoi, closed a USD 1.5 million seed round on 28 January 2026, led by T-Accelerate Capital with CyberAgent Capital, to strengthen its development and live-ops teams and bring several role-playing projects to global soft launch. Panthera is venture-backed, so this shows investor interest in Vietnamese games, not the funding terms open to small indie teams."
         }
       },
@@ -541,7 +567,7 @@
         "src": "/blog-media/1795000000000-indie-risks.jpg",
         "src_en": "/blog-media/1795000000000-indie-risks.jpg",
         "alt": {
-          "vi": "Rủi ro và thách thức của game indie Việt: cạnh tranh cao, thiếu dữ liệu, giới hạn nhân sự",
+          "vi": "Rủi ro và thách thức của game Indie Việt: cạnh tranh cao, thiếu dữ liệu, giới hạn nhân sự",
           "en": "Risks and challenges: high competition, lack of data, workforce limits and development pressure"
         },
         "caption": {
@@ -559,7 +585,7 @@
       {
         "type": "p",
         "text": {
-          "vi": "Rào cản để một đội nhỏ đưa game ra thị trường đã giảm, nhưng để được người chơi chú ý lại khó hơn. Studio indie Việt không chỉ cạnh tranh với sản phẩm trong nước mà còn xuất hiện cạnh rất nhiều game quốc tế trên Steam, các cửa hàng ứng dụng và những nền tảng khác. Bài toán vì vậy không chỉ là “làm game hay” mà là định vị và thương mại hóa: game dành cho ai, khác ở đâu, và làm sao biến sự chú ý ban đầu thành lượt tải, doanh thu hoặc cộng đồng lâu dài.",
+          "vi": "Rào cản để một đội nhỏ đưa game ra thị trường đã giảm, nhưng để được người chơi chú ý lại khó hơn. Studio Indie Việt không chỉ cạnh tranh với sản phẩm trong nước mà còn xuất hiện cạnh rất nhiều game quốc tế trên Steam, các cửa hàng ứng dụng và những nền tảng khác. Bài toán vì vậy không chỉ là “làm game hay” mà là định vị và thương mại hóa: game dành cho ai, khác ở đâu, và làm sao biến sự chú ý ban đầu thành lượt tải, doanh thu hoặc cộng đồng lâu dài.",
           "en": "It is easier for a small team to release a game, and harder to get noticed. Vietnamese indie studios compete with domestic titles and sit alongside a very large number of international games on Steam, app stores and elsewhere. The task is not only to make a good game but to position and commercialize it: who it is for, what makes it different, and how early attention becomes downloads, revenue or a lasting community."
         }
       },
@@ -601,7 +627,7 @@
       {
         "type": "p",
         "text": {
-          "vi": "Các nguồn mà bài sử dụng chưa có số liệu doanh thu riêng cho game indie Việt Nam. Bảng dưới đây ghi rõ mỗi con số đo cái gì, để tránh cộng gộp hoặc suy rộng quá mức.",
+          "vi": "Các nguồn mà bài sử dụng chưa có số liệu doanh thu riêng cho game Indie Việt Nam. Bảng dưới đây ghi rõ mỗi con số đo cái gì, để tránh cộng gộp hoặc suy rộng quá mức.",
           "en": "The sources used here give no revenue figures for Vietnamese indie games. The table below states what each number measures, to avoid adding them up or stretching them too far."
         }
       },
@@ -628,7 +654,7 @@
         "rows": [
           [
             {
-              "vi": "76 game bán từ 500.000 bản; indie 13 lên 33",
+              "vi": "76 game bán từ 500.000 bản; Indie 13 lên 33",
               "en": "76 games selling 500,000+ copies; indie 13 to 33"
             },
             {
@@ -678,7 +704,7 @@
               "en": "GameGeek"
             },
             {
-              "vi": "Game mobile do studio Việt làm, không riêng indie",
+              "vi": "Game mobile do studio Việt làm, không riêng Indie",
               "en": "Mobile games by Vietnamese studios, not only indie"
             }
           ],
@@ -743,7 +769,7 @@
       {
         "type": "h2",
         "text": {
-          "vi": "Studio indie nên làm gì tiếp theo",
+          "vi": "Studio Indie nên làm gì tiếp theo",
           "en": "What an indie studio should do next"
         }
       },
@@ -789,7 +815,7 @@
       {
         "type": "p",
         "text": {
-          "vi": "Game indie Việt Nam có điều kiện để phát triển: nền tảng phân phối mở, chất liệu văn hóa riêng, một ví dụ lan tỏa mạnh và tiền đầu tư đã đến với game Việt. Điều chưa biết là bao nhiêu studio indie sống được bằng doanh thu từ game của mình. Với studio nhỏ, bước thực tế là làm demo sớm, thu phản hồi từ cộng đồng và creator, và xây kế hoạch thương mại hóa trước khi tìm đối tác.",
+          "vi": "Game Indie Việt Nam có điều kiện để phát triển: nền tảng phân phối mở, chất liệu văn hóa riêng, một ví dụ lan tỏa mạnh và tiền đầu tư đã đến với game Việt. Điều chưa biết là bao nhiêu studio Indie sống được bằng doanh thu từ game của mình. Với studio nhỏ, bước thực tế là làm demo sớm, thu phản hồi từ cộng đồng và creator, và xây kế hoạch thương mại hóa trước khi tìm đối tác.",
           "en": "Vietnamese indie games have room to grow: open distribution, distinctive cultural material, one example that spread widely and investment now reaching Vietnamese games. What is still unknown is how many indie studios can live on what their games earn. For a small studio, the practical path is an early demo, feedback from communities and creators, and a commercial plan before seeking partners."
         }
       },
@@ -798,7 +824,7 @@
         "items": [
           {
             "question": {
-              "vi": "Game indie là gì?",
+              "vi": "Game Indie là gì?",
               "en": "What is an indie game?"
             },
             "answer": {
@@ -808,7 +834,7 @@
           },
           {
             "question": {
-              "vi": "Việt Nam có số liệu doanh thu game indie không?",
+              "vi": "Việt Nam có số liệu doanh thu game Indie không?",
               "en": "Is there revenue data for Vietnamese indie games?"
             },
             "answer": {
@@ -818,7 +844,7 @@
           },
           {
             "question": {
-              "vi": "Studio indie Việt phát hành game ở đâu?",
+              "vi": "Studio Indie Việt phát hành game ở đâu?",
               "en": "Where can a Vietnamese indie studio publish?"
             },
             "answer": {
@@ -831,7 +857,7 @@
       {
         "type": "p",
         "text": {
-          "vi": "*Về phương pháp: bài tổng hợp từ các nguồn công khai ở cuối trang, truy cập đến ngày 2/12/2026. Phép tính phần tăng ngoài indie là của ANBU từ số của Sensor Tower. Bài không dùng dữ liệu nội bộ của studio hay khảo sát riêng.*",
+          "vi": "*Về phương pháp: bài tổng hợp từ các nguồn công khai ở cuối trang, truy cập đến ngày 2/12/2026. Phép tính phần tăng ngoài Indie là của ANBU từ số của Sensor Tower. Bài không dùng dữ liệu nội bộ của studio hay khảo sát riêng.*",
           "en": "*Method: compiled from the public sources listed below, accessed up to 2 December 2026. The non-indie increase is ANBU's calculation from Sensor Tower's figures. No studio-internal data or original survey is used.*"
         }
       },
