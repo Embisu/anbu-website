@@ -6,11 +6,12 @@ import { isLocale, defaultLocale, locales, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { services, getService } from "@/content/services";
 import { serviceNarrativeBySlug } from "@/content/serviceNarrative";
+import { serviceAnswers } from "@/content/serviceAnswers";
 import { projects } from "@/content/projects";
 import { posts } from "@/content/posts";
 import { postsForService } from "@/content/postRelations";
 import { t } from "@/content/site";
-import { buildMetadata, siteUrl, breadcrumbLd } from "@/lib/seo";
+import { buildMetadata, siteUrl, breadcrumbLd, faqLd } from "@/lib/seo";
 import { localePath } from "@/lib/utils";
 import Icon from "@/components/Icon";
 import Reveal from "@/components/Reveal";
@@ -42,22 +43,22 @@ const serviceSeoMeta: Record<string, Partial<Record<Locale, { title: string; des
   },
   "influencer-marketing": {
     vi: {
-      title: "Dịch vụ Booking KOL/KOC Game & Influencer Marketing",
+      title: "Booking KOL/KOC Game & Influencer Marketing",
       description: "Dịch vụ booking KOL, KOC và gaming influencer của ANBU giúp game tiếp cận đúng cộng đồng, tăng nhận diện, lượt cài đặt và chuyển đổi tại Việt Nam.",
     },
     en: {
-      title: "Gaming Influencer & KOL Marketing Agency Vietnam",
-      description: "Reach gaming audiences in Vietnam with ANBU's KOL, KOC and influencer campaigns built for awareness, installs and measurable conversions.",
+      title: "Gaming Influencer Marketing Agency in Vietnam",
+      description: "Gaming KOL and KOC campaigns in Vietnam: casting, briefs, booking and reporting. See how ANBU assigns each creator a role, with case studies and FAQ.",
     },
   },
   "esports-gaming-marketing-sea": {
     vi: {
-      title: "Dịch Vụ Esports Marketing & Gaming Creator Đông Nam Á",
+      title: "Agency Esports Marketing & KOL Game Đông Nam Á",
       description: "ANBU triển khai esports marketing và gaming creator campaigns tại Đông Nam Á, từ casting, livestream, launch PR đến community activation.",
     },
     en: {
-      title: "Esports Marketing & Gaming Creator Agency in Southeast Asia",
-      description: "Grow your game across Southeast Asia with esports marketing, gaming creators, launch PR and community activation from ANBU.",
+      title: "Esports Marketing & KOL Company in Southeast Asia",
+      description: "ANBU is an esports marketing and gaming KOL company for Southeast Asia: creator casting, livestreams, launch PR and community activation. Cases and FAQ.",
     },
   },
   "brand-strategy": {
@@ -156,7 +157,9 @@ export default async function ServiceDetailPage({
   const others = services.filter((s) => s.slug !== service.slug).slice(0, 3);
   const relatedPosts = postsForService(posts, service.slug, 4);
   const narrative = serviceNarrativeBySlug[service.slug];
-  const relatedProjects = projects
+  const answer = serviceAnswers[service.slug];
+  const curated = answer?.projects.flatMap((slug) => projects.filter((p) => p.slug === slug));
+  const relatedProjects = curated ?? projects
     .filter((project) => project.services.some((item) => {
       const normalized = item.toLowerCase();
       if (service.slug === "influencer-marketing") return /influencer|kol|koc/.test(normalized);
@@ -185,6 +188,7 @@ export default async function ServiceDetailPage({
       <JsonLd
         data={[
           serviceLd,
+          ...(answer ? [faqLd(answer.faqs.map((f) => ({ q: t(f.q, locale), a: t(f.a, locale) })))] : []),
           breadcrumbLd(
             [
               { name: "ANBU", path: "" },
@@ -246,6 +250,36 @@ export default async function ServiceDetailPage({
           </Reveal>
         </div>
       </section>
+
+      {answer && (
+        <section className="container-x pt-14 sm:pt-16">
+          <div className="max-w-3xl rounded-3xl border-l-4 border-orange-500 bg-orange-50 px-7 py-6">
+            <h2 className="text-balance font-display text-xl font-bold text-navy-800 sm:text-2xl">{t(answer.question, locale)}</h2>
+            <p className="mt-3 leading-relaxed text-navy-700">{t(answer.answer, locale)}</p>
+          </div>
+          <h2 className="mt-12 font-display text-2xl font-bold text-navy-800">{t(answer.tableTitle, locale)}</h2>
+          <div className="mt-5 overflow-x-auto rounded-2xl border border-navy-100 bg-white">
+            <table className="w-full text-left text-xs sm:text-sm">
+              <thead className="bg-navy-900 text-white">
+                <tr>
+                  {answer.headers.map((h, i) => (
+                    <th key={i} scope="col" className="px-3 py-3 align-bottom font-semibold sm:px-5">{t(h, locale)}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {answer.rows.map((row, i) => (
+                  <tr key={i} className="border-t border-navy-100 align-top">
+                    {row.map((cell, j) => (
+                      <td key={j} className={j === 0 ? "px-3 py-3 font-semibold text-navy-800 sm:px-5" : "px-3 py-3 text-navy-600 sm:px-5"}>{t(cell, locale)}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
 
       <section className="container-x grid gap-10 py-16 sm:py-20 lg:grid-cols-2">
         <Reveal>
@@ -339,6 +373,22 @@ export default async function ServiceDetailPage({
             </Reveal>
           </section>
         </>
+      )}
+
+      {answer && (
+        <section className="container-x py-14 sm:py-16">
+          <h2 className="font-display text-2xl font-bold text-navy-800 sm:text-3xl">
+            {locale === "vi" ? "Câu hỏi thường gặp" : "Frequently asked questions"}
+          </h2>
+          <div className="mt-8 max-w-3xl space-y-3">
+            {answer.faqs.map((f, i) => (
+              <details key={i} className="rounded-2xl border border-navy-100 bg-white p-5">
+                <summary className="cursor-pointer font-display font-bold text-navy-800">{t(f.q, locale)}</summary>
+                <p className="mt-3 leading-relaxed text-navy-600">{t(f.a, locale)}</p>
+              </details>
+            ))}
+          </div>
+        </section>
       )}
 
       {relatedPosts.length > 0 && (

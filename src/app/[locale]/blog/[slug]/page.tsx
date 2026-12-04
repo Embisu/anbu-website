@@ -1,3 +1,4 @@
+import { seoTitles } from "@/content/seoTitles";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
@@ -70,7 +71,7 @@ export async function generateMetadata({
     locale,
     path: `/blog/${activeSlug}`,
     title: t(post.title, locale),
-    seoTitle: post.seoTitle ? t(post.seoTitle, locale) : undefined,
+    seoTitle: post.seoTitle ? t(post.seoTitle, locale) : seoTitles[post.slug]?.[locale],
     description: t(post.excerpt, locale),
     image: postCover,
     type: "article",
