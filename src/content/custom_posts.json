@@ -20,8 +20,8 @@
     },
     "date": "2026-12-07",
     "readingTime": 5,
-    "cover": "/blog-covers/game-app.jpg",
-    "cover_en": "/blog-covers/game-app.jpg",
+    "cover": "/blog-media/1795300000000-flower-cover.jpg",
+    "cover_en": "/blog-media/1795300000000-flower-cover.jpg",
     "focal": "50% 50%",
     "author": "ANBU Team",
     "color": "from-navy-900 to-teal-600",
@@ -72,6 +72,19 @@
         }
       },
       {
+        "type": "image",
+        "src": "/blog-media/1795300000000-flower-target.jpg",
+        "src_en": "/blog-media/1795300000000-flower-target.jpg",
+        "alt": {
+          "vi": "Phi tiêu trúng hồng tâm: đánh đúng nhóm người chơi mục tiêu",
+          "en": "A dart hitting the bullseye: reaching the right target players"
+        },
+        "caption": {
+          "vi": "Đánh đúng người chơi mục tiêu.",
+          "en": "Reaching the right target players."
+        }
+      },
+      {
         "type": "p",
         "text": {
           "vi": "Báo cáo 2026 Southeast Asia Mobile Game Marketing Report của SocialPeta và Gamota ghi nhận game quảng cáo tại thị trường Việt Nam bằng tiếng Việt. Ở creative được báo cáo chọn làm ví dụ, phần nhận xét cho biết nội dung nhắm đến nhóm người chơi casual nữ ở Đông Nam Á. Mô tả của game trên App Store cũng nhấn vào sự thư giãn và phần thưởng bằng hoa, với các mục như \"Trồng Hoa Thư Giãn - Nhận Hoa Liền Tay\".",
@@ -90,6 +103,19 @@
         "text": {
           "vi": "Theo báo cáo SocialPeta, trong giai đoạn từ tháng 2 đến tháng 7/2026, trò chơi ghi nhận hơn 180 ngày quảng cáo tích lũy, tức quảng cáo gần như liên tục, và khoảng 15.000 creative được triển khai.",
           "en": "According to the SocialPeta report, between February and July 2026 the game logged more than 180 cumulative advertising days, meaning it advertised almost continuously, and about 15,000 creatives."
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1795300000000-flower-creatives.jpg",
+        "src_en": "/blog-media/1795300000000-flower-creatives.jpg",
+        "alt": {
+          "vi": "Khoảng 15.000 creative quảng cáo và gameplay gắn với phần thưởng ngoài đời thực",
+          "en": "About 15,000 ad creatives and gameplay linked to a real-world reward"
+        },
+        "caption": {
+          "vi": "Khoảng 15.000 creative và phần thưởng ngoài đời thực (theo SocialPeta).",
+          "en": "About 15,000 creatives and a real-world reward (per SocialPeta)."
         }
       },
       {
@@ -179,6 +205,19 @@
         "text": {
           "vi": "Thế Giới Hoa Viên Của Tôi cho thấy một ý tưởng marketing không nhất thiết phải phức tạp: tìm ra điểm hấp dẫn riêng của sản phẩm, chuyển hóa thành thông điệp phù hợp và tạo ra trải nghiệm đủ thú vị để người chơi chủ động tham gia.",
           "en": "Thế Giới Hoa Viên Của Tôi shows that a marketing idea does not have to be complex: find what is distinctive about the product, turn it into a fitting message and create an experience interesting enough for players to join in."
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1795300000000-flower-lessons.jpg",
+        "src_en": "/blog-media/1795300000000-flower-lessons.jpg",
+        "alt": {
+          "vi": "Ba bài học marketing: nhắm đúng người chơi, đa dạng creative, tạo khoảnh khắc lan truyền",
+          "en": "Three marketing lessons: target the right players, diversify creatives, create moments that spread"
+        },
+        "caption": {
+          "vi": "Ba bài học marketing rút ra từ chiến dịch.",
+          "en": "Three marketing lessons from the campaign."
         }
       },
       {
