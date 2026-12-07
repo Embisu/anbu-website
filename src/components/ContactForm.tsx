@@ -4,6 +4,7 @@ import { useState } from "react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import Icon from "./Icon";
+import { getAttribution, trackEvent } from "@/lib/analytics";
 
 type Status = "idle" | "loading" | "success" | "error";
 type FieldErrors = { name?: string; contact?: string; service?: string; message?: string };
@@ -55,11 +56,10 @@ export default function ContactForm({
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...data, locale }),
+        body: JSON.stringify({ ...data, locale, pagePath: location.pathname, attribution: getAttribution() }),
       });
       if (!res.ok) throw new Error("request failed");
-      const analyticsWindow = window as Window & { dataLayer?: unknown[] };
-      analyticsWindow.dataLayer?.push({ event: "generate_lead", service: String(data.service || ""), market: String(data.market || "") });
+      trackEvent("generate_lead", { service: String(data.service || ""), market: String(data.market || ""), page_path: location.pathname });
       setStatus("success");
       form.reset();
     } catch {

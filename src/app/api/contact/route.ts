@@ -19,7 +19,14 @@ type Payload = {
   message?: string;
   website?: string; // honeypot
   locale?: string;
+  pagePath?: string;
+  attribution?: { landingPage?: string; referrer?: string; utmSource?: string; utmMedium?: string; utmCampaign?: string } | null;
 };
+
+/** Marketing-attribution fields come from the browser: keep them short and plain text. */
+function clip(value: unknown) {
+  return typeof value === "string" ? value.trim().slice(0, 200) : "";
+}
 
 function isValidEmail(email: string) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
@@ -46,6 +53,10 @@ async function sendEmail(entry: Record<string, string>) {
       <li><strong>Expected launch:</strong> ${esc(entry.launchDate) || "-"}</li>
       <li><strong>Brief:</strong> ${esc(entry.briefUrl) || "-"}</li>
       <li><strong>Language:</strong> ${esc(entry.locale) || "-"}</li>
+      <li><strong>Submitted from page:</strong> ${esc(entry.pagePath) || "-"}</li>
+      <li><strong>First landing page:</strong> ${esc(entry.landingPage) || "-"}</li>
+      <li><strong>Referrer:</strong> ${esc(entry.referrer) || "-"}</li>
+      <li><strong>UTM (source / medium / campaign):</strong> ${esc(entry.utmSource) || "-"} / ${esc(entry.utmMedium) || "-"} / ${esc(entry.utmCampaign) || "-"}</li>
     </ul>
     <p><strong>Message:</strong></p>
     <p>${esc(entry.message)}</p>
@@ -109,6 +120,12 @@ export async function POST(request: Request) {
     briefUrl: (body.briefUrl || "").trim(),
     message,
     locale: (body.locale || "").trim(),
+    pagePath: clip(body.pagePath),
+    landingPage: clip(body.attribution?.landingPage),
+    referrer: clip(body.attribution?.referrer),
+    utmSource: clip(body.attribution?.utmSource),
+    utmMedium: clip(body.attribution?.utmMedium),
+    utmCampaign: clip(body.attribution?.utmCampaign),
     createdAt: new Date().toISOString(),
   };
 
