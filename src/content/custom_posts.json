@@ -1,5 +1,916 @@
 [
   {
+    "slug": "thi-truong-game-online-viet-nam-5-rao-can-phat-hanh-game-nuoc-ngoai",
+    "slug_en": "vietnam-online-game-market-5-barriers-to-publishing-foreign-games",
+    "title": {
+      "vi": "Thị trường game online Việt Nam: 5 rào cản khi phát hành game nước ngoài",
+      "en": "Vietnam's Online Game Market: 5 Barriers to Publishing Foreign Games"
+    },
+    "excerpt": {
+      "vi": "Pháp lý, hành vi game thủ, người chơi trả phí, cộng đồng sẵn có và vận hành sau ra mắt: 5 rào cản nhà phát hành quốc tế cần tính trước khi đưa game vào Việt Nam.",
+      "en": "Regulation, player behaviour, paying users, established communities and post-launch operations: five barriers international publishers should plan for before bringing a game to Vietnam."
+    },
+    "seoTitle": {
+      "vi": "5 rào cản khi phát hành game nước ngoài tại Việt Nam",
+      "en": "5 Barriers to Launching a Foreign Game in Vietnam"
+    },
+    "category": {
+      "vi": "Thị trường Game",
+      "en": "Gaming Market"
+    },
+    "date": "2026-12-10",
+    "readingTime": 11,
+    "cover": "/blog-media/1796800000000-vn5-cover.jpg",
+    "cover_en": "/blog-media/1796800000000-vn5-cover.jpg",
+    "focal": "50% 50%",
+    "author": "ANBU Team",
+    "color": "from-navy-900 to-teal-600",
+    "variant": "game",
+    "sources": [
+      {
+        "label": {
+          "vi": "Gamota - Vietnam Mobile Gaming Year-in-Review 2025",
+          "en": "Gamota - Vietnam Mobile Gaming Year-in-Review 2025"
+        },
+        "href": "https://gamota.com/en_GB/gamota-lab/reports/gamota-releases-vietnam-mobile-gaming-year-in-review-2025-report-revenue-reaches-825-million/"
+      },
+      {
+        "label": {
+          "vi": "Gamota - Thị trường game mobile Việt Nam: Những hành vi người chơi nhà phát hành cần biết",
+          "en": "Gamota - Vietnam mobile gaming market: key player behaviours publishers should know"
+        },
+        "href": "https://gamota.com/en_GB/gamota-lab/vietnam-mobile-gaming-market-key-player-behaviors-publishers-should-know/"
+      },
+      {
+        "label": {
+          "vi": "Nghị định 147/2024/NĐ-CP",
+          "en": "Decree 147/2024/ND-CP (in Vietnamese)"
+        },
+        "href": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-147-2024-ND-CP-quan-ly-cung-cap-su-dung-dich-vu-Internet-thong-tin-tren-mang-480755.aspx"
+      },
+      {
+        "label": {
+          "vi": "Niko Partners & Xsolla - Waking the Southeast Asian Giants",
+          "en": "Niko Partners & Xsolla - Waking the Southeast Asian Giants"
+        },
+        "href": "https://nikopartners.com/bulletins-white-papers/waking-the-southeast-asian-giants/"
+      },
+      {
+        "label": {
+          "vi": "PocketGamer.biz - Over 50% of Vietnam population plays mobile games as MMORPGs and 4X dominate spending",
+          "en": "PocketGamer.biz - Over 50% of Vietnam population plays mobile games as MMORPGs and 4X dominate spending"
+        },
+        "href": "https://www.pocketgamer.biz/over-50-of-vietnam-population-plays-mobile-games/"
+      },
+      {
+        "label": {
+          "vi": "Bộ Văn hóa, Thể thao và Du lịch - Hiện tượng văn hóa gắn liền với sự phát triển của game online nhập vai tại Việt Nam",
+          "en": "Ministry of Culture, Sports and Tourism - A cultural phenomenon tied to the growth of online role-playing games in Vietnam (in Vietnamese)"
+        },
+        "href": "https://bvhttdl.gov.vn/hien-tuong-van-hoa-gan-lien-voi-su-phat-trien-cua-game-online-nhap-vai-tai-viet-nam-20251223215125168.htm"
+      },
+      {
+        "label": {
+          "vi": "Vietnam GameVerse 2026 – Cộng đồng Võ Lâm Truyền Kỳ Mobile",
+          "en": "Vietnam GameVerse 2026 - Vo Lam Truyen Ky Mobile community (in Vietnamese)"
+        },
+        "href": "https://vnexpress.net/the-thao/gameverse/de-cu/2026/vo-lam-truyen-ky-mobile-vng-5451"
+      },
+      {
+        "label": {
+          "vi": "CCIA - Vietnam’s Online Services Reforms Leave Gaming Barriers Unresolved (7/2026)",
+          "en": "CCIA - Vietnam’s Online Services Reforms Leave Gaming Barriers Unresolved (7/2026)"
+        },
+        "href": "https://ccianet.org/wp-content/uploads/securepdfs/2026/07/2026-07-30-Vietnams-Online-Services-Reforms-Leave-Gaming-Barriers-Unresolved.pdf"
+      },
+      {
+        "label": {
+          "vi": "Nghị định 116/2026/NĐ-CP (Cổng Thông tin điện tử Chính phủ)",
+          "en": "Decree 116/2026/ND-CP (Government Portal, in Vietnamese)"
+        },
+        "href": "https://vanban.chinhphu.vn/?classid=1&docid=217549&pageid=27160"
+      }
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": {
+          "vi": "Một tựa game nước ngoài muốn phát hành tại Việt Nam thường phải vượt qua 5 rào cản: pháp lý, khác biệt trong hành vi game thủ, chuyển đổi người chơi trả phí, cộng đồng game đã hình thành sẵn và năng lực vận hành sau ra mắt. Thị trường vẫn đáng cân nhắc, khi Gamota ước tính doanh thu game mobile Việt Nam đạt khoảng 825 triệu USD trong năm 2025. Các bước chuẩn bị chung trước khi đầu tư marketing đã có trong bài [Game Publishing in Vietnam](/vi/blog/game-publishing-in-vietnam-nhung-bai-toan-can-giai-truoc-khi-dau-tu-marketing). Bài này tập trung vào những điểm khó với nhà phát hành quốc tế và những việc cần làm trước, trong và sau khi gia nhập thị trường.",
+          "en": "A foreign game entering Vietnam usually has to clear five barriers: regulation, differences in player behaviour, conversion to paying players, established gaming communities, and the capacity to operate after launch. The market is still worth considering: Gamota estimates that Vietnam's mobile game revenue reached about US$825 million in 2025. The general steps to take before investing in marketing are covered in [Game Publishing in Vietnam](/en/blog/game-publishing-in-vietnam-challenges-before-investing-in-marketing). This article focuses on what is difficult for international publishers and what to do before, during and after entering the market."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "1. Rào cản pháp lý khi phát hành game tại Việt Nam",
+          "en": "1. Regulatory barriers to publishing games in Vietnam"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1796800000000-vn5-regulation.jpg",
+        "src_en": "/blog-media/1796800000000-vn5-regulation.jpg",
+        "alt": {
+          "vi": "Rào cản pháp lý khi phát hành game tại Việt Nam: giấy phép, mô hình phát hành và tuân thủ",
+          "en": "Regulatory barriers to game publishing in Vietnam: licences, publishing models and compliance"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Đưa game lên App Store hay Google Play không đồng nghĩa với việc tựa game đó đã đáp ứng đầy đủ điều kiện phát hành tại Việt Nam.",
+          "en": "Putting a game on the App Store or Google Play does not mean it meets all the conditions for publishing in Vietnam."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo [Nghị định 147/2024/NĐ-CP](https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-147-2024-ND-CP-quan-ly-cung-cap-su-dung-dich-vu-Internet-thong-tin-tren-mang-480755.aspx), trò chơi điện tử trên mạng được phân thành bốn nhóm G1, G2, G3 và G4, với những yêu cầu riêng về giấy phép và thủ tục phát hành. Khoản 4 Điều 37 cũng quy định tổ chức, cá nhân nước ngoài cung cấp dịch vụ trò chơi điện tử trên mạng cho người dùng tại Việt Nam, kể cả hình thức xuyên biên giới, phải thành lập doanh nghiệp theo quy định của pháp luật Việt Nam.",
+          "en": "Under [Decree 147/2024/ND-CP](https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-147-2024-ND-CP-quan-ly-cung-cap-su-dung-dich-vu-Internet-thong-tin-tren-mang-480755.aspx), online games are classified into four groups, G1, G2, G3 and G4, each with its own licensing and publishing procedures. Clause 4 of Article 37 also provides that foreign organisations and individuals offering online game services to users in Vietnam, including across borders, must set up an enterprise under Vietnamese law."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Đối với các nhà phát triển game quốc tế, quy định này ảnh hưởng trực tiếp đến việc lựa chọn mô hình phát hành, chi phí đầu tư và kế hoạch ra mắt game.",
+          "en": "For international developers, this directly affects the choice of publishing model, the investment required and the launch plan."
+        }
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "vi": "Mô hình phát hành",
+            "en": "Publishing model"
+          },
+          {
+            "vi": "Lợi thế",
+            "en": "Advantages"
+          },
+          {
+            "vi": "Thách thức",
+            "en": "Challenges"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "vi": "Tự phát hành",
+              "en": "Self-publishing"
+            },
+            {
+              "vi": "Chủ động về định hướng phát triển game, thương hiệu và doanh thu",
+              "en": "Control over the game's direction, brand and revenue"
+            },
+            {
+              "vi": "Chi phí lập doanh nghiệp, đội ngũ, tuân thủ pháp lý; có thể vướng giới hạn vốn nước ngoài",
+              "en": "Cost of a local company, team and legal compliance; possible foreign ownership limits"
+            }
+          ],
+          [
+            {
+              "vi": "Hợp tác với nhà phát hành Việt Nam",
+              "en": "Partnering with a Vietnamese publisher"
+            },
+            {
+              "vi": "Tận dụng kinh nghiệm phát hành, hệ thống phân phối và nguồn lực địa phương",
+              "en": "Uses local publishing experience, distribution and resources"
+            },
+            {
+              "vi": "Chia sẻ doanh thu và quyền quyết định trong quá trình vận hành game",
+              "en": "Shared revenue and shared decisions during operation"
+            }
+          ],
+          [
+            {
+              "vi": "Đồng phát hành",
+              "en": "Co-publishing"
+            },
+            {
+              "vi": "Kết hợp thế mạnh phát triển game và năng lực phát hành của hai bên",
+              "en": "Combines both sides' development and publishing strengths"
+            },
+            {
+              "vi": "Phân chia quyền lợi và trách nhiệm vận hành",
+              "en": "Rights and operating responsibilities have to be divided"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Nhà phát hành nước ngoài cũng cần tính đến giới hạn vốn, vì lập doanh nghiệp tại Việt Nam không đồng nghĩa với việc được sở hữu 100%. Theo [CCIA](https://ccianet.org/wp-content/uploads/securepdfs/2026/07/2026-07-30-Vietnams-Online-Services-Reforms-Leave-Gaming-Barriers-Unresolved.pdf) (hiệp hội ngành công nghệ có trụ sở tại Mỹ), vốn nước ngoài trong lĩnh vực game online bị giới hạn ở mức 49% theo cam kết WTO. CCIA cũng cho rằng với doanh nghiệp thuộc các nước CPTPP, giới hạn này đã hết hiệu lực từ năm 2024, vì vậy cần luật sư xác nhận cho từng trường hợp.",
+          "en": "Foreign publishers also need to account for ownership limits, because setting up a company in Vietnam does not mean owning 100% of it. According to [CCIA](https://ccianet.org/wp-content/uploads/securepdfs/2026/07/2026-07-30-Vietnams-Online-Services-Reforms-Leave-Gaming-Barriers-Unresolved.pdf), a US-based technology industry association, foreign capital in online games is capped at 49% under Vietnam's WTO commitments. CCIA also argues that for companies from CPTPP members this limit expired in 2024, so each case should be confirmed with a lawyer."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Quy định cũng đang thay đổi. Nghị định 147 đã được sửa đổi một phần bởi [Nghị định 116/2026/NĐ-CP](https://vanban.chinhphu.vn/?classid=1&docid=217549&pageid=27160), có hiệu lực từ ngày 8/4/2026, và Bộ Văn hóa, Thể thao và Du lịch đã công bố dự thảo sửa đổi tiếp vào tháng 7/2026. Nhà phát hành nên đối chiếu văn bản đang có hiệu lực tại thời điểm nộp hồ sơ.",
+          "en": "The rules are also changing. Decree 147 has been partly amended by [Decree 116/2026/ND-CP](https://vanban.chinhphu.vn/?classid=1&docid=217549&pageid=27160), effective from 8 April 2026, and the Ministry of Culture, Sports and Tourism released a further draft amendment in July 2026. Publishers should check the text in force at the time they file."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Bên cạnh giấy phép, những yêu cầu liên quan đến xác thực tài khoản, phân loại độ tuổi và quản lý thời gian chơi của người dưới 18 tuổi cũng có thể đòi hỏi nhà phát triển điều chỉnh hệ thống game.",
+          "en": "Beyond licensing, requirements on account verification, age rating and play-time management for users under 18 may also require developers to adjust the game's systems."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Nếu chỉ xem xét những yêu cầu này khi chiến dịch pre-launch đã bắt đầu, nhà phát hành có thể phải thay đổi hệ thống kỹ thuật, trì hoãn thời điểm mở server hoặc điều chỉnh toàn bộ kế hoạch truyền thông.",
+          "en": "If these requirements are only examined once the pre-launch campaign has started, the publisher may have to change technical systems, delay the server opening or revise the whole communication plan."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Vì vậy, rà soát pháp lý và lựa chọn đối tác phát hành cần được thực hiện ngay từ giai đoạn nghiên cứu thị trường, trước khi đầu tư nguồn lực lớn vào chiến dịch ra mắt game.",
+          "en": "Legal review and the choice of a publishing partner should therefore happen at the market research stage, before significant resources go into the launch campaign."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "2. Sự khác biệt trong hành vi và nhu cầu của game thủ Việt Nam",
+          "en": "2. Different behaviour and needs among Vietnamese gamers"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1796800000000-vn5-behaviour.jpg",
+        "src_en": "/blog-media/1796800000000-vn5-behaviour.jpg",
+        "alt": {
+          "vi": "Khác biệt trong hành vi và nhu cầu của game thủ Việt Nam",
+          "en": "Differences in Vietnamese gamers' behaviour and preferences"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Một tựa game thành công tại Trung Quốc, Hàn Quốc hay Nhật Bản chưa chắc sẽ đạt kết quả tương tự tại Việt Nam. Ngay cả khi yêu thích cùng một thể loại game, người chơi ở mỗi thị trường vẫn có những kỳ vọng khác nhau về gameplay, hệ thống nhân vật, cơ chế phát triển và nội dung cập nhật.",
+          "en": "A game that succeeds in China, South Korea or Japan will not necessarily achieve the same results in Vietnam. Even when they like the same genre, players in each market expect different things from gameplay, character systems, progression and content updates."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo báo cáo của Gamota, MMORPG và 4X Strategy là những thể loại đóng góp đáng kể vào doanh thu game mobile Việt Nam năm 2025. Trong Top 50 game được phân tích, các tựa game mang chủ đề Fantasy chiếm 22% lượt cài đặt nhưng đóng góp tới 31% doanh thu.",
+          "en": "According to Gamota, MMORPG and 4X Strategy were among the genres contributing significantly to Vietnam's mobile game revenue in 2025. Among the Top 50 games analysed, Fantasy-themed titles accounted for 22% of installs but as much as 31% of revenue."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Tuy nhiên, mức độ phổ biến của một thể loại không đồng nghĩa với việc mọi tựa game thuộc thể loại đó đều có cơ hội thành công.",
+          "en": "However, a popular genre does not mean that every game in it has a chance to succeed."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Võ Lâm Truyền Kỳ là một ví dụ cho thấy sự gắn kết lâu dài giữa game thủ Việt và dòng game MMORPG kiếm hiệp. Sau hơn hai thập kỷ hiện diện tại Việt Nam, thương hiệu này vẫn duy trì được sức hút thông qua hệ thống bang hội, các hoạt động cộng đồng và giải đấu.",
+          "en": "Vo Lam Truyen Ky shows the long bond between Vietnamese gamers and wuxia MMORPGs. After more than two decades in Vietnam, the franchise still draws players through its guild system, community activities and tournaments."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Đối với một MMORPG mới, đồ họa, hệ thống chiến đấu hay phần thưởng tân thủ là chưa đủ để cạnh tranh. Nhà phát hành còn phải thuyết phục những người chơi đã dành nhiều năm phát triển nhân vật, xây dựng bang hội và thiết lập các mối quan hệ trong những tựa game khác.",
+          "en": "For a new MMORPG, graphics, combat or newbie rewards are not enough to compete. The publisher also has to persuade players who have spent years developing characters, building guilds and forming relationships in other games."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Trước khi phát hành, nhà phát triển cần làm rõ ba vấn đề:",
+          "en": "Before publishing, developers need to answer three questions:"
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          {
+            "vi": "**Nhu cầu người chơi:** Game thủ Việt đang tìm kiếm những trải nghiệm nào ở thể loại game này?",
+            "en": "**Player needs:** What experiences are Vietnamese gamers looking for in this genre?"
+          },
+          {
+            "vi": "**Lợi thế cạnh tranh:** Tựa game có điểm gì khác biệt so với những game cùng thể loại đang phổ biến tại Việt Nam?",
+            "en": "**Competitive edge:** What makes the game different from popular titles of the same genre in Vietnam?"
+          },
+          {
+            "vi": "**Khả năng giữ chân:** Gameplay, hệ thống phát triển nhân vật và nội dung cập nhật có đủ sức giữ chân người chơi lâu dài không?",
+            "en": "**Retention:** Are the gameplay, character progression and content updates strong enough to keep players for the long term?"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Đây cũng là cơ sở để xây dựng chiến lược bản địa hóa. Thay vì chỉ dịch giao diện và cốt truyện sang tiếng Việt, nhà phát hành cần quan tâm đến thuật ngữ gameplay, hướng dẫn tân thủ, lịch sự kiện, hệ thống phần thưởng và cách truyền tải những điểm hấp dẫn của game đến cộng đồng.",
+          "en": "This is also the basis for a localisation strategy. Rather than only translating the interface and story into Vietnamese, publishers need to consider gameplay terminology, the new-player tutorial, the event calendar, the reward system and how the game's appeal is communicated to the community."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Hiểu đúng nhu cầu của game thủ Việt ngay từ đầu sẽ giúp nhà phát hành hạn chế tình trạng game có lượng tải lớn trong những ngày đầu nhưng nhanh chóng mất đi người chơi sau khi ra mắt.",
+          "en": "Understanding Vietnamese gamers correctly from the start helps publishers avoid a game that is downloaded heavily in the first days and then loses players quickly after launch."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "3. Rào cản thương mại hóa và chuyển đổi người chơi trả phí",
+          "en": "3. Monetisation barriers and paying-player conversion"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1796800000000-vn5-monetisation.jpg",
+        "src_en": "/blog-media/1796800000000-vn5-monetisation.jpg",
+        "alt": {
+          "vi": "Rào cản thương mại hóa và chuyển đổi người chơi trả phí",
+          "en": "Monetisation barriers and paying-player conversion"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Thu hút được nhiều người chơi là một chuyện, thuyết phục họ chi tiền trong game lại là một bài toán khác.",
+          "en": "Attracting many players is one thing. Persuading them to spend money in the game is a different problem."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo nghiên cứu [Waking the Southeast Asian Giants](https://nikopartners.com/bulletins-white-papers/waking-the-southeast-asian-giants/) của Niko Partners và Xsolla, phương thức thanh toán nội địa đóng vai trò quan trọng trong hành vi chi tiêu của game thủ Đông Nam Á. Tại Việt Nam, MoMo là một trong những phương thức thanh toán nổi bật được ghi nhận.",
+          "en": "According to [Waking the Southeast Asian Giants](https://nikopartners.com/bulletins-white-papers/waking-the-southeast-asian-giants/), a study by Niko Partners and Xsolla, local payment methods play an important role in how Southeast Asian gamers spend. In Vietnam, MoMo is recorded as one of the prominent ones."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Sự hiện diện của các kênh nạp game ngoài ứng dụng cũng khiến dữ liệu doanh thu trên App Store và Google Play chưa chắc phản ánh đầy đủ mức chi tiêu thực tế của game thủ.",
+          "en": "Top-up channels outside the app stores also mean that App Store and Google Play revenue data may not fully reflect what gamers actually spend."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Tích hợp ví điện tử và quy đổi giá từ USD sang VND mới là bước đầu của việc bản địa hóa hệ thống nạp game. Nhà phát hành còn cần xem xét giá gói nạp đầu tiên, giá trị của vật phẩm, chương trình ưu đãi và sự cân bằng trải nghiệm giữa người chơi trả phí và không trả phí.",
+          "en": "Integrating e-wallets and converting prices from USD to VND is only the first step in localising the top-up system. Publishers should also look at the price of the first top-up pack, item value, promotions and the balance between paying and non-paying players."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Một hệ thống nạp game thuận tiện có thể giúp giảm trở ngại khi thanh toán, nhưng quyết định chi tiền vẫn phụ thuộc vào trải nghiệm gameplay và giá trị mà người chơi nhận được.",
+          "en": "A convenient top-up system can reduce friction at payment, but the decision to spend still depends on the gameplay and the value players receive."
+        }
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Chi phí thu hút người chơi thấp chưa chắc mang lại doanh thu cao",
+          "en": "Cheap player acquisition does not guarantee high revenue"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Lượt tải cao chưa chắc đi cùng doanh thu cao. Theo Gamota (dẫn số liệu AppMagic), trong năm 2025 chỉ 12 trong 50 game được tải nhiều nhất tại Việt Nam cũng nằm trong Top 50 doanh thu. Khi triển khai User Acquisition (UA), nhiều nhà phát hành sử dụng chi phí trên mỗi lượt cài đặt (CPI) để đánh giá hiệu quả chiến dịch. Tuy nhiên, CPI thấp không đồng nghĩa với việc chiến dịch thu hút được những game thủ có khả năng gắn bó và chi tiêu lâu dài.",
+          "en": "A high number of downloads does not necessarily come with high revenue. According to Gamota (citing AppMagic data), only 12 of the 50 most downloaded games in Vietnam in 2025 were also in the Top 50 by revenue. When running User Acquisition (UA), many publishers use cost per install (CPI) to judge a campaign. A low CPI, however, does not mean the campaign attracts players who will stay and spend over the long term."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Giả sử một nhà phát hành triển khai hai chiến dịch quảng bá game với cùng mức ngân sách:",
+          "en": "Suppose a publisher runs two campaigns for a game with the same budget:"
+        }
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "vi": "Chỉ số",
+            "en": "Metric"
+          },
+          {
+            "vi": "Chiến dịch A",
+            "en": "Campaign A"
+          },
+          {
+            "vi": "Chiến dịch B",
+            "en": "Campaign B"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "vi": "Ngân sách",
+              "en": "Budget"
+            },
+            {
+              "vi": "10.000 USD",
+              "en": "US$10,000"
+            },
+            {
+              "vi": "10.000 USD",
+              "en": "US$10,000"
+            }
+          ],
+          [
+            {
+              "vi": "CPI",
+              "en": "CPI"
+            },
+            {
+              "vi": "0,50 USD",
+              "en": "US$0.50"
+            },
+            {
+              "vi": "1,00 USD",
+              "en": "US$1.00"
+            }
+          ],
+          [
+            {
+              "vi": "Lượt cài đặt game",
+              "en": "Game installs"
+            },
+            {
+              "vi": "20.000",
+              "en": "20,000"
+            },
+            {
+              "vi": "10.000",
+              "en": "10,000"
+            }
+          ],
+          [
+            {
+              "vi": "Tỷ lệ người chơi trả phí",
+              "en": "Paying-player rate"
+            },
+            {
+              "vi": "1,5%",
+              "en": "1.5%"
+            },
+            {
+              "vi": "5%",
+              "en": "5%"
+            }
+          ],
+          [
+            {
+              "vi": "Số người chơi trả phí",
+              "en": "Paying players"
+            },
+            {
+              "vi": "300",
+              "en": "300"
+            },
+            {
+              "vi": "500",
+              "en": "500"
+            }
+          ],
+          [
+            {
+              "vi": "Chi phí thu hút một người chơi trả phí",
+              "en": "Cost per paying player"
+            },
+            {
+              "vi": "33,33 USD",
+              "en": "US$33.33"
+            },
+            {
+              "vi": "20,00 USD",
+              "en": "US$20.00"
+            }
+          ]
+        ],
+        "caption": {
+          "vi": "Số liệu giả định nhằm minh họa sự khác biệt giữa hiệu quả thu hút lượt tải game và hiệu quả chuyển đổi người chơi trả phí trong cùng kỳ đo lường.",
+          "en": "Hypothetical figures illustrating the difference between efficiency at winning downloads and efficiency at converting paying players, over the same measurement period."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Mặc dù CPI của chiến dịch B cao gấp đôi, chi phí thu hút một người chơi trả phí lại thấp hơn 40% so với chiến dịch A.",
+          "en": "Although campaign B's CPI is twice as high, its cost per paying player is 40% lower than campaign A's."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Ví dụ này cho thấy nhà phát hành không nên chỉ tập trung vào việc tối ưu lượt tải game. Việc tiếp cận đúng nhóm game thủ yêu thích thể loại, có nhu cầu trải nghiệm và khả năng gắn bó lâu dài cũng quan trọng không kém.",
+          "en": "The example shows that publishers should not focus only on optimising downloads. Reaching the right group of gamers, those who like the genre, want to play and are likely to stay, matters just as much."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Để đánh giá hiệu quả kinh doanh tại Việt Nam, nhà phát hành cần theo dõi đồng thời CPI, tỷ lệ người chơi trả phí, ARPPU, LTV và ROAS thay vì áp dụng nguyên vẹn các chỉ số từ những thị trường đã phát hành trước đó.",
+          "en": "To judge business performance in Vietnam, publishers should track CPI, paying-player rate, ARPPU, LTV and ROAS together, instead of applying benchmarks from previously launched markets unchanged."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "4. Cạnh tranh với hệ sinh thái cộng đồng game nội địa",
+          "en": "4. Competing with local gaming community ecosystems"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1796800000000-vn5-community.jpg",
+        "src_en": "/blog-media/1796800000000-vn5-community.jpg",
+        "alt": {
+          "vi": "Cạnh tranh với hệ sinh thái cộng đồng game nội địa",
+          "en": "Competition with the local gaming community ecosystem"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Một tựa game nước ngoài vào Việt Nam phải cạnh tranh với cả những game cùng thể loại lẫn hệ thống streamer, creator, bang hội và cộng đồng mà các game đó đã xây dựng qua nhiều năm.",
+          "en": "A foreign game entering Vietnam competes both with games of the same genre and with the streamers, creators, guilds and communities those games have built over many years."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Đây là lợi thế mà ngân sách quảng cáo khó có thể tạo ra trong thời gian ngắn.",
+          "en": "This is an advantage that an advertising budget can hardly create in a short time."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Với những thể loại có tính cộng đồng cao như MMORPG, MOBA hay SLG, việc chọn game thường gắn với nơi bạn bè, đồng đội và bang hội của người chơi đang hoạt động.",
+          "en": "In highly social genres such as MMORPG, MOBA or SLG, the choice of game is often tied to where a player's friends, teammates and guild are active."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Một MMORPG mới có thể sở hữu đồ họa ấn tượng, nhưng việc thuyết phục cả một bang hội chuyển sang game mới vẫn là thách thức. Tương tự, một tựa game MOBA, ngoài hệ thống tướng và cơ chế chiến đấu, còn phải xây dựng cộng đồng thi đấu, đội ngũ streamer và hệ sinh thái giải đấu đủ hấp dẫn.",
+          "en": "A new MMORPG may have impressive graphics, but convincing a whole guild to move to a new game is still difficult. Likewise, a MOBA needs more than a hero roster and combat mechanics: it has to build a competitive community, a group of streamers and a tournament ecosystem that are attractive enough."
+        }
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Mỗi thể loại game cần một chiến lược tiếp cận cộng đồng riêng",
+          "en": "Each genre needs its own community approach"
+        }
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "vi": "Thể loại game",
+            "en": "Game genre"
+          },
+          {
+            "vi": "Rào cản cạnh tranh",
+            "en": "Competitive barrier"
+          },
+          {
+            "vi": "Hướng tiếp cận đề xuất",
+            "en": "Suggested approach"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "vi": "MMORPG",
+              "en": "MMORPG"
+            },
+            {
+              "vi": "Người chơi gắn bó với nhân vật và bang hội hiện tại",
+              "en": "Players are attached to their current characters and guilds"
+            },
+            {
+              "vi": "Tuyển bang hội, hợp tác với trưởng guild",
+              "en": "Recruit guilds, work with guild leaders"
+            }
+          ],
+          [
+            {
+              "vi": "MOBA, FPS",
+              "en": "MOBA, FPS"
+            },
+            {
+              "vi": "Cộng đồng thi đấu và hệ sinh thái esports đã hình thành",
+              "en": "A competitive community and esports ecosystem already exist"
+            },
+            {
+              "vi": "Gaming Creator, showmatch, giải đấu cộng đồng",
+              "en": "Gaming creators, showmatches, community tournaments"
+            }
+          ],
+          [
+            {
+              "vi": "Anime RPG, Gacha",
+              "en": "Anime RPG, Gacha"
+            },
+            {
+              "vi": "Cạnh tranh về IP, nhân vật và cốt truyện",
+              "en": "Competition on IP, characters and story"
+            },
+            {
+              "vi": "Anime Creator, cosplay, review nhân vật",
+              "en": "Anime creators, cosplay, character reviews"
+            }
+          ],
+          [
+            {
+              "vi": "SLG, 4X Strategy",
+              "en": "SLG, 4X Strategy"
+            },
+            {
+              "vi": "Người chơi đã đầu tư thời gian và nguồn lực vào các liên minh",
+              "en": "Players have invested time and resources in alliances"
+            },
+            {
+              "vi": "Tuyển liên minh, creator chuyên về chiến thuật",
+              "en": "Recruit alliances, strategy-focused creators"
+            }
+          ],
+          [
+            {
+              "vi": "Casual Game",
+              "en": "Casual games"
+            },
+            {
+              "vi": "Nhiều game thay thế, người chơi dễ bỏ sang game khác",
+              "en": "Many substitutes, players switch easily"
+            },
+            {
+              "vi": "Short-form video, UGC, Lifestyle Creator",
+              "en": "Short-form video, UGC, lifestyle creators"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Thay vì lựa chọn KOL chỉ dựa trên số lượng người theo dõi, nhà phát hành nên ưu tiên những creator có tệp khán giả phù hợp với thể loại game.",
+          "en": "Instead of choosing KOLs by follower count alone, publishers should prioritise creators whose audience fits the game's genre."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Chẳng hạn, với Anime RPG, creator chuyên phân tích cốt truyện, nhân vật hoặc anime có thể giúp game tiếp cận đúng nhóm khán giả quan tâm đến IP. Trong khi đó, với MMORPG và SLG, những người có ảnh hưởng trong bang hội hoặc liên minh có thể giúp nhà phát hành tiếp cận cả một nhóm game thủ thay vì từng cá nhân riêng lẻ.",
+          "en": "For an Anime RPG, for example, creators who analyse story, characters or anime can help the game reach people interested in the IP. For MMORPG and SLG, influential figures within guilds or alliances can help the publisher reach a whole group of players rather than individuals."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Việc xây dựng cộng đồng cũng nên bắt đầu từ giai đoạn pre-launch. Ngoài mục tiêu thu hút đăng ký trước, đây là thời điểm để giới thiệu gameplay, ghi nhận phản hồi, tuyển bang hội và hình thành nhóm người chơi nòng cốt trước ngày mở server.",
+          "en": "Community building should also start at pre-launch. Beyond collecting pre-registrations, this is the time to show gameplay, gather feedback, recruit guilds and form a core group of players before the server opens."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Một cộng đồng được xây dựng từ sớm sẽ tạo nền tảng cho các hoạt động KOL Marketing, PR và quảng cáo khi game chính thức ra mắt.",
+          "en": "A community built early gives KOL marketing, PR and advertising a foundation to work from when the game officially launches."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "5. Thách thức vận hành và giữ chân người chơi sau khi ra mắt",
+          "en": "5. Operating and retaining players after launch"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1796800000000-vn5-retention.jpg",
+        "src_en": "/blog-media/1796800000000-vn5-retention.jpg",
+        "alt": {
+          "vi": "Thách thức vận hành và giữ chân người chơi sau khi ra mắt",
+          "en": "Post-launch operations and player retention challenges"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Ngày mở server có thể là thời điểm một tựa game nhận được nhiều sự quan tâm nhất, nhưng cũng là lúc nhà phát hành bắt đầu đối mặt với những thách thức thực sự trong quá trình vận hành.",
+          "en": "Server opening day may be when a game gets the most attention, and it is also when the publisher starts to face the real challenges of operating it."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Đối với game online, người chơi liên tục kỳ vọng vào những bản cập nhật mới, sự kiện trong game, nhân vật, trang phục và các nội dung giúp duy trì trải nghiệm. Nếu tốc độ cập nhật hoặc chất lượng vận hành không đáp ứng kỳ vọng, sức hút của game trong giai đoạn ra mắt có thể nhanh chóng suy giảm.",
+          "en": "Online game players keep expecting new updates, in-game events, characters, outfits and content that sustain the experience. If the pace of updates or the quality of operations falls short, the appeal built up at launch can fade quickly."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Một khó khăn của mô hình phát hành quốc tế là khoảng cách giữa đội ngũ vận hành tại Việt Nam và nhà phát triển game ở nước ngoài.",
+          "en": "One difficulty of international publishing is the distance between the operations team in Vietnam and the developer abroad."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Chẳng hạn, khi cộng đồng game thủ Việt phản ứng với tỷ lệ gacha, giá gói nạp, phần thưởng sự kiện, lỗi server hoặc sự mất cân bằng giữa các nhân vật, đội ngũ Community tại Việt Nam có thể nhanh chóng ghi nhận vấn đề. Tuy nhiên, nếu mọi quyết định điều chỉnh đều phụ thuộc vào nhà phát triển nước ngoài, thời gian xử lý có thể kéo dài hơn kỳ vọng của người chơi.",
+          "en": "For example, when Vietnamese gamers react to gacha rates, top-up pack prices, event rewards, server errors or character imbalance, the community team in Vietnam can spot the problem quickly. But if every adjustment depends on the foreign developer, the fix may take longer than players expect."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Khi những phản hồi tiêu cực xuất hiện đồng thời trên nhiều hội nhóm Facebook, fanpage và kênh creator, một vấn đề trong game có thể nhanh chóng trở thành khủng hoảng truyền thông.",
+          "en": "When negative feedback appears at the same time across Facebook groups, fan pages and creator channels, an in-game problem can quickly become a communications crisis."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Để hạn chế rủi ro này, nhà phát hành cần chuẩn bị năng lực vận hành game tại Việt Nam ngay từ trước khi ra mắt, tập trung vào:",
+          "en": "To limit this risk, publishers need to prepare local operating capacity before launch, focusing on:"
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          {
+            "vi": "**LiveOps:** Xây dựng lịch cập nhật, sự kiện trong game và chương trình ưu đãi phù hợp với các dịp lễ tại Việt Nam như Tết Nguyên đán hay Trung thu.",
+            "en": "**LiveOps:** Build an update calendar, in-game events and offers around Vietnamese holidays such as Lunar New Year and the Mid-Autumn Festival."
+          },
+          {
+            "vi": "**Customer Support:** Hỗ trợ game thủ bằng tiếng Việt, xử lý các vấn đề về tài khoản, giao dịch và lỗi trong game.",
+            "en": "**Customer Support:** Help gamers in Vietnamese with account, transaction and in-game bug issues."
+          },
+          {
+            "vi": "**Community Management:** Duy trì tương tác với cộng đồng, theo dõi phản hồi và phát hiện sớm những vấn đề ảnh hưởng đến trải nghiệm chơi game.",
+            "en": "**Community Management:** Keep engaging with the community, follow feedback and spot problems that affect the play experience early."
+          },
+          {
+            "vi": "**Game Feedback:** Thiết lập quy trình tổng hợp phản hồi của game thủ và phối hợp với nhà phát triển để xử lý các vấn đề phát sinh.",
+            "en": "**Game Feedback:** Set up a process for collecting player feedback and work with the developer to resolve the issues raised."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Hiệu quả vận hành không nên chỉ được đánh giá thông qua lượt tương tác trên mạng xã hội. Những chỉ số như D7/D30 Retention, lượng người chơi hoạt động, tỷ lệ người chơi quay trở lại và LTV sẽ giúp nhà phát hành hiểu rõ hơn về sức sống của game sau giai đoạn launch.",
+          "en": "Operating performance should not be judged by social media engagement alone. Metrics such as D7/D30 retention, active players, return rate and LTV show how healthy the game is after the launch phase."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Khi hoạt động marketing và vận hành game được triển khai đồng bộ, nhà phát hành giữ được cộng đồng hiện tại và có thêm cơ hội thu hút người chơi mới thông qua chính cộng đồng đó.",
+          "en": "When marketing and game operations run in step, the publisher keeps its current community and gains more chances to attract new players through that same community."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "6. Nhà phát hành quốc tế cần chuẩn bị gì khi gia nhập thị trường Việt Nam?",
+          "en": "6. What should international publishers prepare before entering Vietnam?"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1796800000000-vn5-checklist.jpg",
+        "src_en": "/blog-media/1796800000000-vn5-checklist.jpg",
+        "alt": {
+          "vi": "Nhà phát hành quốc tế cần chuẩn bị gì trước khi vào thị trường Việt Nam",
+          "en": "What international game publishers should prepare before entering the Vietnamese market"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Nhà phát hành cần xây dựng chiến lược phù hợp với từng giai đoạn, từ nghiên cứu thị trường, chuẩn bị ra mắt đến phát triển cộng đồng và duy trì lượng người chơi lâu dài.",
+          "en": "Publishers need a strategy for each stage, from market research and launch preparation to community growth and long-term player retention."
+        }
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "vi": "Giai đoạn",
+            "en": "Stage"
+          },
+          {
+            "vi": "Hoạt động trọng tâm",
+            "en": "Key activities"
+          },
+          {
+            "vi": "Mục tiêu",
+            "en": "Goal"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "vi": "Market Validation",
+              "en": "Market Validation"
+            },
+            {
+              "vi": "Rà soát pháp lý, nghiên cứu game thủ, phân tích đối thủ cùng thể loại",
+              "en": "Legal review, gamer research, competitor analysis within the genre"
+            },
+            {
+              "vi": "Đánh giá tiềm năng phát hành game tại Việt Nam",
+              "en": "Assess the potential of publishing in Vietnam"
+            }
+          ],
+          [
+            {
+              "vi": "Pre-launch",
+              "en": "Pre-launch"
+            },
+            {
+              "vi": "Bản địa hóa game, thử nghiệm thông điệp, lựa chọn creator và xây dựng cộng đồng",
+              "en": "Localise the game, test messages, select creators and build a community"
+            },
+            {
+              "vi": "Thu hút đăng ký trước và hình thành nhóm người chơi nòng cốt",
+              "en": "Collect pre-registrations and form a core player group"
+            }
+          ],
+          [
+            {
+              "vi": "Launch",
+              "en": "Launch"
+            },
+            {
+              "vi": "Quảng cáo, KOL Marketing, PR, livestream và Community Activation",
+              "en": "Advertising, KOL marketing, PR, livestreams and community activation"
+            },
+            {
+              "vi": "Thu hút lượt tải và thúc đẩy game thủ trải nghiệm",
+              "en": "Drive downloads and get gamers to try the game"
+            }
+          ],
+          [
+            {
+              "vi": "Post-launch",
+              "en": "Post-launch"
+            },
+            {
+              "vi": "LiveOps, chăm sóc cộng đồng, truyền thông bản cập nhật và tối ưu hệ thống nạp game",
+              "en": "LiveOps, community care, update communication and top-up system tuning"
+            },
+            {
+              "vi": "Giữ chân người chơi và tăng trưởng doanh thu",
+              "en": "Retain players and grow revenue"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Mức độ của 5 rào cản không giống nhau giữa các tựa game. Game casual thường ít phụ thuộc vào bang hội và giải đấu, còn MMORPG hay SLG chịu sức ép cộng đồng lớn hơn. Số liệu doanh thu trong bài là ước tính cho game mobile, vì vậy nhà phát hành cần kiểm tra lại theo thể loại và nền tảng của từng sản phẩm.",
+          "en": "The weight of the five barriers differs from game to game. Casual games usually depend less on guilds and tournaments, while MMORPG and SLG titles face much stronger community pressure. The revenue figures in this article are estimates for mobile games, so publishers should check them against the genre and platform of each product."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Thị trường game online Việt Nam vẫn mở ra nhiều cơ hội cho các nhà phát hành quốc tế. Tuy nhiên, bên cạnh gameplay hấp dẫn và chiến dịch ra mắt có độ phủ lớn, một tựa game cần khả năng thích nghi với hành vi game thủ và xây dựng cộng đồng phù hợp với thị trường địa phương.",
+          "en": "Vietnam's online game market still offers many opportunities to international publishers. Alongside strong gameplay and a wide-reaching launch campaign, however, a game needs to adapt to player behaviour and build a community that fits the local market."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Với kinh nghiệm triển khai [Game Marketing](/vi/services/game-app-marketing) tại Việt Nam, ANBU đồng hành cùng các nhà phát hành quốc tế từ nghiên cứu thị trường, bản địa hóa truyền thông đến KOL Marketing và Community Marketing, xây dựng chiến lược phù hợp với từng thể loại game và từng giai đoạn phát hành.",
+          "en": "With experience in [Game Marketing](/en/services/game-app-marketing) in Vietnam, ANBU works with international publishers from market research and localised communication to KOL marketing and community marketing, building a strategy for each genre and each stage of publishing."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "[Liên hệ ANBU](/vi/contact) để trao đổi về kế hoạch phát hành game tại Việt Nam.",
+          "en": "[Contact ANBU](/en/contact) to discuss your game publishing plan in Vietnam."
+        }
+      }
+    ]
+  },
+  {
     "slug": "game-trong-hoa-phan-thuong-hoa-tuoi-bai-hoc-marketing-game-mobile",
     "slug_en": "flower-garden-game-real-bouquet-reward-mobile-marketing-lessons",
     "title": {
@@ -5713,6 +6624,13 @@
           "vi": "**Xem thêm:** [Tiềm năng phát triển của thị trường game Indie tại Việt Nam](/vi/blog/tiem-nang-thi-truong-game-indie-viet-nam).",
           "en": "**See also:** [Vietnam's Indie Game Market: Growth Potential and Opportunities](/en/blog/potential-of-the-indie-game-market-in-vietnam)."
         }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "**Xem thêm:** [Thị trường game online Việt Nam: 5 rào cản khi phát hành game nước ngoài](/vi/blog/thi-truong-game-online-viet-nam-5-rao-can-phat-hanh-game-nuoc-ngoai).",
+          "en": "**See also:** [Vietnam's Online Game Market: 5 Barriers to Publishing Foreign Games](/en/blog/vietnam-online-game-market-5-barriers-to-publishing-foreign-games)."
+        }
       }
     ],
     "slug_en": "game-publishing-in-vietnam-challenges-before-investing-in-marketing",
@@ -8420,6 +9338,13 @@
         "text": {
           "vi": "Cần nghiên cứu thị trường game? **Liên hệ ANBU** để có insight người chơi và xây dựng chiến lược phù hợp.",
           "en": "Need to conduct gaming market research? **Contact ANBU** to gain player insights and develop a tailored strategy."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "**Xem thêm:** [Thị trường game online Việt Nam: 5 rào cản khi phát hành game nước ngoài](/vi/blog/thi-truong-game-online-viet-nam-5-rao-can-phat-hanh-game-nuoc-ngoai).",
+          "en": "**See also:** [Vietnam's Online Game Market: 5 Barriers to Publishing Foreign Games](/en/blog/vietnam-online-game-market-5-barriers-to-publishing-foreign-games)."
         }
       }
     ]

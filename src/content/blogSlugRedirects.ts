@@ -78,6 +78,7 @@ export const blogViToEnSlug: Record<string, string> = {
   "tiep-thi-noi-dung-game-tai-thai-lan-ban-dia-hoa-khong-chi-dich-thuat": "game-content-marketing-thailand-localization-beyond-translation",
   "tiem-nang-thi-truong-game-indie-viet-nam": "potential-of-the-indie-game-market-in-vietnam",
   "esports-tiep-can-game-thu-gen-z-tai-viet-nam": "is-esports-an-effective-touchpoint-to-reach-gen-z-gamers",
+  "thi-truong-game-online-viet-nam-5-rao-can-phat-hanh-game-nuoc-ngoai": "vietnam-online-game-market-5-barriers-to-publishing-foreign-games",
 };
 
 
