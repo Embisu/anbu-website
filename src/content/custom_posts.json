@@ -12724,6 +12724,19 @@
         }
       },
       {
+        "type": "image",
+        "src": "/blog-media/1798000000000-onboarding-step-by-step.jpg",
+        "src_en": "/blog-media/1798000000000-onboarding-step-by-step.jpg",
+        "alt": {
+          "vi": "Màn hình Clash Royale và Toon Blast trên hai điện thoại: onboarding từng bước trong game mobile",
+          "en": "Clash Royale and Toon Blast screens on two phones: step-by-step onboarding in mobile games"
+        },
+        "caption": {
+          "vi": "Clash Royale và Toon Blast: hai cách dẫn dắt người chơi mới từng bước.",
+          "en": "Clash Royale and Toon Blast: two ways of guiding new players step by step."
+        }
+      },
+      {
         "type": "h3",
         "text": {
           "vi": "Clash Royale: Chia nhỏ hướng dẫn thành những trận đấu gọn nhẹ",
