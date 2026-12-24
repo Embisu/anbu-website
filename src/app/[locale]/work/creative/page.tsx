@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { webpSrc } from "@/lib/webp";
 import Link from "next/link";
 import { isLocale, defaultLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
@@ -228,7 +229,7 @@ export default async function CreativeSamplesPage({ params }: { params: { locale
                         controls
                         playsInline
                         preload="none"
-                        poster={`/work/creative/${s.file}.jpg`}
+                        poster={webpSrc(`/work/creative/${s.file}.jpg`)}
                         className="h-full w-full object-cover"
                         aria-label={s.title[locale]}
                       >

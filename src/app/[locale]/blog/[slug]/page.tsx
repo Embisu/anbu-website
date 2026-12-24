@@ -20,6 +20,7 @@ import PostComments from "@/components/PostComments";
 import PostServiceLinks from "@/components/PostServiceLinks";
 import { renderRichText } from "@/lib/renderRichText";
 import ResilientImage from "@/components/ResilientImage";
+import { webpSrc } from "@/lib/webp";
 
 import { MOJIBAKE } from "@/lib/postIntegrity";
 import { blogSlugForLocale } from "@/content/blogSlugRedirects";
@@ -607,7 +608,7 @@ export default async function BlogPostPage({
                   {toc.map((item, index) => (
                     <li key={item.id}>
                       <a href={`#${item.id}`} className="flex gap-2.5 sm:gap-3 text-xs sm:text-sm font-medium leading-relaxed text-navy-600 hover:text-orange-600">
-                        <span className="text-orange-500 font-bold">{String(index + 1).padStart(2, "0")}</span>
+                        <span className="text-orange-600 font-bold">{String(index + 1).padStart(2, "0")}</span>
                         <span>{item.title}</span>
                       </a>
                     </li>
@@ -628,7 +629,7 @@ export default async function BlogPostPage({
                         <div className="flex w-full items-center justify-center bg-slate-50/80 p-1 sm:p-3">
                           {/* eslint-disable-next-line @next/next/no-img-element */}
                           <img
-                            src={image.src}
+                            src={webpSrc(image.src)}
                             alt={`${image.alt[locale]}. ${t(post.title, locale)}`}
                             className="h-auto max-h-[640px] w-full rounded-2xl object-contain md:max-h-[720px]"
                             loading="lazy"

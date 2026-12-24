@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { isLocale, defaultLocale, locales, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
-import { projects, getProject } from "@/content/projects";
+import { projects, getProject, relatedProjects } from "@/content/projects";
+import { ProjectCard } from "@/components/cards";
 import { approachBySlug } from "@/content/projectApproach";
 import { projectNarrativeBySlug } from "@/content/projectNarrative";
 import { projectEvidenceBySlug } from "@/content/projectEvidence";
@@ -253,6 +254,22 @@ export default async function ProjectDetailPage({
       </section>
 
       {evidence && <ProjectEvidence evidence={evidence} locale={locale} />}
+
+      <section className="container-x pb-12 sm:pb-16">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <h2 className="font-display text-xl sm:text-2xl font-bold text-navy-800">
+            {locale === "vi" ? "Case study liên quan" : "Related case studies"}
+          </h2>
+          <Link href={localePath(locale, "/work/creative")} className="text-sm font-semibold text-orange-600 hover:text-orange-700">
+            {locale === "vi" ? "Xem mẫu creative: video quảng cáo, OOH" : "See creative samples: video ads, OOH"}
+          </Link>
+        </div>
+        <div className="mt-6 grid gap-5 sm:gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {relatedProjects(project.slug).map((p) => (
+            <ProjectCard key={p.slug} project={p} locale={locale} view={dict.workSection.view} />
+          ))}
+        </div>
+      </section>
 
       <CTASection locale={locale} dict={dict} />
     </>

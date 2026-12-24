@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { webpSrc } from "@/lib/webp";
 import type { Locale } from "@/i18n/config";
 import { team, type Member } from "@/content/team";
 
@@ -12,7 +13,7 @@ function Avatar({ member }: { member: Member }) {
       {!failed ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
-          src={`/team/${member.slug}.${member.imageExtension ?? "jpg"}`}
+          src={webpSrc(`/team/${member.slug}.${member.imageExtension ?? "jpg"}`)}
           alt={member.name}
           loading="lazy"
           onError={() => setFailed(true)}

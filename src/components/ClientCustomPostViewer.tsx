@@ -253,7 +253,7 @@ export default function ClientCustomPostViewer({
                   {toc.map((item, index) => (
                     <li key={item.id}>
                       <a href={`#${item.id}`} className="flex gap-2.5 sm:gap-3 text-xs sm:text-sm font-medium leading-relaxed text-navy-600 hover:text-orange-600">
-                        <span className="text-orange-500 font-bold">{String(index + 1).padStart(2, "0")}</span>
+                        <span className="text-orange-600 font-bold">{String(index + 1).padStart(2, "0")}</span>
                         <span>{item.title}</span>
                       </a>
                     </li>

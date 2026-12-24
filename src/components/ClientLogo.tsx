@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { Client } from "@/content/clients";
+import { webpSrc } from "@/lib/webp";
 
 // One logo cell (bordered card). Shows the real logo in full colour;
 // falls back to a styled wordmark if the image is missing.
@@ -13,7 +14,9 @@ export default function ClientLogo({ client }: { client: Client }) {
       {!failed ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
-          src={client.file}
+          src={webpSrc(client.file)}
+          width={client.width}
+          height={client.height}
           alt={client.name}
           loading="lazy"
           onError={() => setFailed(true)}

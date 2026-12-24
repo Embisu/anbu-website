@@ -707,6 +707,28 @@ export function getProject(slug: string): Project | undefined {
   return projects.find((p) => p.slug === slug);
 }
 
+/**
+ * Case studies to link from a case study page: nearest neighbours in list order
+ * (wrapping around) that share at least one service, so every project gets linked
+ * from about three others instead of the same top projects everywhere.
+ */
+export function relatedProjects(slug: string, count = 3): Project[] {
+  const index = projects.findIndex((p) => p.slug === slug);
+  if (index === -1) return [];
+  const self = projects[index];
+  const n = projects.length;
+  return projects
+    .map((p, i) => ({
+      p,
+      shared: p.services.filter((s) => self.services.includes(s)).length,
+      distance: Math.min((i - index + n) % n, (index - i + n) % n),
+    }))
+    .filter((x) => x.p.slug !== slug && x.shared > 0)
+    .sort((a, b) => a.distance - b.distance || b.shared - a.shared)
+    .slice(0, count)
+    .map((x) => x.p);
+}
+
 // Brands ANBU's team has worked with (used in the homepage marquee).
 export const brands = [
   "MoMo",

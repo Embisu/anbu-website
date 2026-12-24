@@ -146,7 +146,7 @@ export default function Footer({ locale, dict }: { locale: Locale; dict: Diction
           </div>
         </div>
 
-        <div className="mt-12 border-t border-white/10 pt-8 text-center text-xs text-navy-400">
+        <div className="mt-12 border-t border-white/10 pt-8 text-center text-xs text-navy-300">
           <p>© {year} {site.name}, All rights reserved.</p>
           <p className="mt-2">
             {locale === "vi" ? "Thuộc hệ sinh thái ANBU: " : "Part of the ANBU ecosystem: "}
@@ -159,7 +159,7 @@ export default function Footer({ locale, dict }: { locale: Locale; dict: Diction
             >
               OtaHub
             </a>
-            <span className="text-navy-500">
+            <span className="text-navy-300">
               {locale === "vi" ? " · tin tức game, anime, manga" : " · game, anime & manga news"}
             </span>
           </p>

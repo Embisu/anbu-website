@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { webpSrc } from "@/lib/webp";
 import type { Locale } from "@/i18n/config";
 import { t } from "@/content/site";
 import type { ProjectEvidence as Evidence } from "@/content/projectEvidence";
@@ -184,7 +185,7 @@ export default function ProjectEvidence({ evidence, locale }: { evidence: Eviden
                       controls
                       playsInline
                       preload="none"
-                      poster={m.poster}
+                      poster={webpSrc(m.poster)}
                       className="h-full w-full object-cover"
                       aria-label={t(m.title, locale)}
                     >
@@ -192,7 +193,7 @@ export default function ProjectEvidence({ evidence, locale }: { evidence: Eviden
                     </video>
                   ) : (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={m.src} alt={t(m.title, locale)} loading="lazy" className="h-full w-full object-cover" />
+                    <img src={webpSrc(m.src)} alt={t(m.title, locale)} loading="lazy" className="h-full w-full object-cover" />
                   )}
                 </div>
                 <figcaption className="p-5">

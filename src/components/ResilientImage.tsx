@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import { webpSrc } from "@/lib/webp";
 
 type ResilientImageProps = {
   src: string;
@@ -25,11 +26,11 @@ export default function ResilientImage({
   fetchPriority = "auto",
   decoding = "async",
 }: ResilientImageProps) {
-  const [currentSrc, setCurrentSrc] = useState(src);
+  const [currentSrc, setCurrentSrc] = useState(webpSrc(src));
   const [fallbackStep, setFallbackStep] = useState(0);
 
   useEffect(() => {
-    setCurrentSrc(src);
+    setCurrentSrc(webpSrc(src));
     setFallbackStep(0);
   }, [src]);
 

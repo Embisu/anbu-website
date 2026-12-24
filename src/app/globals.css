@@ -41,7 +41,7 @@ body {
     @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 sm:px-6 sm:py-3 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 active:scale-95;
   }
   .btn-primary {
-    @apply btn bg-orange-500 text-white hover:bg-orange-600 focus-visible:ring-orange-500;
+    @apply btn bg-orange-600 text-white hover:bg-orange-700 focus-visible:ring-orange-500;
     box-shadow: 0 10px 30px -8px rgba(245, 80, 30, 0.5);
   }
   .btn-navy {

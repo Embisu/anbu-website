@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { webpSrc } from "@/lib/webp";
 import Image from "next/image";
 import { isLocale, defaultLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
@@ -99,7 +100,7 @@ export default async function AboutPage({ params }: { params: { locale: string }
           </div>
         </Reveal>
         <Reveal delay={100}>
-          <Image src="/about-anbu-squad.jpg" alt={locale === "vi" ? "Minh họa đội ngũ ANBU đưa game vào thị trường Việt Nam" : "ANBU squad helping game brands enter Vietnam"} width={1536} height={1024} className="w-full rounded-3xl" />
+          <Image src={webpSrc("/about-anbu-squad.jpg")} alt={locale === "vi" ? "Minh họa đội ngũ ANBU đưa game vào thị trường Việt Nam" : "ANBU squad helping game brands enter Vietnam"} width={1536} height={1024} className="w-full rounded-3xl" />
         </Reveal>
       </section>
 

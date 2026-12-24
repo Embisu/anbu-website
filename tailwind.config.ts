@@ -30,7 +30,7 @@ const config: Config = {
           300: "#ff8a63",
           400: "#fb6a3b",
           500: "#f5501e",
-          600: "#d63c11",
+          600: "#cc3a10", // WCAG AA: 4.6:1 on orange-50, 5:1 under white text
           700: "#b02d0d",
           800: "#8a2510",
           900: "#6f2211",

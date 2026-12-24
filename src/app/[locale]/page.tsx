@@ -1,4 +1,5 @@
 import OtaHubLinks from "@/components/OtaHubLinks";
+import { webpSrc } from "@/lib/webp";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { isLocale, defaultLocale, type Locale } from "@/i18n/config";
@@ -176,7 +177,9 @@ export default async function HomePage({ params }: { params: { locale: string } 
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
                   key={`${c.name}-${i}`}
-                  src={c.file}
+                  src={webpSrc(c.file)}
+                  width={c.width}
+                  height={c.height}
                   alt={i < marqueeLogos.length ? c.name : ""}
                   aria-hidden={i >= marqueeLogos.length || undefined}
                   loading="lazy"

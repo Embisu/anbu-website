@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Scene, { type SceneVariant } from "./Scene";
+import { webpSrc } from "@/lib/webp";
 
 // Tries public/projects/<slug>.(jpg|png|webp). If none exists, falls back to
 // the themed SVG illustration, so the site never shows a broken image.
@@ -31,6 +32,11 @@ const NO_IMAGE_SLUGS = new Set([
 
 function extensionsFor(slug: string) {
   if (NO_IMAGE_SLUGS.has(slug)) return [];
+  const base = PREFERRED_EXT[slug] ?? "jpg";
+  // A converted .webp sits next to the original: try it first.
+  if (base !== "webp" && webpSrc(`/projects/${slug}.${base}`) !== `/projects/${slug}.${base}`) {
+    return ["webp", ...EXTS.filter((ext) => ext !== "webp")];
+  }
   const preferred = PREFERRED_EXT[slug];
   return preferred ? [preferred, ...EXTS.filter((ext) => ext !== preferred)] : [...EXTS];
 }
