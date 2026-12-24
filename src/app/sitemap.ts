@@ -89,7 +89,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       const path = `/blog/${slugByLocale[locale] || po.slug}`;
       entries.push({
         url: `${siteUrl}/${locale}${path}`,
-        lastModified: new Date(po.date),
+        lastModified: new Date(po.updated && !isNaN(new Date(po.updated).getTime()) ? po.updated : po.date),
         changeFrequency: "monthly",
         priority: 0.6,
         alternates: {

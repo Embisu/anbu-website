@@ -406,6 +406,7 @@ export default async function BlogPostPage({
     author: { "@type": /^anbu\b/i.test(post.author) ? "Organization" : "Person", name: post.author },
     publisher: {
       "@type": "Organization",
+      "@id": `${siteUrl}/#organization`,
       name: "ANBU",
       logo: { "@type": "ImageObject", url: `${siteUrl}/logo/logo.png` },
     },

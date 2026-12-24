@@ -3,11 +3,14 @@
 // also carries every post body) so middleware.ts can use it on every request
 // without bundling megabytes of article content into the edge middleware.
 //
-// Regenerate whenever a post's slug or slug_en changes (derived from
-// src/content/posts.ts — every entry here must stay in sync with the
-// corresponding post's `slug` / `slug_en` fields).
+// The full map is generated from every post (custom_posts.json + posts.ts) by
+// scripts/sync-blog-slug-map.mjs, which runs before every `next build`, so posts
+// published through the admin are covered without hand edits. The hand-written
+// list below is kept only as a fallback; generated entries win on conflict.
 
-export const blogViToEnSlug: Record<string, string> = {
+import generatedViToEn from "./blogSlugMap.generated.json";
+
+const manualViToEnSlug: Record<string, string> = {
   "ban-do-nha-phat-hanh-game-viet-nam": "vietnam-game-publisher-landscape-established-leaders-emerging-partners",
   "thi-truong-game-viet-nam-bao-hoa-chien-luoc-tang-truong": "vietnam-mobile-gaming-landscape-quality-over-saturation-2026",
   "marketing-game-app-toi-uu-cpi-roas": "mobile-game-app-marketing-practical-cpi-roas-ltv",
@@ -81,6 +84,11 @@ export const blogViToEnSlug: Record<string, string> = {
   "thi-truong-game-online-viet-nam-5-rao-can-phat-hanh-game-nuoc-ngoai": "vietnam-online-game-market-5-barriers-to-publishing-foreign-games",
 };
 
+export const blogViToEnSlug: Record<string, string> = {
+  ...manualViToEnSlug,
+  ...(generatedViToEn as Record<string, string>),
+};
+
 
 export const blogEnToViSlug: Record<string, string> = Object.fromEntries(
   Object.entries(blogViToEnSlug).map(([vi, en]) => [en, vi])
@@ -144,6 +152,8 @@ export const mergedPostRedirects: Record<string, string> = {
   "mobile-game-user-acquisition-channel-selection-strategy-budget": "mobile-game-app-marketing-practical-cpi-roas-ltv",
   "quang-cao-game-mobile-viet-nam-ke-hoach-ngan-sach": "marketing-game-app-toi-uu-cpi-roas",
   "mobile-game-advertising-vietnam-3-phase-budget-allocation-strategy": "mobile-game-app-marketing-practical-cpi-roas-ltv",
+  // URL Google found (never a real post, Search Console 12/2026): same topic as the launch-PR post.
+  "game-launch-pr-vietnam-media-plan": "pr-game-mobile-viet-nam-ra-mat",
 };
 
 /** The canonical slug of a post in a given locale (EN falls back to the redirect map, then the VI slug). */

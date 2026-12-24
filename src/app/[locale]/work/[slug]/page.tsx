@@ -32,13 +32,20 @@ export async function generateMetadata({
   const locale = (isLocale(params.locale) ? params.locale : defaultLocale) as Locale;
   const project = getProject(params.slug);
   if (!project) return {};
+  const fullTitle =
+    locale === "vi"
+      ? `${project.client} | Case study ${t(project.category, locale)}`
+      : `${project.client} | ${t(project.category, locale)} case study`;
   return buildMetadata({
     locale,
     path: `/work/${project.slug}`,
-    title:
-      locale === "vi"
-        ? `${project.client} | Case study ${t(project.category, locale)}`
-        : `${project.client} | ${t(project.category, locale)} case study`,
+    title: fullTitle,
+    // Long client names would be cut back to the bare name (same <title> in VI and EN):
+    // keep "case study" so the result says what the page is.
+    seoTitle:
+      fullTitle.length > 60
+        ? locale === "vi" ? `Case study ${project.client}` : `${project.client} case study`
+        : undefined,
     description: t(project.cover, locale),
     type: "article",
   });
