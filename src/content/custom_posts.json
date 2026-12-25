@@ -12855,5 +12855,524 @@
         }
       }
     ]
+  },
+  {
+    "slug": "product-market-fit-trong-nganh-game",
+    "slug_en": "product-market-fit-in-gaming",
+    "title": {
+      "vi": "Product-Market Fit trong ngành game: Điều gì quyết định sự phù hợp của một tựa game với thị trường?",
+      "en": "Product-Market Fit in Gaming: What Determines Whether a Game Fits Its Market?"
+    },
+    "excerpt": {
+      "vi": "Vì sao Squad Busters dừng phát triển còn Brawl Stars phục hồi? Bài phân tích Product-Market Fit trong ngành game, cách đo, khác biệt giữa các thị trường và ứng dụng khi phát hành.",
+      "en": "Why did Squad Busters end development while Brawl Stars recovered? A look at Product-Market Fit in gaming: how to measure it, why it differs across markets and how to use it when publishing."
+    },
+    "seoTitle": {
+      "vi": "Product-Market Fit trong game: đo và kiểm chứng ra sao?",
+      "en": "Product-Market Fit in Games: How to Measure and Validate"
+    },
+    "category": {
+      "vi": "Marketing Game",
+      "en": "Game Marketing"
+    },
+    "date": "2026-12-25",
+    "readingTime": 8,
+    "cover": "/blog-media/1798200000000-pmf-cover.jpg",
+    "cover_en": "/blog-media/1798200000000-pmf-cover.jpg",
+    "focal": "50% 50%",
+    "author": "ANBU Team",
+    "color": "from-navy-900 to-orange-600",
+    "variant": "game",
+    "sources": [
+      {
+        "label": {
+          "vi": "Supercell (2026), The Best Games Haven’t Been Made Yet",
+          "en": "Supercell (2026), The Best Games Haven’t Been Made Yet"
+        },
+        "href": "https://supercell.com/en/news/the-best-games-havent-been-made-yet/"
+      },
+      {
+        "label": {
+          "vi": "Supercell (2025, cập nhật 2026), Squad Busters Development is Ending, Final Update in December 2025",
+          "en": "Supercell (2025, updated 2026), Squad Busters Development is Ending, Final Update in December 2025"
+        },
+        "href": "https://supercell.com/en/news/squad-development-ending/"
+      },
+      {
+        "label": {
+          "vi": "Quantic Foundry (2015), How We Created the Gamer Motivation Profile",
+          "en": "Quantic Foundry (2015), How We Created the Gamer Motivation Profile"
+        },
+        "href": "https://quanticfoundry.com/2015/06/18/how-we-created-the-gamer-motivation-profile/"
+      },
+      {
+        "label": {
+          "vi": "PocketGamer.biz (2024), Game Analysis: How Supercell Sparked a Brawl Stars Resurgence",
+          "en": "PocketGamer.biz (2024), Game Analysis: How Supercell Sparked a Brawl Stars Resurgence"
+        },
+        "href": "https://www.pocketgamer.biz/game-analysis-how-supercell-sparked-a-brawl-stars-resurgence/"
+      },
+      {
+        "label": {
+          "vi": "Niko Partners (2025), SEA of Opportunities: Exploring the Rise of Southeast Asia Video Games Market",
+          "en": "Niko Partners (2025), SEA of Opportunities: Exploring the Rise of Southeast Asia Video Games Market"
+        },
+        "href": "https://nikopartners.com/sea-of-opportunities-exploring-the-rise-of-southeast-asia-video-games-market/"
+      },
+      {
+        "label": {
+          "vi": "Level Infinite (2023), Honor of Kings Available Now in Brazil",
+          "en": "Level Infinite (2023), Honor of Kings Available Now in Brazil"
+        },
+        "href": "https://www.levelinfinite.com/news/honor-of-kings-available-now-in-brazil/"
+      },
+      {
+        "label": {
+          "vi": "PocketGamer.biz (2023), Honor of Kings Becomes Brazil’s Most Successful Free Mobile Game",
+          "en": "PocketGamer.biz (2023), Honor of Kings Becomes Brazil’s Most Successful Free Mobile Game"
+        },
+        "href": "https://www.pocketgamer.biz/honor-of-kings-becomes-brazils-most-successful-free-mobile-game/"
+      },
+      {
+        "label": {
+          "vi": "Level Infinite (2023), Honor of Kings Nabs User’s Choice Award 2023 on the Brazilian Google Play Store",
+          "en": "Level Infinite (2023), Honor of Kings Nabs User’s Choice Award 2023 on the Brazilian Google Play Store"
+        },
+        "href": "https://www.levelinfinite.com/news/honor-of-kings-nabs-users-choice-award-2023-on-the-brazilian-google-play-store/"
+      },
+      {
+        "label": {
+          "vi": "Level Infinite (2022), Honor of Kings to Kick off Closed Beta Tests in Brazil, Egypt, Mexico and Türkiye",
+          "en": "Level Infinite (2022), Honor of Kings to Kick off Closed Beta Tests in Brazil, Egypt, Mexico and Türkiye"
+        },
+        "href": "https://www.levelinfinite.com/news/honor-of-kings-closed-beta-tests-brazil-egypt-mexico-turkiye/"
+      },
+      {
+        "label": {
+          "vi": "InvestGame (2026), Mobile Retention Benchmarks 2026 (tóm tắt báo cáo GameAnalytics)",
+          "en": "InvestGame (2026), Mobile Retention Benchmarks 2026 (GameAnalytics report summary)"
+        },
+        "href": "https://investgame.net/news/pdf/2026-01-20-mobile_retention_benchmarks_2026/"
+      },
+      {
+        "label": {
+          "vi": "MobileGamer.biz (2024), Supercell explains Brawl Stars’ big comeback, from an all-time low to 8.8x revenue",
+          "en": "MobileGamer.biz (2024), Supercell explains Brawl Stars’ big comeback, from an all-time low to 8.8x revenue"
+        },
+        "href": "https://mobilegamer.biz/supercell-explains-brawl-stars-big-comeback-from-an-all-time-low-to-8-8x-revenue/"
+      }
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo [Supercell](https://supercell.com/en/news/the-best-games-havent-been-made-yet/), Squad Busters từng ghi nhận 75 triệu lượt cài đặt và hơn 100 triệu USD chi tiêu từ người chơi nhưng vẫn dừng phát triển nội dung mới vào tháng 12/2025. Trong khi đó, Brawl Stars phục hồi mạnh từ tháng 6/2023 đến tháng 2/2024 trong quá trình điều chỉnh thiết kế và vận hành game. Hai trường hợp đặt ra câu hỏi: Điều gì thực sự quyết định Product-Market Fit của một tựa game, làm thế nào để kiểm chứng sự phù hợp này và ứng dụng vào chiến lược bản địa hóa, phát hành và mở rộng đầu tư?",
+          "en": "According to [Supercell](https://supercell.com/en/news/the-best-games-havent-been-made-yet/), Squad Busters reached 75 million installs and more than $100 million in player spending, yet new content development still ended in December 2025. Brawl Stars, meanwhile, recovered strongly between June 2023 and February 2024 while its design and operations were being adjusted. The two cases raise a question: what really determines a game's Product-Market Fit, how can that fit be tested, and how can it be applied to localization, publishing and investment scaling?"
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "1. Product-Market Fit trong ngành game là gì và được hình thành như thế nào?",
+          "en": "1. What is Product-Market Fit in gaming, and how does it develop?"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1798200000000-pmf-what.jpg",
+        "src_en": "/blog-media/1798200000000-pmf-what.jpg",
+        "alt": {
+          "vi": "Máy bay giấy màu cam giữa các tờ giấy vò: Product-Market Fit trong ngành game là gì",
+          "en": "An orange paper plane among crumpled paper balls: what Product-Market Fit means in gaming"
+        },
+        "caption": {
+          "vi": "Product-Market Fit trong ngành game được hình thành như thế nào?",
+          "en": "How does Product-Market Fit develop in gaming?"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Product-Market Fit (PMF) là trạng thái mà sản phẩm đáp ứng được nhu cầu thực tế của một phân khúc thị trường mục tiêu. Trong ngành game, PMF được thể hiện qua mức độ tương thích giữa trải nghiệm mà tựa game cung cấp và động lực, sở thích, kỳ vọng của người chơi. Một tựa game có đồ họa đẹp, gameplay sáng tạo hay chất lượng sản xuất cao chưa chắc đã đạt PMF nếu những giá trị đó không đáp ứng được nhu cầu của thị trường.",
+          "en": "Product-Market Fit (PMF) is the state in which a product meets a real need of a target market segment. In gaming, PMF shows up as how well the experience a game offers matches players' motivations, tastes and expectations. A game with beautiful graphics, creative gameplay or high production values has not necessarily reached PMF if those strengths do not meet what the market wants."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo nghiên cứu về [Gamer Motivation Profile của Quantic Foundry](https://quanticfoundry.com/2015/06/18/how-we-created-the-gamer-motivation-profile/), động lực chơi game có thể xuất phát từ nhu cầu cạnh tranh, tương tác xã hội, chinh phục thử thách, phát triển nhân vật và khám phá thế giới trong game. Từ khung động lực này, có thể hình dung khái quát giá trị thu hút của một số thể loại (nhận định tham khảo, không phải kết quả nghiên cứu của Quantic Foundry):",
+          "en": "According to Quantic Foundry's research on its [Gamer Motivation Profile](https://quanticfoundry.com/2015/06/18/how-we-created-the-gamer-motivation-profile/), the motivation to play can come from competition, social interaction, overcoming challenges, character progression and exploring the game world. Building on this framework, the appeal of a few genres can be sketched roughly as follows (our own reading for reference, not a Quantic Foundry finding):"
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          {
+            "vi": "**MOBA:** Khả năng cạnh tranh, thể hiện kỹ năng và phối hợp đồng đội.",
+            "en": "**MOBA:** Competition, showing skill and teamwork."
+          },
+          {
+            "vi": "**MMORPG:** Phát triển nhân vật, khám phá thế giới và tương tác cộng đồng.",
+            "en": "**MMORPG:** Character progression, world exploration and community interaction."
+          },
+          {
+            "vi": "**Casual Game:** Trải nghiệm giải trí đơn giản, dễ tiếp cận.",
+            "en": "**Casual games:** Simple, accessible entertainment."
+          },
+          {
+            "vi": "**RPG:** Khám phá cốt truyện, xây dựng nhân vật và chinh phục thử thách.",
+            "en": "**RPG:** Exploring the story, building a character and overcoming challenges."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Điển hình như Brawl Stars, bên cạnh gameplay đối kháng, Supercell mở rộng trải nghiệm thông qua các tính năng phát triển nhân vật và hoạt động LiveOps. Từ tháng 9/2023 đến tháng 2/2024, tựa game triển khai nhiều tính năng mới cùng các sự kiện và ưu đãi trong game, trong đó có Hypercharge, cơ chế tăng cường khả năng chiến đấu của nhân vật.",
+          "en": "Take Brawl Stars: alongside competitive gameplay, Supercell broadened the experience with character progression features and LiveOps. Between September 2023 and February 2024, the game shipped many new features along with in-game events and offers, including Hypercharge, a mechanic that boosts a character's combat ability."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo [phân tích của PocketGamer.biz](https://www.pocketgamer.biz/game-analysis-how-supercell-sparked-a-brawl-stars-resurgence/), từ tháng 6/2023 đến tháng 2/2024, doanh thu của Brawl Stars tăng 8,8 lần, số người chơi hoạt động hằng ngày (DAU) tăng 3,9 lần và số người chơi hoạt động hằng tháng (MAU) tăng 2,4 lần. Những kết quả này cho thấy việc điều chỉnh hệ thống tiến trình, phần thưởng và nội dung trong game có thể tạo thêm động lực để người chơi quay trở lại. Dù vậy, đà tăng không kéo dài mãi: CEO Supercell cũng cho biết Brawl Stars và Clash Royale đều đã trải qua những giai đoạn lên xuống.",
+          "en": "According to [an analysis by PocketGamer.biz](https://www.pocketgamer.biz/game-analysis-how-supercell-sparked-a-brawl-stars-resurgence/), between June 2023 and February 2024 Brawl Stars' revenue grew 8.8 times, daily active users (DAU) 3.9 times and monthly active users (MAU) 2.4 times. These results suggest that adjusting progression, rewards and in-game content can give players more reasons to return. Still, the climb did not last forever: Supercell's CEO has also said that both Brawl Stars and Clash Royale have been through ups and downs."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Product-Market Fit vì vậy không phải trạng thái cố định tại thời điểm ra mắt mà có thể thay đổi trong suốt vòng đời game. Như ANBU đã phân tích trong bài viết về [vai trò của nghiên cứu xã hội học trong Marketing Game](/vi/blog/nghien-cuu-xa-hoi-hoc-co-y-nghia-gi-trong-marketing-game), việc hiểu người chơi không chỉ dừng lại ở đặc điểm nhân khẩu học mà còn bao gồm động lực, hành vi và bối cảnh chơi game. Đây là cơ sở để nhận diện những giá trị mà sản phẩm có thể đáp ứng và duy trì trong từng phân khúc.",
+          "en": "Product-Market Fit is therefore not a fixed state reached at launch; it can change over a game's whole life cycle. As ANBU discussed in its article on [the role of sociological research in game marketing](/en/blog/sociological-research-in-game-marketing), understanding players goes beyond demographics to include motivation, behaviour and the context in which they play. That is the basis for identifying which values a product can deliver and sustain in each segment."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "2. Làm thế nào để xác định một tựa game đã đạt Product-Market Fit?",
+          "en": "2. How do you know whether a game has reached Product-Market Fit?"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1798200000000-pmf-measure.jpg",
+        "src_en": "/blog-media/1798200000000-pmf-measure.jpg",
+        "alt": {
+          "vi": "Bóng đèn làm từ giấy màu xanh: cách xác định game đã đạt Product-Market Fit",
+          "en": "A light bulb made of blue paper: how to tell whether a game has reached Product-Market Fit"
+        },
+        "caption": {
+          "vi": "Làm thế nào để xác định một tựa game đã đạt Product-Market Fit?",
+          "en": "How can you tell if a game has achieved Product-Market Fit?"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo [Supercell](https://supercell.com/en/news/the-best-games-havent-been-made-yet/), đợt Beta thứ hai của Squad Busters vào tháng 5/2023 thu hút hơn 140.000 người chơi, ghi nhận D1 Retention đạt 61%, D3 Retention đạt 44% và D7 Retention đạt 38%.",
+          "en": "According to [Supercell](https://supercell.com/en/news/the-best-games-havent-been-made-yet/), the second Squad Busters beta in May 2023 drew more than 140,000 players and recorded 61% D1 retention, 44% D3 retention and 38% D7 retention."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Tuy nhiên, sau khi phát hành toàn cầu vào tháng 5/2024, sản phẩm không duy trì được sức hút tương xứng với quy mô tiếp cận ban đầu, dù sở hữu 40 triệu lượt đăng ký trước và lợi thế từ hệ sinh thái Supercell. Tháng 10/2025, Supercell thông báo dừng phát triển game, và theo thông báo này, game không còn chơi được từ ngày 14/12/2026.",
+          "en": "However, after its global launch in May 2024, the game could not keep an appeal matching the scale of its initial reach, despite 40 million pre-registrations and the advantage of the Supercell ecosystem. In October 2025, Supercell announced it was ending development, and according to that announcement the game stopped being playable on December 14, 2026."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Nhìn lại quá trình phát triển Squad Busters, Supercell chỉ ra rằng các đợt Beta chủ yếu tập trung kiểm chứng gameplay cốt lõi và khả năng giữ chân người chơi trong 7 ngày đầu, trong khi giai đoạn Soft Launch chỉ kéo dài một tháng. Điều này khiến khả năng giữ chân dài hạn và mô hình kiếm tiền chưa được kiểm chứng đầy đủ trước khi phát hành toàn cầu.",
+          "en": "Looking back on the development of Squad Busters, Supercell pointed out that the betas mainly tested core gameplay and retention over the first seven days, while soft launch lasted only one month. As a result, long-term retention and monetization had not been fully validated before the global launch."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Trường hợp Squad Busters cho thấy một tựa game có thể sở hữu gameplay hấp dẫn trong những phiên chơi đầu tiên nhưng chưa chắc tạo được động lực để người chơi tiếp tục gắn bó trong dài hạn.",
+          "en": "Squad Busters shows that a game can have engaging gameplay in the first sessions and still fail to give players a reason to stay for the long run."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Đối với game mobile vận hành theo mô hình Live Service, mức độ phù hợp của sản phẩm với người chơi có thể được đánh giá thông qua:",
+          "en": "For a mobile game run as a live service, how well the product fits its players can be assessed through:"
+        }
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "vi": "Yếu tố",
+            "en": "Factor"
+          },
+          {
+            "vi": "Nội dung đánh giá",
+            "en": "What to assess"
+          },
+          {
+            "vi": "Chỉ số tham khảo",
+            "en": "Reference metrics"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "vi": "Gameplay",
+              "en": "Gameplay"
+            },
+            {
+              "vi": "Người chơi có hứng thú và tiếp tục trải nghiệm game?",
+              "en": "Are players interested and do they keep playing?"
+            },
+            {
+              "vi": "D1, D7 Retention",
+              "en": "D1, D7 retention"
+            }
+          ],
+          [
+            {
+              "vi": "Hệ thống tiến trình",
+              "en": "Progression system"
+            },
+            {
+              "vi": "Người chơi có tiếp tục chơi sau giai đoạn tân thủ?",
+              "en": "Do players keep playing after the onboarding stage?"
+            },
+            {
+              "vi": "D30 Retention, Progression Rate",
+              "en": "D30 retention, progression rate"
+            }
+          ],
+          [
+            {
+              "vi": "Cộng đồng",
+              "en": "Community"
+            },
+            {
+              "vi": "Người chơi có thường xuyên hoạt động và tương tác trong game?",
+              "en": "Are players regularly active and interacting in the game?"
+            },
+            {
+              "vi": "DAU, MAU, mức độ tham gia bang hội",
+              "en": "DAU, MAU, guild participation"
+            }
+          ],
+          [
+            {
+              "vi": "Game Economy",
+              "en": "Game economy"
+            },
+            {
+              "vi": "Người chơi có sẵn sàng chi tiền cho sản phẩm?",
+              "en": "Are players willing to spend on the product?"
+            },
+            {
+              "vi": "Tỷ lệ chuyển đổi trả phí, ARPPU, LTV",
+              "en": "Payer conversion rate, ARPPU, LTV"
+            }
+          ],
+          [
+            {
+              "vi": "LiveOps",
+              "en": "LiveOps"
+            },
+            {
+              "vi": "Nội dung và sự kiện mới có thu hút người chơi quay trở lại?",
+              "en": "Do new content and events bring players back?"
+            },
+            {
+              "vi": "Event Participation Rate, Reactivation Rate",
+              "en": "Event participation rate, reactivation rate"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Tùy vào thể loại và mô hình vận hành, mỗi tựa game sẽ có những chỉ số đánh giá khác nhau. Ví dụ, D1 Retention cao nhưng D30 Retention giảm mạnh có thể cho thấy gameplay ban đầu đủ hấp dẫn, nhưng nội dung hoặc hệ thống tiến trình chưa tạo được động lực chơi lâu dài.",
+          "en": "Each game has its own evaluation metrics depending on genre and operating model. For example, high D1 retention combined with a sharp drop in D30 retention may show that the early gameplay is appealing enough, but content or progression has not created long-term motivation."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Thay vì chỉ nhìn vào lượt tải hay doanh thu tại thời điểm ra mắt, việc theo dõi hành vi người chơi trong từng giai đoạn giúp xác định đâu là giá trị thực sự khiến họ gắn bó với sản phẩm.",
+          "en": "Rather than looking only at downloads or revenue at launch, tracking player behaviour at each stage helps pin down what actually keeps them attached to the product."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Không có một ngưỡng chung để kết luận game đã đạt PMF. Theo bản tóm tắt báo cáo GameAnalytics 2026 trên [InvestGame](https://investgame.net/news/pdf/2026-01-20-mobile_retention_benchmarks_2026/), trung vị Retention của game mobile khoảng 22% ở Ngày 1, 4% ở Ngày 7 và 0,7% ở Ngày 30, còn nhóm 10% game dẫn đầu đạt khoảng 40%, 12% và 4%. Các số này chưa tách theo thể loại nên chỉ dùng để tham chiếu. D7 Retention 38% trong Beta của Squad Busters cao hơn nhiều mốc này, nhưng số liệu của một đợt Beta không so trực tiếp được với game đã phát hành rộng.",
+          "en": "There is no universal threshold that says a game has reached PMF. According to a summary of GameAnalytics' 2026 report on [InvestGame](https://investgame.net/news/pdf/2026-01-20-mobile_retention_benchmarks_2026/), median mobile game retention is about 22% on Day 1, 4% on Day 7 and 0.7% on Day 30, while the top 10% of games reach about 40%, 12% and 4%. These figures are not split by genre, so use them only for reference. Squad Busters' 38% D7 retention in beta is far above these marks, but beta figures cannot be compared directly with those of a widely released game."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Một cách làm thực tế là đặt ngưỡng nội bộ theo thể loại và thị trường trước khi thử nghiệm, sau đó xem đồng thời ba tín hiệu: đường Retention có đi ngang sau giai đoạn đầu hay không, người chơi có tiếp tục tiến trình sau Ngày 30 hay không, và doanh thu trên mỗi người chơi có đủ bù chi phí thu hút hay không.",
+          "en": "A practical approach is to set internal thresholds by genre and market before testing, then look at three signals together: whether the retention curve flattens after the early stage, whether players keep progressing after Day 30, and whether revenue per player covers acquisition cost."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "3. Vì sao một tựa game thành công ở thị trường này chưa chắc thành công ở thị trường khác?",
+          "en": "3. Why might a game that succeeds in one market not succeed in another?"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1798200000000-pmf-markets.jpg",
+        "src_en": "/blog-media/1798200000000-pmf-markets.jpg",
+        "alt": {
+          "vi": "Sợi xích với một mắt xích màu cam: Product-Market Fit khác nhau giữa các thị trường",
+          "en": "A chain with one orange link: Product-Market Fit differs across markets"
+        },
+        "caption": {
+          "vi": "Vì sao Product-Market Fit khác nhau giữa các thị trường?",
+          "en": "Why does Product-Market Fit vary across markets?"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo [Niko Partners](https://nikopartners.com/sea-of-opportunities-exploring-the-rise-of-southeast-asia-video-games-market/), thị trường game Đông Nam Á ghi nhận 285,82 triệu game thủ trong năm 2024, tăng 3,1% so với năm trước. Nghiên cứu hành vi với 3.131 game thủ trong khu vực cũng cho thấy hơn 91% người chơi được khảo sát tại mỗi thị trường Việt Nam và Thái Lan xem bản địa hóa là yếu tố quan trọng khi lựa chọn game mới.",
+          "en": "According to [Niko Partners](https://nikopartners.com/sea-of-opportunities-exploring-the-rise-of-southeast-asia-video-games-market/), Southeast Asia had 285.82 million gamers in 2024, up 3.1% year on year. Behavioural research with 3,131 gamers in the region also found that more than 91% of respondents in each of Vietnam and Thailand see localization as an important factor when choosing a new game."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Sự khác biệt giữa các thị trường không chỉ nằm ở ngôn ngữ và văn hóa mà còn liên quan đến thói quen chơi game, khả năng chi trả, thiết bị sử dụng và nhu cầu tương tác cộng đồng. Một hệ thống tiến trình, lịch hoạt động trong game hay mô hình kiếm tiền phù hợp tại thị trường gốc chưa chắc mang lại trải nghiệm tương tự cho người chơi tại thị trường mới.",
+          "en": "Differences between markets go beyond language and culture to playing habits, spending power, devices and the need for community interaction. A progression system, event calendar or monetization model that works in the home market will not necessarily give players in a new market the same experience."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Điển hình cho quá trình thích ứng sản phẩm với thị trường mới là Honor of Kings khi phát hành tại Brazil vào tháng 3/2023. Bên cạnh việc bản địa hóa văn bản, giao diện, lồng tiếng nhân vật và triển khai máy chủ riêng, Level Infinite và TiMi Studio Group tiếp tục khai thác yếu tố văn hóa địa phương thông qua trang phục Mari Capoeirista và phát triển hệ sinh thái Esports với giải đấu Campeonato Brasileiro Honor of Kings (CHOKBR).",
+          "en": "A clear example of adapting a product to a new market is Honor of Kings' release in Brazil in March 2023. Besides localizing text, interface and character voice-overs and running dedicated servers, Level Infinite and TiMi Studio Group drew on local culture with the Mari Capoeirista skin and built an esports ecosystem around the Campeonato Brasileiro Honor of Kings (CHOKBR) league."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo [PocketGamer.biz](https://www.pocketgamer.biz/honor-of-kings-becomes-brazils-most-successful-free-mobile-game/), Honor of Kings trở thành tựa game mobile miễn phí được tải xuống nhiều nhất tại Brazil trong chưa đầy một tháng sau khi ra mắt. Sản phẩm cũng nhận được giải thưởng [Users’ Choice trên Google Play tại Brazil năm 2023.](https://www.levelinfinite.com/news/honor-of-kings-nabs-users-choice-award-2023-on-the-brazilian-google-play-store/)",
+          "en": "According to [PocketGamer.biz](https://www.pocketgamer.biz/honor-of-kings-becomes-brazils-most-successful-free-mobile-game/), Honor of Kings became the most downloaded free mobile game in Brazil less than a month after launch. It also won [the Google Play Users' Choice award in Brazil in 2023](https://www.levelinfinite.com/news/honor-of-kings-nabs-users-choice-award-2023-on-the-brazilian-google-play-store/)."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Trường hợp Honor of Kings cho thấy bản địa hóa game không chỉ là quá trình chuyển đổi ngôn ngữ mà còn liên quan đến khả năng tiếp cận sản phẩm, chất lượng trải nghiệm và mức độ kết nối với cộng đồng địa phương. Mặc dù lượt tải và giải thưởng chưa đủ để khẳng định Product-Market Fit dài hạn, đây vẫn là những tín hiệu tích cực về khả năng thích ứng của sản phẩm tại thị trường mới.",
+          "en": "Honor of Kings shows that game localization is not just translation; it also covers how accessible the product is, the quality of the experience and how connected it is with the local community. Downloads and awards are not enough to confirm long-term Product-Market Fit, but they are positive signs of the product's ability to adapt to a new market."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Như ANBU đã đề cập trong bài viết [Thị trường game online Việt Nam: 5 rào cản khi phát hành game nước ngoài](/vi/blog/thi-truong-game-online-viet-nam-5-rao-can-phat-hanh-game-nuoc-ngoai), thành công tại thị trường gốc là cơ sở để đánh giá tiềm năng sản phẩm, nhưng mức độ phù hợp tại thị trường mới vẫn cần được kiểm chứng thông qua hành vi thực tế của người chơi địa phương.",
+          "en": "As ANBU noted in [Vietnam's online game market: 5 barriers to publishing foreign games](/en/blog/vietnam-online-game-market-5-barriers-to-publishing-foreign-games), success at home is a basis for judging a product's potential, but its fit in a new market still has to be tested against how local players actually behave."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "4. Product-Market Fit ảnh hưởng như thế nào đến chiến lược phát hành game?",
+          "en": "4. How does Product-Market Fit affect game publishing strategy?"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1798200000000-pmf-release.jpg",
+        "src_en": "/blog-media/1798200000000-pmf-release.jpg",
+        "alt": {
+          "vi": "Loa phóng thanh và nhóm người chơi: ứng dụng Product-Market Fit vào chiến lược phát hành game",
+          "en": "A megaphone and a group of players: applying Product-Market Fit to game release strategy"
+        },
+        "caption": {
+          "vi": "Ứng dụng Product-Market Fit vào chiến lược phát hành game.",
+          "en": "Applying Product-Market Fit to game release strategy."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Trước khi ra mắt chính thức tại Brazil, Honor of Kings đã triển khai Closed Beta Test (CBT) tại Brazil, Ai Cập, Mexico và Thổ Nhĩ Kỳ vào tháng 8/2022. Theo [Level Infinite](https://www.levelinfinite.com/news/honor-of-kings-closed-beta-tests-brazil-egypt-mexico-turkiye/), phản hồi của người chơi về gameplay, độ ổn định kết nối và bản địa hóa là cơ sở để đội ngũ phát triển tiếp tục hoàn thiện sản phẩm trước khi phát hành.",
+          "en": "Before its official launch in Brazil, Honor of Kings ran a Closed Beta Test (CBT) in Brazil, Egypt, Mexico and Türkiye in August 2022. According to [Level Infinite](https://www.levelinfinite.com/news/honor-of-kings-closed-beta-tests-brazil-egypt-mexico-turkiye/), player feedback on gameplay, connection stability and localization helped the team keep improving the product before release."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Trong quá trình phát hành game, việc kiểm chứng Product-Market Fit có thể hỗ trợ ba quyết định quan trọng:",
+          "en": "During publishing, testing Product-Market Fit can support three important decisions:"
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          {
+            "vi": "**Lựa chọn thị trường phát hành:** Dữ liệu từ CBT và Soft Launch giúp đánh giá mức độ tiếp nhận sản phẩm tại từng quốc gia. Một thị trường có quy mô game thủ lớn chưa chắc là thị trường phù hợp nhất nếu trải nghiệm gameplay, hoặc điều kiện kỹ thuật chưa tương thích với nhu cầu địa phương.",
+            "en": "**Choosing launch markets:** CBT and soft launch data help gauge how well the product is received in each country. A market with many gamers is not necessarily the best fit if the gameplay experience or technical conditions do not match local needs."
+          },
+          {
+            "vi": "**Xác định phân khúc người chơi trọng tâm:** Một tựa game Anime RPG có thể tiếp cận đồng thời cộng đồng yêu thích Anime và người chơi RPG truyền thống. Nếu dữ liệu thử nghiệm cho thấy nhóm yêu thích Anime có mức độ gắn bó cao hơn với thiết kế nhân vật và cốt truyện, những yếu tố này có thể trở thành trọng tâm trong định vị sản phẩm, lựa chọn Gaming Creator và phát triển cộng đồng.",
+            "en": "**Identifying the core player segment:** An anime RPG can reach both anime fans and traditional RPG players. If test data shows that anime fans engage more deeply with the character design and story, those elements can become the focus of positioning, gaming creator selection and community building."
+          },
+          {
+            "vi": "**Xác định thời điểm mở rộng đầu tư:** Một tựa game có CPI thấp nhưng Retention thấp chưa chắc đang ghi nhận sự tăng trưởng hiệu quả. Ngược lại, một sản phẩm sở hữu cộng đồng người chơi gắn bó nhưng phạm vi tiếp cận còn hạn chế có thể vẫn còn dư địa tăng trưởng thông qua User Acquisition, Influencer Marketing và Community Marketing.",
+            "en": "**Timing the investment scale-up:** A game with low CPI but low retention is not necessarily growing efficiently. Conversely, a product with a loyal community but limited reach may still have room to grow through user acquisition, influencer marketing and community marketing."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Đây cũng là giá trị của [Soft Launch trong ngành game mobile](/vi/blog/soft-launch-game-mobile-viet-nam) và việc [tối ưu CPI, ROAS, LTV khi ra mắt game](/vi/blog/marketing-game-app-toi-uu-cpi-roas). Khi mức độ phù hợp của sản phẩm được kiểm chứng, hoạt động Marketing Game có thể tập trung mở rộng tệp người chơi tương thích với trải nghiệm sản phẩm, thay vì chỉ gia tăng lượt tải.",
+          "en": "This is also the value of [soft launch for mobile games](/en/blog/mobile-game-soft-launch-vietnam-technical-testing-risk) and of [optimizing CPI, ROAS and LTV at launch](/en/blog/mobile-game-app-marketing-practical-cpi-roas-ltv). Once a product's fit is validated, game marketing can focus on growing the audience that matches the product experience instead of just adding downloads."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Tuy nhiên, Product-Market Fit không đồng nghĩa với khả năng mở rộng thương mại. Một tựa game có thể đáp ứng tốt nhu cầu của cộng đồng ngách nhưng quy mô thị trường và doanh thu chưa đủ để bù đắp chi phí phát hành, phát triển nội dung và vận hành. Vì vậy, mức độ phù hợp của sản phẩm và tính khả thi về thương mại cần được đánh giá song song.",
+          "en": "Product-Market Fit is not the same as commercial scalability, however. A game can serve a niche community well while the market size and revenue are not enough to cover publishing, content and operating costs. Product fit and commercial viability therefore need to be assessed side by side."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "Kết luận",
+          "en": "Conclusion"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Product-Market Fit trong ngành game không chỉ nằm ở việc một tựa game có đủ hấp dẫn để người chơi tải xuống hay không, mà còn ở khả năng đáp ứng nhu cầu của cộng đồng mục tiêu trong suốt quá trình trải nghiệm.",
+          "en": "Product-Market Fit in gaming is not only about whether a game is attractive enough to be downloaded, but also whether it keeps meeting the target community's needs throughout the experience."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Việc hiểu rõ đâu là giá trị khiến người chơi lựa chọn và gắn bó với sản phẩm sẽ tạo cơ sở cho các quyết định về lựa chọn thị trường, bản địa hóa, định vị truyền thông và mở rộng đầu tư Marketing.",
+          "en": "Knowing which value makes players choose and stay with a product lays the groundwork for decisions on market selection, localization, communication positioning and marketing investment."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Thông qua nghiên cứu thị trường, phân tích hành vi game thủ và Game Marketing, [ANBU](/vi/services/game-app-marketing) đồng hành cùng các nhà phát hành trong quá trình đánh giá tiềm năng sản phẩm và khai thác cơ hội tăng trưởng tại Việt Nam và Đông Nam Á.",
+          "en": "Through market research, gamer behaviour analysis and game marketing, [ANBU](/en/services/game-app-marketing) works with publishers to assess product potential and capture growth opportunities in Vietnam and Southeast Asia."
+        }
+      }
+    ]
   }
 ]
