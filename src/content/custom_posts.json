@@ -13374,5 +13374,602 @@
         }
       }
     ]
+  },
+  {
+    "slug": "ra-mat-game-tai-thai-lan-dai-chung-hay-cong-dong-ngach",
+    "slug_en": "launching-a-game-in-thailand-mass-market-or-niche-first",
+    "title": {
+      "vi": "Ra mắt game tại Thái Lan: Nên tiếp cận cộng đồng đại chúng hay cộng đồng ngách trước?",
+      "en": "Launching a Game in Thailand: Should You Target the Mass Market or Niche Communities First?"
+    },
+    "excerpt": {
+      "vi": "Thái Lan có hơn 58 triệu game thủ nhưng không dễ thu hút người chơi mới. Khi nào nên đi từ cộng đồng ngách, khi nào cần truyền thông đại chúng, và lộ trình ra mắt 3 bước.",
+      "en": "Thailand has over 58 million gamers, yet new players are not easy to win. When to start with niche communities, when to go mass, and a three-step launch roadmap."
+    },
+    "seoTitle": {
+      "vi": "Ra mắt game tại Thái Lan: đại chúng hay cộng đồng ngách?",
+      "en": "Launching a Game in Thailand: Mass or Niche First?"
+    },
+    "category": {
+      "vi": "Thị trường Game",
+      "en": "Gaming Market"
+    },
+    "date": "2026-12-26",
+    "readingTime": 8,
+    "cover": "/blog-media/1798300000000-th-cover.jpg",
+    "cover_en": "/blog-media/1798300000000-th-cover.jpg",
+    "focal": "50% 50%",
+    "author": "ANBU Team",
+    "color": "from-navy-900 to-orange-600",
+    "variant": "game",
+    "sources": [
+      {
+        "label": {
+          "vi": "Thailand.go.th (2026), Thailand Emerges as Southeast Asia’s High-Potential Gaming Powerhouse",
+          "en": "Thailand.go.th (2026), Thailand Emerges as Southeast Asia’s High-Potential Gaming Powerhouse"
+        },
+        "href": "https://thailand.go.th/useful-information-detail/thailand-emerges-as-southeast-asias-high-potential-gaming-powerhouse"
+      },
+      {
+        "label": {
+          "vi": "GMO Research & AI, Z.com Engagement Lab (2025), Thailand Mobile Gaming Behavior Report",
+          "en": "GMO Research & AI, Z.com Engagement Lab (2025), Thailand Mobile Gaming Behavior Report"
+        },
+        "href": "https://gmo-research.ai/en/resources/studies/2025-report-moblie-gaming-th"
+      },
+      {
+        "label": {
+          "vi": "Antom (2025), Thailand Gaming & Payment Trends Report",
+          "en": "Antom (2025), Thailand Gaming & Payment Trends Report"
+        },
+        "href": "https://knowledge.antom.com/thailand-gaming-payment-trends-report-unveiling-southeast-asias-second-largest-gaming-market"
+      },
+      {
+        "label": {
+          "vi": "GNJOY (2026), Ragnarok Endless Trails Final CBT",
+          "en": "GNJOY (2026), Ragnarok Endless Trails Final CBT"
+        },
+        "href": "https://www.gnjoy.asia/news/detail.php?id=183"
+      },
+      {
+        "label": {
+          "vi": "Thisisgame Thailand (2026), thông báo đóng Ragnarok Endless Trails (tiếng Thái)",
+          "en": "Thisisgame Thailand (2026), Ragnarok Endless Trails closure report (in Thai)"
+        },
+        "href": "https://thisisgamethailand.com/games/mobile/ragnarok-endless-trails-close-soon/"
+      },
+      {
+        "label": {
+          "vi": "TikTok for Business, Metal Slug: Awakening – VNG case study",
+          "en": "TikTok for Business, Metal Slug: Awakening – VNG case study"
+        },
+        "href": "https://ads.tiktok.com/business/en/inspiration/vng-metalslugawakening"
+      }
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo báo cáo The Ampverse Playbook (2026), Thái Lan có hơn 58 triệu game thủ trên tổng dân số khoảng 72 triệu người. Tuy nhiên, [khảo sát trực tuyến của Z.com Engagement Lab và GMO Research & AI](https://gmo-research.ai/en/resources/studies/2025-report-moblie-gaming-th) (474 người dùng Internet Thái Lan 16–60 tuổi, tháng 10/2025) cho thấy 46,7% người trả lời chỉ chơi một game chính và 21,8% chơi nhiều game cùng lúc nhưng chủ yếu thuộc các thể loại tương tự. Những số liệu này gợi ý rằng quy mô thị trường lớn không đồng nghĩa với việc dễ dàng thu hút người chơi mới.",
+          "en": "According to The Ampverse Playbook (2026), Thailand has more than 58 million gamers in a population of about 72 million. Yet [an online survey by Z.com Engagement Lab and GMO Research & AI](https://gmo-research.ai/en/resources/studies/2025-report-moblie-gaming-th) (474 Thai internet users aged 16–60, October 2025) found that 46.7% of respondents stick to one main game and 21.8% play several games at once, mostly within similar genres. The figures suggest that a large market does not mean new players are easy to win."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Vậy khi ra mắt game tại Thái Lan, nên đầu tư vào độ phủ ngay từ đầu, hay ưu tiên các cộng đồng quan tâm cao để kiểm chứng nhu cầu trước khi mở rộng ngân sách?",
+          "en": "So when launching a game in Thailand, should you invest in reach from day one, or first test demand with highly engaged communities before scaling the budget?"
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "Tóm tắt nhanh",
+          "en": "Quick summary"
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          {
+            "vi": "Game chưa kiểm chứng được nhu cầu tại Thái Lan: ưu tiên cộng đồng ngách trước, sau đó mở rộng dựa trên dữ liệu.",
+            "en": "Games with unproven demand in Thailand: start with niche communities, then expand based on data."
+          },
+          {
+            "vi": "Game có IP mạnh tại địa phương, hoặc cần quy mô người chơi lớn ngay khi ra mắt: có thể chạy truyền thông đại chúng song song từ sớm.",
+            "en": "Games with a strong local IP, or that need a large player base at launch: run mass marketing in parallel from early on."
+          },
+          {
+            "vi": "Quyết định nên dựa trên ba yếu tố: mức độ nhận diện IP tại Thái Lan, đặc điểm gameplay và dữ liệu thu hút người chơi.",
+            "en": "Base the decision on three factors: how well the IP is known in Thailand, the gameplay and player acquisition data."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "1. Tiếp cận đại chúng và cộng đồng ngách: Hai mục tiêu Marketing khác nhau",
+          "en": "1. Mass market vs niche communities: two different marketing goals"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1798300000000-th-mass-niche.jpg",
+        "src_en": "/blog-media/1798300000000-th-mass-niche.jpg",
+        "alt": {
+          "vi": "Đồng hồ cát hai màu: tiếp cận đại chúng và cộng đồng ngách là hai mục tiêu khác nhau",
+          "en": "A two-colour hourglass: mass marketing and niche marketing pursue different goals"
+        },
+        "caption": {
+          "vi": "Tiếp cận đại chúng và cộng đồng ngách: hai mục tiêu Marketing khác nhau.",
+          "en": "Mass market vs niche communities: two different marketing objectives."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Tiếp cận đại chúng (Mass Marketing) hướng đến mở rộng nhận diện và thu hút người chơi trên quy mô lớn, trong khi tiếp cận cộng đồng ngách (Niche Marketing) tập trung vào những nhóm game thủ có chung sở thích về thể loại, gameplay hoặc IP.",
+          "en": "Mass marketing aims to widen awareness and attract players at scale, while niche marketing focuses on groups of gamers who share an interest in a genre, gameplay style or IP."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Theo khảo sát của Z.com Engagement Lab năm 2025, những yếu tố được người chơi mobile game tại Thái Lan quan tâm khi cân nhắc chuyển sang một tựa game khác bao gồm:",
+          "en": "According to the 2025 Z.com Engagement Lab survey, the factors Thai mobile gamers consider most when thinking about switching to another game include:"
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          {
+            "vi": "Khả năng chơi miễn phí hoặc chi phí hợp lý: 50,7%.",
+            "en": "Free to play or reasonable pricing: 50.7%."
+          },
+          {
+            "vi": "Chất lượng game: 47,7%.",
+            "en": "Game quality: 47.7%."
+          },
+          {
+            "vi": "Nội dung và gameplay hấp dẫn: 43,4%.",
+            "en": "Interesting content and gameplay: 43.4%."
+          },
+          {
+            "vi": "Mức độ nổi tiếng và uy tín thương hiệu: 29,8%.",
+            "en": "Brand popularity and trust: 29.8%."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Kết quả khảo sát cho thấy nhận diện thương hiệu là một lợi thế, nhưng chưa đủ để thuyết phục người chơi chuyển sang một tựa game mới. Các yếu tố liên quan trực tiếp đến trải nghiệm vẫn quan trọng hơn.",
+          "en": "The survey suggests brand awareness helps but is not enough to persuade players to switch to a new game. Factors tied directly to the experience still matter more."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Ví dụ, một tựa MMORPG có thể tiếp cận cộng đồng cùng thể loại qua nội dung về PvP, bang hội và hệ thống phát triển nhân vật. Một tựa Casual Game với gameplay đơn giản có thể khai thác nội dung giải trí trên mạng xã hội để chạm đến nhiều nhóm người chơi hơn.",
+          "en": "For example, an MMORPG can reach its genre community with content about PvP, guilds and character progression. A casual game with simple gameplay can use entertaining social content to reach many more kinds of players."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Nói cách khác, tiếp cận đại chúng giải quyết bài toán độ phủ và quy mô, còn tiếp cận cộng đồng ngách giải quyết bài toán mức độ phù hợp giữa tựa game và nhóm người chơi mục tiêu.",
+          "en": "In other words, mass marketing solves reach and scale, while niche communities solve the fit between a game and its target players."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "2. Cộng đồng ngách tạo lợi thế gì trong giai đoạn ra mắt game?",
+          "en": "2. What do niche communities offer at launch?"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1798300000000-th-niche.jpg",
+        "src_en": "/blog-media/1798300000000-th-niche.jpg",
+        "alt": {
+          "vi": "Mũi tên trúng hồng tâm: lợi thế của cộng đồng ngách khi ra mắt game",
+          "en": "A dart on the bullseye: the advantage of niche communities at game launch"
+        },
+        "caption": {
+          "vi": "Cộng đồng ngách tạo lợi thế gì trong giai đoạn ra mắt game?",
+          "en": "What advantages do niche communities offer during a game launch?"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Với những tựa game chưa có lợi thế nhận diện tại Thái Lan, cộng đồng ngách là điểm khởi đầu để tiếp cận nhóm game thủ vốn quan tâm đến thể loại hoặc gameplay tương tự. Anime RPG có thể ưu tiên cộng đồng anime và gacha, trong khi MMORPG phù hợp với cộng đồng yêu thích nhập vai, PvP và bang hội.",
+          "en": "For games without established awareness in Thailand, niche communities are the starting point for reaching gamers already interested in a similar genre or gameplay. An anime RPG can prioritise anime and gacha communities, while an MMORPG suits communities that enjoy role-playing, PvP and guilds."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Tại Thái Lan, Facebook và KOL là hai điểm chạm quan trọng của hệ sinh thái game. Báo cáo [Thailand Gaming & Payment Trends của Antom](https://knowledge.antom.com/thailand-gaming-payment-trends-report-unveiling-southeast-asias-second-largest-gaming-market) (11/2025) nhận định thành công tại thị trường này thường đặt KOL Marketing ở trung tâm và tận dụng vị thế thống trị của Facebook. Vì vậy, giai đoạn Pre-launch có thể kết hợp:",
+          "en": "In Thailand, Facebook and KOLs are two key touchpoints of the gaming ecosystem. Antom's [Thailand Gaming & Payment Trends report](https://knowledge.antom.com/thailand-gaming-payment-trends-report-unveiling-southeast-asias-second-largest-gaming-market) (November 2025) notes that success in this market often puts KOL marketing at the centre and makes use of Facebook's dominant position. The pre-launch stage can therefore combine:"
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          {
+            "vi": "Gaming Creator chuyên biệt trên TikTok và YouTube",
+            "en": "Specialist gaming creators on TikTok and YouTube"
+          },
+          {
+            "vi": "Community Seeding trong các nhóm game theo thể loại hoặc IP",
+            "en": "Community seeding in genre or IP game groups"
+          },
+          {
+            "vi": "Trải nghiệm sớm trên Facebook hoặc LINE",
+            "en": "Early access activities on Facebook or LINE"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Mục tiêu của giai đoạn này là kiểm chứng thông điệp Marketing, thu thập phản hồi về gameplay và xác định nhóm người chơi tiềm năng trước khi mở rộng truyền thông.",
+          "en": "The goal at this stage is to test marketing messages, collect gameplay feedback and identify potential player groups before widening communication."
+        }
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Case Study: Ragnarok Endless Trails (2026) - Khai thác cộng đồng người chơi hiện hữu",
+          "en": "Case study: Ragnarok Endless Trails (2026) – tapping an existing player community"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Trong giai đoạn Pre-launch, Gravity Game Hub tổ chức đợt Closed Beta Test cuối cùng của Ragnarok Endless Trails từ ngày 9 đến 17/2/2026 tại Đông Nam Á. Hoạt động thử nghiệm được kết hợp với [chương trình phần thưởng liên kết tám tựa game](https://www.gnjoy.asia/news/detail.php?id=183) thuộc hệ sinh thái Ragnarok, trong đó có Ragnarok Online và Ragnarok Online Classic tại Thái Lan. Đây là cách tận dụng cộng đồng người chơi hiện hữu để giới thiệu một tựa game mới cùng IP.",
+          "en": "During pre-launch, Gravity Game Hub ran the final closed beta of Ragnarok Endless Trails in Southeast Asia from 9 to 17 February 2026. The test came with [a reward programme linking eight games](https://www.gnjoy.asia/news/detail.php?id=183) in the Ragnarok family, including Ragnarok Online and Ragnarok Online Classic in Thailand. It was a way to use existing communities to introduce a new game under the same IP."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Tuy nhiên, Ragnarok Endless Trails chính thức kết thúc dịch vụ vào cuối tháng 5/2026. Hiện chưa đủ dữ liệu để xác định nguyên nhân, nhưng trường hợp này cho thấy lợi thế tiếp cận cộng đồng IP hiện hữu không đồng nghĩa với khả năng duy trì người chơi lâu dài.",
+          "en": "However, Ragnarok Endless Trails ended service in late May 2026. There is not enough data to say why, but the case shows that easy access to an existing IP community does not guarantee long-term retention."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "**Bài học:** hiệu quả của chiến lược cộng đồng ngách cần được đánh giá qua chất lượng người chơi, phản hồi gameplay, tỷ lệ chuyển đổi và khả năng giữ chân, thay vì chỉ dựa trên lượt đăng ký trước hay mức độ tương tác.",
+          "en": "**Lesson:** judge a niche community strategy by player quality, gameplay feedback, conversion and retention, not only by pre-registrations or engagement."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "3. Khi nào tiếp cận đại chúng mang lại lợi thế cho nhà phát hành?",
+          "en": "3. When does mass marketing give publishers an edge?"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1798300000000-th-mass.jpg",
+        "src_en": "/blog-media/1798300000000-th-mass.jpg",
+        "alt": {
+          "vi": "Quân vua cờ màu cam hạ quân trắng: khi nào truyền thông đại chúng mang lại lợi thế",
+          "en": "An orange chess king topples a white one: when mass marketing gives an edge"
+        },
+        "caption": {
+          "vi": "Khi nào tiếp cận đại chúng mang lại lợi thế cho nhà phát hành?",
+          "en": "When does mass-market reach give publishers a competitive advantage?"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Truyền thông đại chúng phù hợp khi tựa game đã có lợi thế nhận diện tại Thái Lan, nhu cầu thị trường đã được kiểm chứng, hoặc gameplay có khả năng thu hút nhiều nhóm người chơi.",
+          "en": "Mass marketing fits when a game already has awareness in Thailand, demand has been validated, or the gameplay can attract many kinds of players."
+        }
+      },
+      {
+        "type": "ul",
+        "items": [
+          {
+            "vi": "**Casual và Hyper-casual:** cơ chế chơi đơn giản cho phép mở rộng tệp người chơi mà không bị giới hạn trong một cộng đồng chuyên biệt.",
+            "en": "**Casual and hyper-casual:** simple mechanics let the audience grow without being limited to a specialist community."
+          },
+          {
+            "vi": "**MOBA và Multiplayer:** quy mô người chơi khi ra mắt ảnh hưởng trực tiếp đến thời gian ghép trận và trải nghiệm gameplay.",
+            "en": "**MOBA and multiplayer:** player numbers at launch directly affect matchmaking time and the gameplay experience."
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Case Study: Metal Slug: Awakening - Tận dụng lợi thế IP để mở rộng độ phủ",
+          "en": "Case study: Metal Slug: Awakening – using IP strength to widen reach"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Trong chiến dịch ra mắt tại chín thị trường, bao gồm Thái Lan, VNGGames kết hợp lợi thế nhận diện của IP lâu đời với đăng ký trước, Creator Marketing và quảng cáo tối ưu lượt cài đặt và sự kiện trong ứng dụng trên TikTok. Theo [TikTok for Business](https://ads.tiktok.com/business/en/inspiration/vng-metalslugawakening), chiến dịch trên iOS tại Thái Lan ghi nhận số lượt cài đặt vượt mục tiêu, với chi phí trên mỗi lượt cài đặt (CPI) thấp hơn mục tiêu 53%.",
+          "en": "For its launch across nine markets including Thailand, VNGGames combined the recognition of a long-running IP with pre-registration, creator collaborations and TikTok app install and app event campaigns. According to [TikTok for Business](https://ads.tiktok.com/business/en/inspiration/vng-metalslugawakening), the iOS campaign in Thailand beat its install target, with cost per install (CPI) 53% below target."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Con số này cho thấy IP có thể giúp thúc đẩy chuyển đổi và kiểm soát chi phí thu hút người chơi. Tuy nhiên, hiệu quả trên TikTok chưa đủ để đánh giá toàn bộ chiến dịch hay khả năng giữ chân dài hạn. Mức độ nổi tiếng của một IP trên toàn cầu cũng không nhất thiết phản ánh nhu cầu tại Thái Lan, nên chuyển đổi và chi phí thu hút người chơi tại địa phương vẫn cần được kiểm chứng trước khi mở rộng ngân sách.",
+          "en": "The figure shows that an IP can help drive conversion and control acquisition cost. TikTok performance alone, however, cannot judge the whole campaign or long-term retention. A globally famous IP does not necessarily reflect demand in Thailand, so local conversion and acquisition cost still need to be tested before the budget is scaled."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "**Bài học:** truyền thông đại chúng phát huy tốt nhất khi mở rộng nhu cầu đã được kiểm chứng, thay vì thay thế quá trình xác định người chơi mục tiêu.",
+          "en": "**Lesson:** mass marketing works best when it scales demand that has already been validated, not when it replaces the work of finding the target player."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "4. Nhà phát hành nên lựa chọn chiến lược ra mắt game nào tại Thái Lan?",
+          "en": "4. Which launch strategy should publishers choose in Thailand?"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1798300000000-th-strategy.jpg",
+        "src_en": "/blog-media/1798300000000-th-strategy.jpg",
+        "alt": {
+          "vi": "Máy bay giấy và biểu đồ tăng trưởng: chọn chiến lược ra mắt game tại Thái Lan",
+          "en": "A paper plane and a growth chart: choosing a game launch strategy for Thailand"
+        },
+        "caption": {
+          "vi": "Nhà phát hành nên lựa chọn chiến lược ra mắt game nào tại Thái Lan?",
+          "en": "What launch strategy should game publishers choose for Thailand?"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Việc lựa chọn giữa cộng đồng ngách và truyền thông đại chúng cần dựa trên ba yếu tố: mức độ nhận diện IP tại địa phương, đặc điểm gameplay và dữ liệu thu hút người chơi.",
+          "en": "The choice between niche communities and mass marketing should rest on three factors: local IP awareness, gameplay and player acquisition data."
+        }
+      },
+      {
+        "type": "table",
+        "headers": [
+          {
+            "vi": "Đặc điểm game",
+            "en": "Game profile"
+          },
+          {
+            "vi": "Hướng tiếp cận ưu tiên",
+            "en": "Priority approach"
+          },
+          {
+            "vi": "Mục tiêu",
+            "en": "Goal"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "vi": "IP mới, nhu cầu chưa được kiểm chứng",
+              "en": "New IP with unproven demand"
+            },
+            {
+              "vi": "Cộng đồng ngách trước",
+              "en": "Niche communities first"
+            },
+            {
+              "vi": "Kiểm chứng nhu cầu và xác định người chơi mục tiêu",
+              "en": "Validate demand and identify target players"
+            }
+          ],
+          [
+            {
+              "vi": "MMORPG, Anime RPG, Gacha hướng đến nhóm game thủ chuyên biệt",
+              "en": "MMORPG, anime RPG and gacha aimed at a specialist audience"
+            },
+            {
+              "vi": "Cộng đồng theo thể loại hoặc IP",
+              "en": "Genre or IP communities"
+            },
+            {
+              "vi": "Thu hút người chơi phù hợp với gameplay",
+              "en": "Attract players who fit the gameplay"
+            }
+          ],
+          [
+            {
+              "vi": "IP có sức ảnh hưởng tại Thái Lan",
+              "en": "IP with influence in Thailand"
+            },
+            {
+              "vi": "Kết hợp cộng đồng hiện hữu và truyền thông đại chúng",
+              "en": "Existing communities combined with mass marketing"
+            },
+            {
+              "vi": "Khai thác nhu cầu sẵn có và mở rộng tệp người chơi",
+              "en": "Tap existing demand and widen the player base"
+            }
+          ],
+          [
+            {
+              "vi": "Casual, Hyper-casual có gameplay dễ tiếp cận",
+              "en": "Casual and hyper-casual with accessible gameplay"
+            },
+            {
+              "vi": "Truyền thông đại chúng kết hợp thử nghiệm đối tượng",
+              "en": "Mass marketing combined with audience testing"
+            },
+            {
+              "vi": "Mở rộng quy mô thu hút người chơi",
+              "en": "Scale up player acquisition"
+            }
+          ],
+          [
+            {
+              "vi": "MOBA, Multiplayer cần quy mô người chơi lớn",
+              "en": "MOBA and multiplayer that need a large player base"
+            },
+            {
+              "vi": "Kết hợp cả hai",
+              "en": "Both together"
+            },
+            {
+              "vi": "Xây dựng cộng đồng cốt lõi và đảm bảo quy mô khi ra mắt",
+              "en": "Build a core community and ensure scale at launch"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Thể loại game là yếu tố định hướng, không phải điều kiện duy nhất. Một tựa Anime RPG có IP nổi tiếng tại Thái Lan vẫn có thể chạy truyền thông đại chúng ngay từ Pre-launch. Ngược lại, một tựa Casual Game chưa kiểm chứng được nhu cầu vẫn cần thử nghiệm trên các nhóm người chơi trước khi tăng ngân sách.",
+          "en": "Genre is a guide, not the only condition. An anime RPG with a well-known IP in Thailand can still run mass marketing from pre-launch. Conversely, a casual game with unproven demand still needs testing on player groups before the budget goes up."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Hai rủi ro cần tránh là tiếp cận đại chúng quá sớm khi chưa xác định được khả năng chuyển đổi và tập trung vào cộng đồng ngách quá lâu khi tựa game đã có cơ hội mở rộng thị trường.",
+          "en": "Two risks to avoid: going mass too early, before conversion has been established, and staying niche too long when the game already has room to expand."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "5. Lộ trình 3 bước tối ưu khi ra mắt game tại Thái Lan",
+          "en": "5. A three-step roadmap for launching a game in Thailand"
+        }
+      },
+      {
+        "type": "image",
+        "src": "/blog-media/1798300000000-th-roadmap.jpg",
+        "src_en": "/blog-media/1798300000000-th-roadmap.jpg",
+        "alt": {
+          "vi": "Sơ đồ ba bước Pre-launch, Launch và Post-launch khi ra mắt game tại Thái Lan",
+          "en": "Three-step diagram: pre-launch, launch and post-launch for a game in Thailand"
+        },
+        "caption": {
+          "vi": "Lộ trình 3 bước: Pre-launch, Launch và Post-launch.",
+          "en": "A three-step roadmap: pre-launch, launch and post-launch."
+        }
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Bước 1. Pre-launch: kiểm chứng nhu cầu từ cộng đồng ngách",
+          "en": "Step 1. Pre-launch: validate demand with niche communities"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Kết hợp Gaming Creator chuyên biệt trên TikTok, YouTube với Community Seeding và hoạt động trải nghiệm sớm trên Facebook hoặc LINE để xác định nhóm game thủ tiềm năng và kiểm chứng thông điệp.",
+          "en": "Combine specialist gaming creators on TikTok and YouTube with community seeding and early access on Facebook or LINE to identify potential player groups and test messages."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "**Chỉ số theo dõi:** tỷ lệ chuyển đổi đăng ký trước, chi phí trên mỗi lượt đăng ký, phản hồi về gameplay.",
+          "en": "**Metrics to track:** pre-registration conversion rate, cost per registration, gameplay feedback."
+        }
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Bước 2. Launch: mở rộng quy mô thu hút người chơi",
+          "en": "Step 2. Launch: scale player acquisition"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Dựa trên kết quả Pre-launch, mở rộng độ phủ qua Gaming KOL, Entertainment Creator, Paid Media và PR. Ngân sách ưu tiên cho nhóm đối tượng và nội dung đã cho thấy tiềm năng chuyển đổi.",
+          "en": "Based on pre-launch results, widen reach through gaming KOLs, entertainment creators, paid media and PR. Put budget first into the audiences and content that have shown conversion potential."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "**Chỉ số theo dõi:** tỷ lệ chuyển đổi sang lượt cài đặt, CPI, tỷ lệ kích hoạt người chơi, thay vì chỉ nhìn Reach và Impression.",
+          "en": "**Metrics to track:** install conversion rate, CPI and player activation rate, not just reach and impressions."
+        }
+      },
+      {
+        "type": "h3",
+        "text": {
+          "vi": "Bước 3. Post-launch: tối ưu thu hút và giữ chân",
+          "en": "Step 3. Post-launch: optimise acquisition and retention"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Kết hợp dữ liệu Marketing với tỷ lệ hoàn thành hướng dẫn tân thủ, D1/D7 Retention và ROAS. Đồng thời duy trì Community Marketing, Creator Marketing và LiveOps để thúc đẩy người chơi quay lại.",
+          "en": "Combine marketing data with tutorial completion rate, D1/D7 retention and ROAS. Keep community marketing, creator marketing and LiveOps running to bring players back."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Nếu độ phủ cao nhưng chuyển đổi hoặc giữ chân thấp, cần đánh giá lại nhóm người chơi mục tiêu, thông điệp truyền thông và trải nghiệm trong game trước khi tăng ngân sách.",
+          "en": "If reach is high but conversion or retention is low, reassess the target audience, the messaging and the in-game experience before raising the budget."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Việc mở rộng từ cộng đồng ngách sang đại chúng cần dựa trên dữ liệu thu hút và giữ chân người chơi, thay vì phụ thuộc vào lịch phát hành.",
+          "en": "Moving from niche communities to the mass market should be driven by acquisition and retention data, not by the release calendar."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Đọc thêm: [Marketing game mobile tại Thái Lan: Playbook ra mắt](/vi/blog/chien-luoc-phat-hanh-game-mobile-tai-thai-lan) và [giữ chân game thủ Thái Lan bằng LiveOps](/vi/blog/liveops-sau-khi-game-ra-mat-lam-the-nao-de-giu-chan-game-thu-thai-lan).",
+          "en": "Read more: [Mobile Game Marketing in Thailand: Launch Playbook](/en/blog/mobile-game-launch-thailand-southeast-asian-market-entry) and [retaining Thai players with LiveOps](/en/blog/liveops-post-launch-how-to-retain-thai-gamers)."
+        }
+      },
+      {
+        "type": "h2",
+        "text": {
+          "vi": "Kết luận",
+          "en": "Conclusion"
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Với những tựa game chưa kiểm chứng được nhu cầu tại Thái Lan, tiếp cận cộng đồng ngách trước là hướng đi đáng ưu tiên để xác định đúng nhóm người chơi và giảm rủi ro đầu tư Marketing. Những tựa game đã có nhu cầu được kiểm chứng, hoặc cần quy mô người chơi lớn ngay khi ra mắt, có thể triển khai truyền thông đại chúng song song từ sớm.",
+          "en": "For games with unproven demand in Thailand, starting with niche communities is the path to prioritise: it identifies the right players and lowers marketing investment risk. Games with validated demand, or that need a large player base at launch, can run mass marketing in parallel from early on."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "Hiệu quả của chiến lược Game Launch Marketing nằm ở khả năng xác định đúng cộng đồng mục tiêu, phân bổ ngân sách hợp lý và mở rộng phạm vi tiếp cận vào đúng thời điểm.",
+          "en": "An effective game launch marketing strategy comes down to identifying the right target community, allocating budget sensibly and widening reach at the right moment."
+        }
+      },
+      {
+        "type": "p",
+        "text": {
+          "vi": "**Cần xây dựng chiến lược ra mắt game phù hợp với thị trường Thái Lan?** Liên hệ [ANBU](/vi/services/game-app-marketing) để được tư vấn và triển khai giải pháp Game Marketing phù hợp với đặc điểm tựa game, hành vi người chơi địa phương và mục tiêu phát hành.",
+          "en": "**Need a game launch strategy for the Thai market?** Contact [ANBU](/en/services/game-app-marketing) for advice and game marketing solutions that fit your game, local player behaviour and release goals."
+        }
+      }
+    ]
   }
 ]
